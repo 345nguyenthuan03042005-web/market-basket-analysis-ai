@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-intro">
+    <span class="eyebrow">{{ t.recommend_eyebrow }}</span>
+    <h1>{{ t.recommend_title }}</h1>
+    <p>{{ t.recommend_text }}</p>
+</section>
+
+<section class="section-banner">
+    <span>{{ t.recommend_hint }}</span>
+</section>
+
+<form method="POST" action="/result" class="selection-form">
+    <input type="hidden" name="lang" value="{{ lang }}">
+
+    {% if items %}
+        <div class="selection-grid">
+            {% for item in items %}
+                <label class="choice-card">
+                    <input type="checkbox" name="items" value="{{ item.value }}">
+                    <span class="choice-media">
+                        {% if item.image_url %}
+                            <img src="{{ url_for('static', filename=item.image_url) }}" alt="{{ item.label }}" class="product-thumb">
+                        {% else %}
+                            <span class="product-thumb product-thumb-placeholder">{{ item.label[:1] }}</span>
+                        {% endif %}
+                    </span>
+                    <span class="choice-copy">{{ item.label }}</span>
+                </label>
+            {% endfor %}
+        </div>
+    {% else %}
+        <section class="empty-state compact-empty-state">
+            <h2>{{ t.result_empty_title }}</h2>
+            <p>{{ t.recommend_empty }}</p>
+        </section>
+    {% endif %}
+
+    <div class="form-actions">
+        <button type="submit" class="btn btn-primary">{{ t.recommend_submit }}</button>
+    </div>
+</form>
+{% endblock %}

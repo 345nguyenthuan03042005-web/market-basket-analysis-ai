@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="{{ t.html_lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Basket AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="header-panel">
+                <div class="brand-block">
+                    <span class="brand-kicker">{{ t.brand_kicker }}</span>
+                    <a class="brand" href="/?lang={{ lang }}">Market Basket AI</a>
+                    <p class="brand-subtitle">{{ t.brand_subtitle }}</p>
+                </div>
+
+                <div class="header-actions">
+                    <nav class="site-nav">
+                        <a href="/?lang={{ lang }}">{{ t.nav_home }}</a>
+                        <a href="/recommend?lang={{ lang }}">{{ t.nav_recommend }}</a>
+                        <a href="/about?lang={{ lang }}">{{ t.nav_about }}</a>
+                        <a href="/admin?lang={{ lang }}">{{ t.nav_admin }}</a>
+                    </nav>
+
+                    <div class="account-row">
+                        {% if current_user %}
+                            <span class="user-chip">{{ t.nav_hello }}, {{ current_user.full_name }}</span>
+                            <a class="auth-link" href="/logout?lang={{ lang }}">{{ t.nav_logout }}</a>
+                        {% else %}
+                            <a class="auth-link" href="/login?lang={{ lang }}">{{ t.nav_login }}</a>
+                            <a class="auth-link auth-link-strong" href="/register?lang={{ lang }}">{{ t.nav_register }}</a>
+                        {% endif %}
+                    </div>
+
+                    <div class="lang-switch" aria-label="Language switcher">
+                        <a class="lang-pill {% if lang == 'vi' %}active{% endif %}" href="{{ lang_urls.vi }}">{{ t.lang_vi }}</a>
+                        <a class="lang-pill {% if lang == 'en' %}active{% endif %}" href="{{ lang_urls.en }}">{{ t.lang_en }}</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <section class="flash-stack">
+                    {% for category, message in messages %}
+                        <div class="flash flash-{{ category }}">{{ message }}</div>
+                    {% endfor %}
+                </section>
+            {% endif %}
+        {% endwith %}
+
+        <main class="container">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+flask
+pandas
+mlxtend
+joblib
+mysql-connector-python

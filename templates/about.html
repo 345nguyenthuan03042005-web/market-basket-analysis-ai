@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-intro">
+    <span class="eyebrow">{{ t.about_eyebrow }}</span>
+    <h1>{{ t.about_title }}</h1>
+    <p>{{ t.about_text }}</p>
+</section>
+
+<section class="stats-grid">
+    <article class="stat-card">
+        <span class="mini-label">{{ t.stat_transactions }}</span>
+        <strong>{{ metadata.num_transactions }}</strong>
+    </article>
+    <article class="stat-card">
+        <span class="mini-label">{{ t.stat_items }}</span>
+        <strong>{{ metadata.num_items }}</strong>
+    </article>
+    <article class="stat-card">
+        <span class="mini-label">{{ t.stat_rules }}</span>
+        <strong>{{ metadata.num_rules }}</strong>
+        <p class="stat-note">{{ t.stat_rules_note }}</p>
+    </article>
+    <article class="stat-card">
+        <span class="mini-label">{{ t.stat_support }}</span>
+        <strong>{{ metadata.min_support }}</strong>
+    </article>
+    <article class="stat-card">
+        <span class="mini-label">{{ t.stat_confidence }}</span>
+        <strong>{{ metadata.min_confidence }}</strong>
+    </article>
+    <article class="stat-card">
+        <span class="mini-label">{{ t.stat_trained }}</span>
+        <strong>{{ metadata.trained_at }}</strong>
+    </article>
+</section>
+
+{% if metadata.sample_rules %}
+<section class="insight-panel model-insight-panel">
+    <div class="insight-copy">
+        <span class="eyebrow">Apriori</span>
+        <h2>{{ t.about_rules_title }}</h2>
+        <p>{{ t.about_rules_text }}</p>
+    </div>
+    <div class="feature-grid model-rule-grid">
+        {% for rule in metadata.sample_rules %}
+            <article class="info-card model-rule-card">
+                <h2>{{ rule.antecedents|join(', ') }} -> {{ rule.consequents|join(', ') }}</h2>
+                <p>{{ t.label_support }}: <strong>{{ rule.support }}</strong></p>
+                <p>{{ t.label_confidence }}: <strong>{{ rule.confidence }}</strong></p>
+                <p>Lift: <strong>{{ rule.lift }}</strong></p>
+            </article>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+{% endblock %}

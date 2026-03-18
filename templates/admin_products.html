@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-intro">
+    <span class="eyebrow">{{ t.admin_eyebrow }}</span>
+    <h1>{{ t.admin_title }}</h1>
+    <p>{{ t.admin_text }}</p>
+</section>
+
+<section class="admin-shell">
+    <form method="POST" enctype="multipart/form-data" class="admin-form-card">
+        <div class="admin-form-head">
+            <span class="mini-label">{{ t.admin_catalog_label }}</span>
+            <h2>{{ t.admin_form_title }}</h2>
+            <p>{{ t.admin_form_text }}</p>
+        </div>
+
+        <label class="field-label" for="name_vi">{{ t.admin_name_vi }}</label>
+        <input class="text-input" id="name_vi" name="name_vi" type="text" required>
+
+        <label class="field-label" for="name_en">{{ t.admin_name_en }}</label>
+        <input class="text-input" id="name_en" name="name_en" type="text">
+
+        <label class="field-label" for="image">{{ t.admin_image }}</label>
+        <input class="text-input file-input" id="image" name="image" type="file" accept=".png,.jpg,.jpeg,.webp,.gif">
+
+        <button class="btn btn-primary auth-submit" type="submit">{{ t.admin_save }}</button>
+    </form>
+
+    <section class="admin-list-card">
+        <div class="admin-form-head">
+            <span class="mini-label">{{ t.admin_current_label }}</span>
+            <h2>{{ products|length }} {{ t.admin_product_count }}</h2>
+        </div>
+
+        <div class="admin-product-grid">
+            {% for product in products %}
+                <article class="admin-product-card">
+                    {% if product.image_url %}
+                        <img src="{{ url_for('static', filename=product.image_url) }}" alt="{{ product.name_vi }}" class="admin-product-image">
+                    {% else %}
+                        <span class="admin-product-image admin-product-placeholder">{{ product.name_vi[:1] }}</span>
+                    {% endif %}
+
+                    <div class="admin-product-copy">
+                        <h3>{{ product.name_vi }}</h3>
+                        <p>{{ product.name_en }}</p>
+                        <span class="admin-badge {% if product.in_model %}admin-badge-live{% else %}admin-badge-draft{% endif %}">
+                            {{ t.admin_in_model if product.in_model else t.admin_catalog_only }}
+                        </span>
+                    </div>
+                </article>
+            {% endfor %}
+        </div>
+    </section>
+</section>
+{% endblock %}
