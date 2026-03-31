@@ -20,7 +20,23 @@
         <span class="mini-label">{{ t.best_confidence }}</span>
         <strong>{{ top_confidence }}</strong>
     </article>
+    {% if not used_fallback %}
+        <article class="summary-card">
+            <span class="mini-label">Apriori</span>
+            <strong>{{ apriori_count }}</strong>
+        </article>
+        <article class="summary-card">
+            <span class="mini-label">FP-Growth</span>
+            <strong>{{ fp_growth_count }}</strong>
+        </article>
+    {% endif %}
 </section>
+
+{% if used_fallback %}
+    <section class="section-banner">
+        <span>Không tìm thấy luật phù hợp, hệ thống đang dùng gợi ý dự phòng từ dữ liệu giao dịch.</span>
+    </section>
+{% endif %}
 
 <section class="result-summary">
     <div>
@@ -35,11 +51,6 @@
 </section>
 
 {% if recommendations %}
-    {% if used_fallback %}
-        <section class="section-banner">
-            <span>{{ t.result_fallback_note }}</span>
-        </section>
-    {% endif %}
     <section class="results-grid">
         {% for r in recommendations %}
             <article class="result-card">
@@ -52,6 +63,12 @@
                 <h3>{{ r.item_label }}</h3>
                 <p>{{ t.result_confidence }}: <strong>{{ r.confidence }}</strong></p>
                 <p>{{ t.result_lift }}: <strong>{{ r.lift }}</strong></p>
+                {% if r.tree_probability is not none %}
+                    <p>Decision Tree: <strong>{{ r.tree_probability }}</strong></p>
+                {% endif %}
+                {% if r.algorithms %}
+                    <p>{{ "Nguồn gợi ý" if lang == "vi" else "Algorithms" }}: <strong>{{ r.algorithms|join(', ') }}</strong></p>
+                {% endif %}
             </article>
         {% endfor %}
     </section>

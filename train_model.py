@@ -37,7 +37,10 @@ def main():
     print(f"Transactions: {len(transactions)}")
     print(f"Products: {training_result['metadata']['num_items']}")
     print(f"Frequent itemsets: {training_result['metadata']['num_frequent_itemsets']}")
-    print(f"Rules: {training_result['metadata']['num_rules']}")
+    print(f"Apriori rules: {training_result['metadata']['num_apriori_rules']}")
+    print(f"FP-Growth rules: {training_result['metadata']['num_fp_growth_rules']}")
+    print(f"K-Means clusters: {training_result['metadata']['kmeans_clusters']}")
+    print(f"Decision Tree targets: {len(training_result['metadata']['decision_tree_targets'])}")
 
     if training_result["metadata"]["sample_rules"]:
         print("Sample rules:")

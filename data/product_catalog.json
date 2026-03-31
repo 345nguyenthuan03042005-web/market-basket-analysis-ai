@@ -1,1 +1,502 @@
-[]
+[
+    {
+        "name_vi": "Bao Rác",
+        "name_en": "Trash Bags",
+        "image_url": "uploads/products/bao-rac.jpg"
+    },
+    {
+        "name_vi": "Bim Bim",
+        "name_en": "Chips",
+        "image_url": "uploads/products/bim-bim.jpg"
+    },
+    {
+        "name_vi": "Bàn Chải Đánh Răng",
+        "name_en": "Toothbrush",
+        "image_url": null
+    },
+    {
+        "name_vi": "Bánh Crackers",
+        "name_en": "Crackers",
+        "image_url": "uploads/products/banh-crackers.jpg"
+    },
+    {
+        "name_vi": "Bánh Mì",
+        "name_en": "Bread",
+        "image_url": "uploads/products/banh-mi.jpg"
+    },
+    {
+        "name_vi": "Bánh Mì Burger",
+        "name_en": "Burger Buns",
+        "image_url": "uploads/products/banh-mi-burger.jpg"
+    },
+    {
+        "name_vi": "Bánh Mì Hot Dog",
+        "name_en": "Hot Dog Buns",
+        "image_url": "uploads/products/banh-mi-hot-dog.jpg"
+    },
+    {
+        "name_vi": "Bánh Mì Tỏi",
+        "name_en": "Garlic Bread",
+        "image_url": "uploads/products/banh-mi-toi.jpg"
+    },
+    {
+        "name_vi": "Bánh Quy",
+        "name_en": "Cookies",
+        "image_url": "uploads/products/banh-quy.jpg"
+    },
+    {
+        "name_vi": "Bánh Quy Ngọt",
+        "name_en": "Sweet Cookies",
+        "image_url": "uploads/products/banh-quy-ngot.jpg"
+    },
+    {
+        "name_vi": "Bánh Thưởng Cho Chó",
+        "name_en": "Dog Treats",
+        "image_url": "uploads/products/banh-thuong-cho-cho.jpg"
+    },
+    {
+        "name_vi": "Bát Ăn Thú Cưng",
+        "name_en": "Pet Bowl",
+        "image_url": "uploads/products/bat-an-thu-cung.jpg"
+    },
+    {
+        "name_vi": "Bơ",
+        "name_en": "Butter",
+        "image_url": "uploads/products/bo.jpg"
+    },
+    {
+        "name_vi": "Bột Bánh",
+        "name_en": "Cake Mix",
+        "image_url": "uploads/products/bot-banh.jpg"
+    },
+    {
+        "name_vi": "Bột Mì",
+        "name_en": "Flour",
+        "image_url": "uploads/products/bot-mi.jpg"
+    },
+    {
+        "name_vi": "Chanh",
+        "name_en": "Lime",
+        "image_url": "uploads/products/chanh.jpg"
+    },
+    {
+        "name_vi": "Chuối",
+        "name_en": "Bananas",
+        "image_url": "uploads/products/chuoi.jpg"
+    },
+    {
+        "name_vi": "Coca Cola",
+        "name_en": "Coca Cola",
+        "image_url": "uploads/products/coca-cola.jpg"
+    },
+    {
+        "name_vi": "Cola",
+        "name_en": "Cola",
+        "image_url": null
+    },
+    {
+        "name_vi": "Cà Chua",
+        "name_en": "Tomatoes",
+        "image_url": "uploads/products/ca-chua.jpg"
+    },
+    {
+        "name_vi": "Cà Phê",
+        "name_en": "Coffee",
+        "image_url": "uploads/products/ca-phe.jpg"
+    },
+    {
+        "name_vi": "Cánh Gà",
+        "name_en": "Chicken Wings",
+        "image_url": "uploads/products/canh-ga.jpg"
+    },
+    {
+        "name_vi": "Cát Vệ Sinh",
+        "name_en": "Cat Litter",
+        "image_url": "uploads/products/cat-ve-sinh.jpg"
+    },
+    {
+        "name_vi": "Cơm",
+        "name_en": "Rice",
+        "image_url": "uploads/products/com.jpg"
+    },
+    {
+        "name_vi": "Dâu Tây",
+        "name_en": "Strawberries",
+        "image_url": "uploads/products/dau-tay.jpg"
+    },
+    {
+        "name_vi": "Dưa Chuột Muối",
+        "name_en": "Pickles",
+        "image_url": "uploads/products/dua-chuot-muoi.jpg"
+    },
+    {
+        "name_vi": "Dưa Leo",
+        "name_en": "Cucumber",
+        "image_url": "uploads/products/dua-leo.jpg"
+    },
+    {
+        "name_vi": "Dầu Gội",
+        "name_en": "Shampoo",
+        "image_url": null
+    },
+    {
+        "name_vi": "Dầu Gội Thú Cưng",
+        "name_en": "Pet Shampoo",
+        "image_url": "uploads/products/dau-goi-thu-cung.jpg"
+    },
+    {
+        "name_vi": "Dầu Xả",
+        "name_en": "Conditioner",
+        "image_url": null
+    },
+    {
+        "name_vi": "Dầu Ô Liu",
+        "name_en": "Olive Oil",
+        "image_url": "uploads/products/dau-o-liu.jpg"
+    },
+    {
+        "name_vi": "Giấy Lau",
+        "name_en": "Paper Towels",
+        "image_url": "uploads/products/giay-lau.jpg"
+    },
+    {
+        "name_vi": "Giấy Vệ Sinh",
+        "name_en": "Toilet Paper",
+        "image_url": "uploads/products/giay-ve-sinh.jpg"
+    },
+    {
+        "name_vi": "Hạt",
+        "name_en": "Nuts",
+        "image_url": "uploads/products/hat.jpg"
+    },
+    {
+        "name_vi": "Hộp Nước Ép",
+        "name_en": "Juice Box",
+        "image_url": "uploads/products/hop-nuoc-ep.jpg"
+    },
+    {
+        "name_vi": "Kem",
+        "name_en": "Ice Cream",
+        "image_url": "uploads/products/kem.jpg"
+    },
+    {
+        "name_vi": "Kem Béo",
+        "name_en": "Creamer",
+        "image_url": "uploads/products/kem-beo.jpg"
+    },
+    {
+        "name_vi": "Kem Em Bé",
+        "name_en": "Baby Cream",
+        "image_url": "uploads/products/kem-em-be.jpg"
+    },
+    {
+        "name_vi": "Kem Đánh Răng",
+        "name_en": "Toothpaste",
+        "image_url": null
+    },
+    {
+        "name_vi": "Khoai Tây Chiên Đông Lạnh",
+        "name_en": "Frozen Fries",
+        "image_url": "uploads/products/khoai-tay-chien-dong-lanh.jpg"
+    },
+    {
+        "name_vi": "Khăn Khử Khuẩn",
+        "name_en": "Disinfecting Wipes",
+        "image_url": null
+    },
+    {
+        "name_vi": "Khăn Ướt Em Bé",
+        "name_en": "Baby Wipes",
+        "image_url": "uploads/products/khan-uot-em-be.jpg"
+    },
+    {
+        "name_vi": "Lược Chải Lông",
+        "name_en": "Pet Brush",
+        "image_url": "uploads/products/luoc-chai-long.jpg"
+    },
+    {
+        "name_vi": "Miếng Rửa Chén",
+        "name_en": "Dish Sponge",
+        "image_url": "uploads/products/mieng-rua-chen.jpg"
+    },
+    {
+        "name_vi": "Mì Gói",
+        "name_en": "Instant Noodles",
+        "image_url": "uploads/products/mi-goi.jpg"
+    },
+    {
+        "name_vi": "Mì Gói Ăn Liền",
+        "name_en": "Ready-to-Eat Noodles",
+        "image_url": "uploads/products/mi-goi-an-lien.jpg"
+    },
+    {
+        "name_vi": "Mì Spaghetti",
+        "name_en": "Spaghetti",
+        "image_url": "uploads/products/mi-spaghetti.jpg"
+    },
+    {
+        "name_vi": "Mì Ý",
+        "name_en": "Pasta",
+        "image_url": "uploads/products/mi-y.jpg"
+    },
+    {
+        "name_vi": "Mù Tạt",
+        "name_en": "Mustard",
+        "image_url": "uploads/products/mu-tat.jpg"
+    },
+    {
+        "name_vi": "Mật Ong",
+        "name_en": "Honey",
+        "image_url": "uploads/products/mat-ong.jpg"
+    },
+    {
+        "name_vi": "Mứt Trái Cây",
+        "name_en": "Fruit Jam",
+        "image_url": "uploads/products/mut-trai-cay.jpg"
+    },
+    {
+        "name_vi": "Ngũ Cốc",
+        "name_en": "Cereal",
+        "image_url": "uploads/products/ngu-coc.jpg"
+    },
+    {
+        "name_vi": "Ngũ Cốc Ăn Sáng",
+        "name_en": "Breakfast Cereal",
+        "image_url": "uploads/products/ngu-coc-an-sang.jpg"
+    },
+    {
+        "name_vi": "Nho",
+        "name_en": "Grapes",
+        "image_url": null
+    },
+    {
+        "name_vi": "Nước Cam",
+        "name_en": "Orange Juice",
+        "image_url": "uploads/products/nuoc-cam.jpg"
+    },
+    {
+        "name_vi": "Nước Có Ga",
+        "name_en": "Sparkling Water",
+        "image_url": "uploads/products/nuoc-co-ga.jpg"
+    },
+    {
+        "name_vi": "Nước Giặt",
+        "name_en": "Laundry Detergent",
+        "image_url": "uploads/products/nuoc-giat.jpg"
+    },
+    {
+        "name_vi": "Nước Rửa Chén",
+        "name_en": "Dish Soap",
+        "image_url": "uploads/products/nuoc-rua-chen.jpg"
+    },
+    {
+        "name_vi": "Nước Rửa Tay",
+        "name_en": "Hand Soap",
+        "image_url": null
+    },
+    {
+        "name_vi": "Nước Suối",
+        "name_en": "Bottled Water",
+        "image_url": "uploads/products/nuoc-suoi.jpg"
+    },
+    {
+        "name_vi": "Nước Súc Miệng",
+        "name_en": "Mouthwash",
+        "image_url": null
+    },
+    {
+        "name_vi": "Nước Tăng Lực",
+        "name_en": "Energy Drink",
+        "image_url": "uploads/products/nuoc-tang-luc.jpg"
+    },
+    {
+        "name_vi": "Nước Tương",
+        "name_en": "Soy Sauce",
+        "image_url": "uploads/products/nuoc-tuong.jpg"
+    },
+    {
+        "name_vi": "Nước Xả",
+        "name_en": "Fabric Softener",
+        "image_url": "uploads/products/nuoc-xa.jpg"
+    },
+    {
+        "name_vi": "Phô Mai Feta",
+        "name_en": "Feta Cheese",
+        "image_url": "uploads/products/pho-mai-feta.jpg"
+    },
+    {
+        "name_vi": "Phô Mai Lát",
+        "name_en": "Cheese Slices",
+        "image_url": "uploads/products/pho-mai-lat.jpg"
+    },
+    {
+        "name_vi": "Phô Mai Parmesan",
+        "name_en": "Parmesan Cheese",
+        "image_url": null
+    },
+    {
+        "name_vi": "Phô Mai Viên",
+        "name_en": "Cheese Bites",
+        "image_url": "uploads/products/pho-mai-vien.jpg"
+    },
+    {
+        "name_vi": "Pizza",
+        "name_en": "Pizza",
+        "image_url": "uploads/products/pizza.jpg"
+    },
+    {
+        "name_vi": "Rau Củ",
+        "name_en": "Vegetables",
+        "image_url": "uploads/products/rau-cu.jpg"
+    },
+    {
+        "name_vi": "Salad",
+        "name_en": "Salad",
+        "image_url": "uploads/products/salad.jpg"
+    },
+    {
+        "name_vi": "Si Rô Sô Cô La",
+        "name_en": "Chocolate Syrup",
+        "image_url": "uploads/products/si-ro-so-co-la.jpg"
+    },
+    {
+        "name_vi": "Sô Cô La",
+        "name_en": "Chocolate",
+        "image_url": "uploads/products/so-co-la.jpg"
+    },
+    {
+        "name_vi": "Sốt Bbq",
+        "name_en": "Sốt Bbq",
+        "image_url": "uploads/products/sot-bbq.jpg"
+    },
+    {
+        "name_vi": "Sốt Cà Chua",
+        "name_en": "Tomato Sauce",
+        "image_url": "uploads/products/sot-ca-chua.jpg"
+    },
+    {
+        "name_vi": "Sốt Salsa",
+        "name_en": "Salsa Dip",
+        "image_url": "uploads/products/sot-salsa.jpg"
+    },
+    {
+        "name_vi": "Sữa",
+        "name_en": "Milk",
+        "image_url": "uploads/products/sua.jpg"
+    },
+    {
+        "name_vi": "Sữa Chua",
+        "name_en": "Yogurt",
+        "image_url": "uploads/products/sua-chua.jpg"
+    },
+    {
+        "name_vi": "Sữa Tắm",
+        "name_en": "Body Wash",
+        "image_url": null
+    },
+    {
+        "name_vi": "Thanh Sô Cô La",
+        "name_en": "Chocolate Bar",
+        "image_url": null
+    },
+    {
+        "name_vi": "Thưởng Cho Thú Cưng",
+        "name_en": "Pet Treats",
+        "image_url": "uploads/products/thuong-cho-thu-cung.jpg"
+    },
+    {
+        "name_vi": "Thịt Burger",
+        "name_en": "Burger Patty",
+        "image_url": "uploads/products/thit-burger.jpg"
+    },
+    {
+        "name_vi": "Thịt Bò Xay",
+        "name_en": "Ground Beef",
+        "image_url": "uploads/products/thit-bo-xay.jpg"
+    },
+    {
+        "name_vi": "Thức Ăn Mèo",
+        "name_en": "Cat Food",
+        "image_url": "uploads/products/thuc-an-meo.jpg"
+    },
+    {
+        "name_vi": "Thức Ăn Thú Cưng",
+        "name_en": "Pet Food",
+        "image_url": "uploads/products/thuc-an-thu-cung.jpg"
+    },
+    {
+        "name_vi": "Trà",
+        "name_en": "Tea",
+        "image_url": "uploads/products/tra.jpg"
+    },
+    {
+        "name_vi": "Trà Xanh",
+        "name_en": "Green Tea",
+        "image_url": "uploads/products/tra-xanh.jpg"
+    },
+    {
+        "name_vi": "Trứng",
+        "name_en": "Eggs",
+        "image_url": "uploads/products/trung.jpg"
+    },
+    {
+        "name_vi": "Táo",
+        "name_en": "Apples",
+        "image_url": "uploads/products/tao.jpg"
+    },
+    {
+        "name_vi": "Tã Em Bé",
+        "name_en": "Baby Diapers",
+        "image_url": "uploads/products/ta-em-be.jpg"
+    },
+    {
+        "name_vi": "Tương Cà",
+        "name_en": "Ketchup",
+        "image_url": "uploads/products/tuong-ca.jpg"
+    },
+    {
+        "name_vi": "Vết Tẩy",
+        "name_en": "Stain Remover",
+        "image_url": "uploads/products/vet-tay.jpg"
+    },
+    {
+        "name_vi": "Xà Lách",
+        "name_en": "Lettuce",
+        "image_url": "uploads/products/xa-lach.jpg"
+    },
+    {
+        "name_vi": "Xúc Xích",
+        "name_en": "Sausage",
+        "image_url": "uploads/products/xuc-xich.jpg"
+    },
+    {
+        "name_vi": "Xúc Xích Nóng",
+        "name_en": "Hot Dogs",
+        "image_url": "uploads/products/xuc-xich-nong.jpg"
+    },
+    {
+        "name_vi": "Đá Viên",
+        "name_en": "Ice Cubes",
+        "image_url": "uploads/products/da-vien.jpg"
+    },
+    {
+        "name_vi": "Đĩa Giấy",
+        "name_en": "Paper Plates",
+        "image_url": "uploads/products/dia-giay.jpg"
+    },
+    {
+        "name_vi": "Đường",
+        "name_en": "Sugar",
+        "image_url": "uploads/products/duong.jpg"
+    },
+    {
+        "name_vi": "Đồ Chơi Mèo",
+        "name_en": "Cat Toy",
+        "image_url": "uploads/products/do-choi-meo.jpg"
+    },
+    {
+        "name_vi": "Ức Gà",
+        "name_en": "Chicken Breast",
+        "image_url": "uploads/products/uc-ga.jpg"
+    }
+]

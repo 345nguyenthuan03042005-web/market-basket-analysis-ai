@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="40" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round">
+    <path d="M190 180c48 0 72 28 110 72 38-44 62-72 110-72"/>
+    <path d="M190 292c48 0 72-28 110-72 38 44 62 72 110 72"/>
+  </g>
+  <text x="70" y="430" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">UNDER ARMOUR</text>
+</svg>

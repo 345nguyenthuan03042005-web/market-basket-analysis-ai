@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="40" fill="url(#bg)"/>
+  <path d="M154 292c140-34 252-62 370-118-79 78-146 145-236 198-58 34-111 37-167 14 8-33 17-61 33-94z" fill="#ffffff"/>
+  <text x="70" y="430" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">NIKE</text>
+</svg>

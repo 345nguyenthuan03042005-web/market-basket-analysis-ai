@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="40" fill="url(#bg)"/>
+  <path d="M182 284c64-70 136-102 216-96 57 4 107 28 150 74-27 10-53 15-77 15-59 0-116-24-170-24-42 0-77 12-119 31z" fill="#ffffff"/>
+  <text x="70" y="430" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">PUMA</text>
+</svg>

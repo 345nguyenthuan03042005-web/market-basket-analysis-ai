@@ -11,14 +11,31 @@
     <span>{{ t.recommend_hint }}</span>
 </section>
 
+<form method="GET" action="/recommend" class="toolbar-card">
+    <input type="hidden" name="lang" value="{{ lang }}">
+    <div class="toolbar-grid">
+        <input class="text-input" type="text" name="q" value="{{ search_query or '' }}" placeholder="{{ 'Tìm sản phẩm...' if lang == 'vi' else 'Search products...' }}">
+        <button type="submit" class="btn btn-secondary">{{ 'Lọc' if lang == 'vi' else 'Filter' }}</button>
+        <a class="btn btn-secondary" href="/recommend?lang={{ lang }}">{{ 'Xóa lọc' if lang == 'vi' else 'Clear' }}</a>
+    </div>
+</form>
+
 <form method="POST" action="/result" class="selection-form">
     <input type="hidden" name="lang" value="{{ lang }}">
 
     {% if items %}
+        {% if pagination %}
+            <section class="section-banner compact-toolbar">
+                <span>
+                    {{ 'Trang' if lang == 'vi' else 'Page' }} {{ pagination.page }}/{{ pagination.total_pages }}
+                    • {{ pagination.total_items }} {{ 'sản phẩm' if lang == 'vi' else 'items' }}
+                </span>
+            </section>
+        {% endif %}
         <div class="selection-grid">
             {% for item in items %}
                 <label class="choice-card">
-                    <input type="checkbox" name="items" value="{{ item.value }}">
+                    <input type="checkbox" name="items" value="{{ item.value }}" data-item-value="{{ item.value }}">
                     <span class="choice-media">
                         {% if item.image_url %}
                             <img src="{{ url_for('static', filename=item.image_url) }}" alt="{{ item.label }}" class="product-thumb">
@@ -41,4 +58,76 @@
         <button type="submit" class="btn btn-primary">{{ t.recommend_submit }}</button>
     </div>
 </form>
+
+{% if pagination and pagination.total_pages > 1 %}
+    <nav class="pagination-bar" aria-label="Pagination">
+        {% if pagination.has_prev %}
+            <a class="pagination-link pagination-arrow" href="/recommend?lang={{ lang }}&q={{ search_query or '' }}&page={{ pagination.prev_page }}">‹</a>
+        {% endif %}
+        {% for page_link in pagination.page_links %}
+            {% if page_link.type == 'ellipsis' %}
+                <span class="pagination-ellipsis">...</span>
+            {% elif page_link.current %}
+                <span class="pagination-current">{{ page_link.number }}</span>
+            {% else %}
+                <a class="pagination-link" href="/recommend?lang={{ lang }}&q={{ search_query or '' }}&page={{ page_link.number }}">{{ page_link.number }}</a>
+            {% endif %}
+        {% endfor %}
+        {% if pagination.has_next %}
+            <a class="pagination-link pagination-arrow" href="/recommend?lang={{ lang }}&q={{ search_query or '' }}&page={{ pagination.next_page }}">›</a>
+        {% endif %}
+    </nav>
+{% endif %}
+
+<script>
+    (function () {
+        const storageKey = 'mba_selected_items_{{ active_csv_file }}';
+        const form = document.querySelector('.selection-form');
+        if (!form) return;
+
+        const readSelected = () => {
+            try {
+                return JSON.parse(sessionStorage.getItem(storageKey) || '[]');
+            } catch (error) {
+                return [];
+            }
+        };
+
+        const writeSelected = (values) => {
+            sessionStorage.setItem(storageKey, JSON.stringify(Array.from(new Set(values))));
+        };
+
+        const selected = new Set(readSelected());
+        const checkboxes = form.querySelectorAll('input[type="checkbox"][data-item-value]');
+
+        checkboxes.forEach((checkbox) => {
+            if (selected.has(checkbox.dataset.itemValue)) {
+                checkbox.checked = true;
+            }
+
+            checkbox.addEventListener('change', () => {
+                if (checkbox.checked) {
+                    selected.add(checkbox.dataset.itemValue);
+                } else {
+                    selected.delete(checkbox.dataset.itemValue);
+                }
+                writeSelected(Array.from(selected));
+            });
+        });
+
+        form.addEventListener('submit', () => {
+            form.querySelectorAll('input[type="hidden"][data-generated-item]').forEach((input) => input.remove());
+            writeSelected(Array.from(selected));
+
+            Array.from(selected).forEach((value) => {
+                const input = document.createElement('input');
+                input.type = 'hidden';
+                input.name = 'items';
+                input.value = value;
+                input.dataset.generatedItem = '1';
+                form.appendChild(input);
+            });
+        });
+    })();
+</script>
 {% endblock %}

@@ -8,30 +8,73 @@
 </section>
 
 <section class="admin-shell">
-    <form method="POST" enctype="multipart/form-data" class="admin-form-card">
-        <div class="admin-form-head">
-            <span class="mini-label">{{ t.admin_catalog_label }}</span>
-            <h2>{{ t.admin_form_title }}</h2>
-            <p>{{ t.admin_form_text }}</p>
-        </div>
+    <div class="admin-side-stack">
+        <form method="POST" action="/admin/datasets?lang={{ lang }}" class="admin-form-card">
+            <div class="admin-form-head">
+                <span class="mini-label">{{ t.admin_dataset_label }}</span>
+                <h2>{{ t.admin_dataset_title }}</h2>
+                <p>{{ t.admin_dataset_text }}</p>
+            </div>
 
-        <label class="field-label" for="name_vi">{{ t.admin_name_vi }}</label>
-        <input class="text-input" id="name_vi" name="name_vi" type="text" required>
+            <p class="admin-helper-text">
+                {{ t.admin_dataset_current }}:
+                <strong>{{ current_csv_file }}</strong>
+            </p>
+            {% if dataset_switch_locked %}
+                <p class="admin-helper-text">
+                    Demo mode: doi file dang chay bang cach sua <strong>ACTIVE_CSV_FILE</strong> trong <strong>config.py</strong>.
+                </p>
+            {% else %}
+                <label class="field-label" for="active_csv_file">{{ t.admin_dataset_select }}</label>
+                <select class="text-input" id="active_csv_file" name="active_csv_file">
+                    {% for csv_file in available_csv_files %}
+                        <option value="{{ csv_file }}" {% if csv_file == current_csv_file %}selected{% endif %}>{{ csv_file }}</option>
+                    {% endfor %}
+                </select>
 
-        <label class="field-label" for="name_en">{{ t.admin_name_en }}</label>
-        <input class="text-input" id="name_en" name="name_en" type="text">
+                <button class="btn btn-primary auth-submit" type="submit">{{ t.admin_dataset_submit }}</button>
+            {% endif %}
+        </form>
 
-        <label class="field-label" for="image">{{ t.admin_image }}</label>
-        <input class="text-input file-input" id="image" name="image" type="file" accept=".png,.jpg,.jpeg,.webp,.gif">
+        <form method="POST" enctype="multipart/form-data" class="admin-form-card">
+            <div class="admin-form-head">
+                <span class="mini-label">{{ t.admin_catalog_label }}</span>
+                <h2>{{ t.admin_form_title }}</h2>
+                <p>{{ t.admin_form_text }}</p>
+            </div>
 
-        <button class="btn btn-primary auth-submit" type="submit">{{ t.admin_save }}</button>
-    </form>
+            <label class="field-label" for="name_vi">{{ t.admin_name_vi }}</label>
+            <input class="text-input" id="name_vi" name="name_vi" type="text" required>
+
+            <label class="field-label" for="name_en">{{ t.admin_name_en }}</label>
+            <input class="text-input" id="name_en" name="name_en" type="text">
+
+            <label class="field-label" for="image">{{ t.admin_image }}</label>
+            <input class="text-input file-input" id="image" name="image" type="file" accept=".png,.jpg,.jpeg,.webp,.gif">
+
+            <button class="btn btn-primary auth-submit" type="submit">{{ t.admin_save }}</button>
+        </form>
+    </div>
 
     <section class="admin-list-card">
         <div class="admin-form-head">
             <span class="mini-label">{{ t.admin_current_label }}</span>
-            <h2>{{ products|length }} {{ t.admin_product_count }}</h2>
+            <h2>{{ pagination.total_items if pagination else products|length }} {{ t.admin_product_count }}</h2>
         </div>
+
+        <form method="GET" action="/admin/products" class="toolbar-card toolbar-card-tight">
+            <input type="hidden" name="lang" value="{{ lang }}">
+            <div class="toolbar-grid toolbar-grid-admin">
+                <input class="text-input" type="text" name="q" value="{{ search_query or '' }}" placeholder="{{ 'Tìm sản phẩm quản trị...' if lang == 'vi' else 'Search catalog...' }}">
+                <select class="text-input" name="scope">
+                    <option value="all" {% if product_scope == 'all' %}selected{% endif %}>{{ 'Tất cả' if lang == 'vi' else 'All' }}</option>
+                    <option value="model" {% if product_scope == 'model' %}selected{% endif %}>{{ 'Có trong mô hình' if lang == 'vi' else 'In model' }}</option>
+                    <option value="catalog" {% if product_scope == 'catalog' %}selected{% endif %}>{{ 'Chỉ catalog' if lang == 'vi' else 'Catalog only' }}</option>
+                </select>
+                <button class="btn btn-secondary" type="submit">{{ 'Lọc' if lang == 'vi' else 'Filter' }}</button>
+                <a class="btn btn-secondary" href="/admin/products?lang={{ lang }}">{{ 'Xóa lọc' if lang == 'vi' else 'Clear' }}</a>
+            </div>
+        </form>
 
         <div class="admin-product-grid">
             {% for product in products %}
@@ -52,6 +95,26 @@
                 </article>
             {% endfor %}
         </div>
+
+        {% if pagination and pagination.total_pages > 1 %}
+            <nav class="pagination-bar" aria-label="Pagination">
+                {% if pagination.has_prev %}
+                    <a class="pagination-link pagination-arrow" href="/admin/products?lang={{ lang }}&q={{ search_query or '' }}&scope={{ product_scope }}&page={{ pagination.prev_page }}">‹</a>
+                {% endif %}
+                {% for page_link in pagination.page_links %}
+                    {% if page_link.type == 'ellipsis' %}
+                        <span class="pagination-ellipsis">...</span>
+                    {% elif page_link.current %}
+                        <span class="pagination-current">{{ page_link.number }}</span>
+                    {% else %}
+                        <a class="pagination-link" href="/admin/products?lang={{ lang }}&q={{ search_query or '' }}&scope={{ product_scope }}&page={{ page_link.number }}">{{ page_link.number }}</a>
+                    {% endif %}
+                {% endfor %}
+                {% if pagination.has_next %}
+                    <a class="pagination-link pagination-arrow" href="/admin/products?lang={{ lang }}&q={{ search_query or '' }}&scope={{ product_scope }}&page={{ pagination.next_page }}">›</a>
+                {% endif %}
+            </nav>
+        {% endif %}
     </section>
 </section>
 {% endblock %}

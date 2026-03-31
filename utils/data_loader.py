@@ -1,6 +1,6 @@
 import csv
 
-from config import DATA_PATH, DB_CONNECT_TIMEOUT, DB_HOST, DB_NAME, DB_PASSWORD, DB_PORT, DB_USER
+from config import DB_CONNECT_TIMEOUT, DB_HOST, DB_NAME, DB_PASSWORD, DB_PORT, DB_USER, get_data_path
 
 try:
     import mysql.connector
@@ -408,7 +408,8 @@ def load_transactions():
         conn.close()
 
 
-def load_transactions_from_csv(csv_path=DATA_PATH):
+def load_transactions_from_csv(csv_path=None):
+    csv_path = csv_path or get_data_path()
     transactions = []
     with open(csv_path, encoding="utf-8-sig", newline="") as csv_file:
         reader = csv.DictReader(csv_file)
@@ -420,7 +421,8 @@ def load_transactions_from_csv(csv_path=DATA_PATH):
     return transactions
 
 
-def sync_csv_to_mysql(csv_path=DATA_PATH, replace_existing=True):
+def sync_csv_to_mysql(csv_path=None, replace_existing=True):
+    csv_path = csv_path or get_data_path()
     transactions = load_transactions_from_csv(csv_path)
     if replace_existing:
         clear_transactions()

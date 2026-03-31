@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="40" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.95">
+    <path d="M180 176h180c49 0 92 21 126 62-34 41-77 62-126 62H180z"/>
+    <rect x="180" y="176" width="52" height="248" rx="14"/>
+  </g>
+  <text x="70" y="430" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700">DIADORA</text>
+</svg>

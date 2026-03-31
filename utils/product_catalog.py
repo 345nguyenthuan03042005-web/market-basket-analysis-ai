@@ -9,6 +9,17 @@ from utils.data_loader import MySQLError, is_mysql_available, load_product_catal
 from utils.product_labels import PRODUCT_LABELS_EN
 from utils.text_utils import normalize_product_name, repair_mojibake
 
+BRAND_IMAGE_MAP = {
+    "Adidas": "uploads/products/brand-adidas.svg",
+    "New Balance": "uploads/products/brand-new-balance.svg",
+    "Nike": "uploads/products/brand-nike.svg",
+    "Under Armour": "uploads/products/brand-under-armour.svg",
+    "Silkies": "uploads/products/brand-silkies.svg",
+    "Ted Baker": "uploads/products/brand-ted-baker.svg",
+    "Puma": "uploads/products/brand-puma.svg",
+    "Diadora": "uploads/products/brand-diadora.svg",
+}
+
 
 def ensure_catalog_storage():
     os.makedirs(os.path.dirname(PRODUCT_CATALOG_PATH), exist_ok=True)
@@ -116,8 +127,14 @@ def get_en_label(product_name):
 
 def get_product_image(product_name):
     catalog_entry = get_catalog_entry(product_name)
-    if catalog_entry:
+    if catalog_entry and catalog_entry.get("image_url"):
         return catalog_entry.get("image_url")
+
+    normalized = normalize_product_name(product_name)
+    if " - " in normalized:
+        brand_name, _ = normalized.split(" - ", 1)
+        return BRAND_IMAGE_MAP.get(brand_name)
+
     return None
 
 
@@ -134,7 +151,7 @@ def list_catalog_products(model_items):
             {
                 "name_vi": name,
                 "name_en": repair_mojibake(entry.get("name_en")) or PRODUCT_LABELS_EN.get(name, name),
-                "image_url": entry.get("image_url"),
+                "image_url": get_product_image(name),
                 "in_model": name in model_name_set,
             }
         )

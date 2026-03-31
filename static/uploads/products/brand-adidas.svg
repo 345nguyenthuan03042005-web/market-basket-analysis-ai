@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="40" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.95">
+    <polygon points="180,300 250,180 320,300"/>
+    <polygon points="270,300 340,150 410,300"/>
+    <polygon points="360,300 430,120 500,300"/>
+  </g>
+  <text x="70" y="430" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">ADIDAS</text>
+</svg>
