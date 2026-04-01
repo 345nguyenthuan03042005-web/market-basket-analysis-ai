@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="auth-shell">
+    <div class="auth-copy auth-copy-rich">
+        <span class="eyebrow">{{ t.nav_login }}</span>
+        <h1>{{ t.login_title }}</h1>
+        <p>{{ t.login_text }}</p>
+
+        <div class="auth-metric-row">
+            <article class="auth-metric">
+                <span>{{ t.home_transactions }}</span>
+                <strong>{{ metadata.num_transactions }}</strong>
+            </article>
+            <article class="auth-metric">
+                <span>{{ t.home_products }}</span>
+                <strong>{{ metadata.num_items }}</strong>
+            </article>
+            <article class="auth-metric">
+                <span>{{ t.home_rules }}</span>
+                <strong>{{ metadata.num_rules }}</strong>
+            </article>
+        </div>
+
+        <div class="auth-story-card">
+            <span class="mini-label">{{ t.home_goal_label }}</span>
+            <h2>{{ t.home_goal_title }}</h2>
+            <p>{{ t.home_goal_text }}</p>
+        </div>
+
+        {% if not auth_db_ready %}
+            <div class="inline-alert">{{ t.auth_db_error }}</div>
+        {% endif %}
+    </div>
+
+    <form method="POST" class="auth-card">
+        <div class="auth-card-top">
+            <span class="mini-label">{{ t.nav_login }}</span>
+            <h2>{{ t.login_title }}</h2>
+        </div>
+
+        <input type="hidden" name="lang" value="{{ lang }}">
+        {% if next_target %}
+            <input type="hidden" name="next" value="{{ next_target }}">
+        {% endif %}
+
+        <label class="field-label" for="email">{{ t.login_email }}</label>
+        <input class="text-input" id="email" name="email" type="email" required>
+
+        <label class="field-label" for="password">{{ t.login_password }}</label>
+        <input class="text-input" id="password" name="password" type="password" required>
+
+        <button class="btn btn-primary auth-submit" type="submit">{{ t.login_submit }}</button>
+
+        <p class="auth-switch">
+            {{ t.login_switch }}
+            <a href="/register?lang={{ lang }}{% if next_target %}&next={{ next_target }}{% endif %}">{{ t.login_switch_link }}</a>
+        </p>
+    </form>
+</section>
+{% endblock %}

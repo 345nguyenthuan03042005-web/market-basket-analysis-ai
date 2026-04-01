@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-card">
+    <div class="hero-copy">
+        <span class="eyebrow">{{ t.home_eyebrow }}</span>
+        <h1>{{ t.home_title }}</h1>
+        <p>{{ t.home_text }}</p>
+
+        <div class="hero-metrics">
+            <article class="hero-metric-card">
+                <span class="mini-label">{{ t.home_transactions }}</span>
+                <strong>{{ metadata.num_transactions }}</strong>
+            </article>
+            <article class="hero-metric-card">
+                <span class="mini-label">{{ t.home_products }}</span>
+                <strong>{{ metadata.num_items }}</strong>
+            </article>
+        </div>
+
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="/recommend?lang={{ lang }}">{{ t.home_start }}</a>
+            <a class="btn btn-secondary" href="/about?lang={{ lang }}">{{ t.home_model }}</a>
+        </div>
+    </div>
+
+    <div class="hero-showcase">
+        {% for item in featured_products[:4] %}
+            <article class="hero-product-card">
+                {% if item.image_url %}
+                    <img src="{{ url_for('static', filename=item.image_url) }}" alt="{{ item.label }}" class="hero-product-image">
+                {% else %}
+                    <span class="hero-product-image product-thumb-placeholder">{{ item.label[:1] }}</span>
+                {% endif %}
+                <div class="hero-product-copy">
+                    <span class="mini-label">{{ t.result_label }}</span>
+                    <strong>{{ item.label }}</strong>
+                </div>
+            </article>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="dashboard-strip">
+    <article class="stat-chip">
+        <span>{{ t.home_transactions }}</span>
+        <strong>{{ metadata.num_transactions }}</strong>
+    </article>
+    <article class="stat-chip">
+        <span>{{ t.home_products }}</span>
+        <strong>{{ metadata.num_items }}</strong>
+    </article>
+</section>
+
+<section class="home-spotlight-grid">
+    <article class="mini-card accent-card">
+        <span class="mini-label">{{ t.home_goal_label }}</span>
+        <strong>{{ t.home_goal_title }}</strong>
+        <p>{{ t.home_goal_text }}</p>
+    </article>
+    <article class="mini-card">
+        <span class="mini-label">{{ t.home_use_label }}</span>
+        <strong>{{ t.home_use_title }}</strong>
+        <p>{{ t.home_use_text }}</p>
+    </article>
+    <article class="mini-card">
+        <span class="mini-label">{{ t.home_data_label }}</span>
+        <strong>{{ active_csv_file }}</strong>
+        <p>{{ t.home_data_text }}</p>
+    </article>
+</section>
+
+<section class="insight-panel">
+    <div class="insight-copy">
+        <span class="eyebrow">{{ t.home_stats_label }}</span>
+        <h2>{{ t.home_stats_title }}</h2>
+        <p>{{ t.home_stats_text }}</p>
+    </div>
+    <div class="preview-tags">
+        <span class="preview-title">{{ t.home_preview_title }}</span>
+        <div class="tag-row">
+            {% for item in preview_groups %}
+                <span class="tag soft-tag">{{ item }}</span>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="home-gallery-panel">
+    <div class="gallery-copy">
+        <span class="eyebrow">{{ t.home_gallery_label }}</span>
+        <h2>{{ t.home_gallery_title }}</h2>
+        <p>{{ t.home_gallery_text }}</p>
+    </div>
+    <div class="home-gallery-grid">
+        {% for item in featured_products %}
+            <article class="gallery-product-card">
+                {% if item.image_url %}
+                    <img src="{{ url_for('static', filename=item.image_url) }}" alt="{{ item.label }}" class="gallery-product-image">
+                {% else %}
+                    <span class="gallery-product-image product-thumb-placeholder">{{ item.label[:1] }}</span>
+                {% endif %}
+                <h3>{{ item.label }}</h3>
+            </article>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="feature-grid">
+    <article class="info-card">
+        <h2>{{ t.home_card_1_title }}</h2>
+        <p>{{ t.home_card_1_text }}</p>
+    </article>
+    <article class="info-card">
+        <h2>{{ t.home_card_2_title }}</h2>
+        <p>{{ t.home_card_2_text }}</p>
+    </article>
+    <article class="info-card">
+        <h2>{{ t.home_card_3_title }}</h2>
+        <p>{{ t.home_card_3_text }}</p>
+    </article>
+</section>
+
+<section class="home-cta-panel">
+    <div>
+        <span class="eyebrow">{{ t.recommend_eyebrow }}</span>
+        <h2>{{ t.home_cta_title }}</h2>
+        <p>{{ t.home_cta_text }}</p>
+    </div>
+    <a class="btn btn-primary" href="/recommend?lang={{ lang }}">{{ t.home_start }}</a>
+</section>
+{% endblock %}
