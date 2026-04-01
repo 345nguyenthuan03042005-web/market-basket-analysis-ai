@@ -11,7 +11,7 @@ AVAILABLE_CSV_FILES = [
     "transactions.csv",
 ]
 # Dataset mac dinh neu chua chon tren giao dien.
-ACTIVE_CSV_FILE = "transactions.csv"
+ACTIVE_CSV_FILE = "transactions_online_retailer.csv"
 # Demo chi chay 1 file CSV tai mot thoi diem theo config.py.
 LOCK_ACTIVE_CSV_TO_CONFIG = True
 

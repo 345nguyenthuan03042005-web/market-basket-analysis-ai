@@ -8,7 +8,7 @@ from werkzeug.utils import secure_filename
 
 from config import ALLOWED_IMAGE_EXTENSIONS, DATA_SOURCE, PRODUCT_CATALOG_PATH, PRODUCT_UPLOAD_DIR
 from utils.data_loader import MySQLError, is_mysql_available, load_product_catalog_from_db, upsert_product_catalog_in_db
-from utils.product_labels import PRODUCT_LABELS_EN
+from utils.product_labels import PRODUCT_LABELS_EN, PRODUCT_PART_LABELS_VI
 from utils.text_utils import normalize_product_name, repair_mojibake
 
 BRAND_IMAGE_MAP = {
@@ -25,6 +25,17 @@ BRAND_IMAGE_MAP = {
 LOCAL_IMAGE_MAP_CACHE = {
     "dir_mtime": None,
     "images": {},
+}
+
+VIETNAMESE_ASCII_TRANSLATION = str.maketrans(
+    {
+        chr(272): "D",
+        chr(273): "d",
+    }
+)
+
+PRODUCT_IMAGE_ALIASES = {
+    "Pullover - 1/4 Zip": ["AoChuiDauKhoa1phan4"],
 }
 
 
@@ -112,58 +123,117 @@ def save_product_image(upload):
 
 def slugify_product_name(value):
     normalized = normalize_product_name(value)
-    ascii_text = unicodedata.normalize("NFKD", normalized).encode("ascii", "ignore").decode("ascii")
+    ascii_text = (
+        unicodedata.normalize("NFKD", normalized.translate(VIETNAMESE_ASCII_TRANSLATION))
+        .encode("ascii", "ignore")
+        .decode("ascii")
+    )
     slug = re.sub(r"[^a-z0-9]+", "-", ascii_text.lower()).strip("-")
     return slug
+
+
+def compact_product_name(value):
+    return re.sub(r"[^a-z0-9]+", "", slugify_product_name(value))
+
+
+def build_lookup_keys(value):
+    slug = slugify_product_name(value)
+    compact = compact_product_name(value)
+
+    keys = []
+    if slug:
+        keys.append(slug)
+    if compact and compact not in keys:
+        keys.append(compact)
+    return keys
+
+
+def build_product_image_lookup_keys(product_name):
+    normalized = normalize_product_name(product_name)
+    keys = build_lookup_keys(normalized)
+
+    if " - " not in normalized:
+        return keys
+
+    brand_name, product_part = normalized.split(" - ", 1)
+    translated_part = repair_mojibake(PRODUCT_PART_LABELS_VI.get(product_part, ""))
+    if translated_part:
+        for value in (translated_part, f"{brand_name} {translated_part}"):
+            for key in build_lookup_keys(value):
+                if key not in keys:
+                    keys.append(key)
+
+    for alias in PRODUCT_IMAGE_ALIASES.get(product_part, []):
+        for value in (alias, f"{brand_name} {alias}"):
+            for key in build_lookup_keys(value):
+                if key not in keys:
+                    keys.append(key)
+
+    return keys
+
+
+def get_upload_dir_signature():
+    signatures = []
+    for dir_path, _, filenames in os.walk(PRODUCT_UPLOAD_DIR):
+        try:
+            dir_mtime = os.path.getmtime(dir_path)
+        except OSError:
+            dir_mtime = None
+        signatures.append((dir_path, dir_mtime, len(filenames)))
+    return tuple(signatures)
 
 
 def build_local_image_map():
     ensure_catalog_storage()
     try:
-        dir_mtime = os.path.getmtime(PRODUCT_UPLOAD_DIR)
+        dir_signature = get_upload_dir_signature()
     except OSError:
         return {}
 
-    if LOCAL_IMAGE_MAP_CACHE["dir_mtime"] == dir_mtime:
+    if LOCAL_IMAGE_MAP_CACHE["dir_mtime"] == dir_signature:
         return LOCAL_IMAGE_MAP_CACHE["images"]
 
     image_map = {}
-    for filename in os.listdir(PRODUCT_UPLOAD_DIR):
-        file_path = os.path.join(PRODUCT_UPLOAD_DIR, filename)
-        if not os.path.isfile(file_path):
-            continue
-
-        lower_name = filename.lower()
-        if "." not in lower_name:
-            continue
-
-        slug_parts = []
-        name_part = lower_name
-        while "." in name_part:
-            name_part, extension = name_part.rsplit(".", 1)
-            if extension in ALLOWED_IMAGE_EXTENSIONS or extension == "svg":
-                if name_part:
-                    slug_parts.append(name_part)
+    for dir_path, _, filenames in os.walk(PRODUCT_UPLOAD_DIR):
+        for filename in filenames:
+            file_path = os.path.join(dir_path, filename)
+            if not os.path.isfile(file_path):
                 continue
-            break
 
-        candidate_slugs = [part for part in slug_parts if part]
-        if name_part and name_part not in candidate_slugs:
-            candidate_slugs.append(name_part)
+            lower_name = filename.lower()
+            if "." not in lower_name:
+                continue
 
-        for slug in candidate_slugs:
-            image_map.setdefault(slug, f"uploads/products/{filename}")
+            relative_path = os.path.relpath(file_path, PRODUCT_UPLOAD_DIR).replace("\\", "/")
+            slug_parts = []
+            name_part = lower_name
+            while "." in name_part:
+                name_part, extension = name_part.rsplit(".", 1)
+                if extension in ALLOWED_IMAGE_EXTENSIONS or extension == "svg":
+                    if name_part:
+                        slug_parts.append(name_part)
+                    continue
+                break
 
-    LOCAL_IMAGE_MAP_CACHE["dir_mtime"] = dir_mtime
+            candidate_values = [part for part in slug_parts if part]
+            if name_part and name_part not in candidate_values:
+                candidate_values.append(name_part)
+
+            for value in candidate_values:
+                for key in build_lookup_keys(value):
+                    image_map.setdefault(key, f"uploads/products/{relative_path}")
+
+    LOCAL_IMAGE_MAP_CACHE["dir_mtime"] = dir_signature
     LOCAL_IMAGE_MAP_CACHE["images"] = image_map
     return image_map
 
 
 def find_local_product_image(product_name):
-    slug = slugify_product_name(product_name)
-    if not slug:
-        return None
-    return build_local_image_map().get(slug)
+    image_map = build_local_image_map()
+    for key in build_product_image_lookup_keys(product_name):
+        if key in image_map:
+            return image_map[key]
+    return None
 
 
 def build_catalog_map():

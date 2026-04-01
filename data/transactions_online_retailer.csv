@@ -1,4 +1,4 @@
-﻿transaction_id,items
+transaction_id,items
 13,Adidas - Cup/Band Sizes
 35,New Balance - Sports Bra
 87,Silkies - Pantyhose
@@ -14,7 +14,7 @@
 329,"New Balance - Crew,Adidas - Trunk,New Balance - Jacket,New Balance - Brief - Full Rise"
 352,"New Balance - Wire-Free,New Balance - Crewneck,New Balance - Pants"
 364,"New Balance - Hooded Jacket,New Balance - Crewneck"
-367,"Adidas - Shorts,Adidas - Jogger,Adidas - Pants,Adidas - LS Crewneck"
+367,"Adidas - Shorts,Adidas - Jogger,Adidas - Pants,Adidas - Ls Crewneck"
 399,"New Balance - Crew,New Balance - Brief"
 418,New Balance - Crewneck
 420,"Nike - Hi-Cut,Nike - Underwire,New Balance - Crew"
@@ -284,7 +284,7 @@
 7246,New Balance - Hi-Cut
 7249,"New Balance - Boxer Brief,New Balance - Crewneck"
 7316,"Puma - Tights,Under Armour - Tights"
-7330,"Adidas - Crewneck,Adidas - SS Crewneck,Adidas - Pants"
+7330,"Adidas - Crewneck,Adidas - Ss Crewneck,Adidas - Pants"
 7345,Nike - Underwire
 7357,New Balance - Crewneck
 7360,Nike - Underwire
@@ -403,7 +403,7 @@
 10075,"New Balance - Cami,New Balance - Brief"
 10096,Adidas - Full Zip
 10104,New Balance - Leggings
-10107,"Adidas - Full Zip,Adidas - SS V-Neck"
+10107,"Adidas - Full Zip,Adidas - Ss V-Neck"
 10122,"New Balance - Hipster,New Balance - V-Neck"
 10136,New Balance - Hoodie
 10149,"New Balance - V-Neck,New Balance - Boxer Brief,New Balance - Pants,New Balance - Jacket"
@@ -428,7 +428,7 @@
 10689,"New Balance - Wire-Free,New Balance - Pants"
 10693,Silkies - Pantyhose
 10739,"New Balance - V-Neck,New Balance - Jogger,New Balance - Pants"
-10763,"Adidas - SS V-Neck,Adidas - Crewneck,Adidas - Capri,Adidas - Leggings/Tights,Adidas - Shorts,Adidas - V-Neck"
+10763,"Adidas - Ss V-Neck,Adidas - Crewneck,Adidas - Capri,Adidas - Leggings/Tights,Adidas - Shorts,Adidas - V-Neck"
 10796,"New Balance - Underwire,Adidas - Jogger"
 10842,New Balance - Bikini
 10849,"Under Armour - Brief,Under Armour - Crewneck"
@@ -459,7 +459,7 @@
 11573,"Adidas - Pants,Adidas - Shorts"
 11631,Nike - Sports Bra
 11679,New Balance - Sports Bra
-11685,"Diadora - Crewneck,Adidas - Shorts,Adidas - LS Crewneck"
+11685,"Diadora - Crewneck,Adidas - Shorts,Adidas - Ls Crewneck"
 11762,Nike - Wire-Free
 11802,"New Balance - V-Neck,New Balance - Crew,New Balance - Sports Bra"
 11837,"Adidas - Jogger,Adidas - Leggings/Tights,Adidas - Jacket"
@@ -524,7 +524,7 @@
 13223,New Balance - Crewneck
 13263,"New Balance - Boxer Brief,New Balance - Low Cut,New Balance - Crew"
 13366,"New Balance - Bikini,New Balance - Boyshort"
-13378,"Adidas - LS Crewneck,New Balance - Crewneck,Adidas - Jogger"
+13378,"Adidas - Ls Crewneck,New Balance - Crewneck,Adidas - Jogger"
 13393,"New Balance - Hi-Cut,New Balance - Boxer Brief,Nike - Sports Bra"
 13403,"Nike - Underwire,New Balance - Knee High"
 13407,New Balance - Brief
@@ -639,7 +639,7 @@
 16101,Silkies - Pantyhose
 16115,Silkies - Pantyhose
 16126,New Balance - V-Neck
-16177,"Adidas - LS Crewneck,Adidas - Pants,Adidas - Hoodie"
+16177,"Adidas - Ls Crewneck,Adidas - Pants,Adidas - Hoodie"
 16185,Nike - Underwire
 16188,Nike - Underwire
 16263,Silkies - Pantyhose
@@ -673,7 +673,7 @@
 16856,New Balance - Crewneck
 16868,New Balance - Wire-Free
 16873,Silkies - Pantyhose
-16878,"Adidas - LS Crewneck,Adidas - LS V-Neck"
+16878,"Adidas - Ls Crewneck,Adidas - Ls V-Neck"
 16887,New Balance - Pants
 16895,Nike - Sports Bra
 16897,"New Balance - Hi-Cut,New Balance - Pants"
@@ -843,7 +843,7 @@
 20501,Nike - Wire-Free
 20514,"Adidas - Tank,Adidas - Shorts,Adidas - Sports Bra"
 20517,"New Balance - Brief,New Balance - Pants"
-20545,"Adidas - LS Crewneck,Adidas - Crewneck,Adidas - Jacket"
+20545,"Adidas - Ls Crewneck,Adidas - Crewneck,Adidas - Jacket"
 20558,New Balance - Boxer Brief
 20577,New Balance - Boxer Brief
 20582,New Balance - Crewneck
@@ -939,7 +939,7 @@
 22868,New Balance - Boxer Brief
 22949,"New Balance - Crew,New Balance - Boxer Brief,New Balance - Crewneck"
 22963,"Under Armour - Crewneck,Under Armour - V-Neck"
-22972,"Adidas - Crewneck,Adidas - LS Crewneck,Adidas - Pants"
+22972,"Adidas - Crewneck,Adidas - Ls Crewneck,Adidas - Pants"
 23036,"New Balance - Wire-Free,Silkies - Thigh High,New Balance - Knee High,New Balance - Tank,New Balance - Underwire"
 23060,New Balance - Hoodie
 23075,"New Balance - Brief,Nike - Underwire"
@@ -995,7 +995,7 @@
 24290,Under Armour - Wire-Free
 24291,Nike - Sports Bra
 24315,Silkies - Pantyhose
-24358,"Adidas - LS V-Neck,Adidas - Pants,Adidas - Jacket"
+24358,"Adidas - Ls V-Neck,Adidas - Pants,Adidas - Jacket"
 24434,New Balance - Crewneck
 24519,Adidas - Cup/Band Sizes
 24526,New Balance - Boxer
@@ -1003,7 +1003,7 @@
 24567,Adidas - Tank
 24630,Adidas - Cup/Band Sizes
 24664,"Silkies - Pantyhose,Nike - Underwire"
-24676,"Adidas - Crewneck,Adidas - LS Crewneck"
+24676,"Adidas - Crewneck,Adidas - Ls Crewneck"
 24711,New Balance - Crewneck
 24719,"New Balance - V-Neck,New Balance - Underwire,Adidas - Cup/Band Sizes"
 24795,Under Armour - V-Neck
@@ -1219,7 +1219,7 @@
 30505,"Silkies - Thigh High,New Balance - Pants,New Balance - Crewneck"
 30574,Adidas - Polo
 30577,New Balance - Pants
-30601,"New Balance - V-Neck,New Balance - Crewneck,Adidas - LS Crewneck"
+30601,"New Balance - V-Neck,New Balance - Crewneck,Adidas - Ls Crewneck"
 30605,"Under Armour - Crewneck,Under Armour - Pants"
 30661,Under Armour - Sports Bra
 30680,"Under Armour - Shorts,New Balance - Brief"
@@ -1529,7 +1529,7 @@
 37658,Adidas - Cup/Band Sizes
 37663,New Balance - Bikini
 37671,Nike - Wire-Free
-37706,"Adidas - Crewneck,New Balance - Hi-Cut,Adidas - SS V-Neck"
+37706,"Adidas - Crewneck,New Balance - Hi-Cut,Adidas - Ss V-Neck"
 37743,New Balance - Crewneck
 37768,Adidas - Leggings/Tights
 37769,Adidas - Shorts
@@ -1665,7 +1665,7 @@
 41240,Silkies - Pantyhose
 41249,"New Balance - Crewneck,Adidas - Crewneck"
 41294,Silkies - Pantyhose
-41300,Adidas - SS V-Neck
+41300,Adidas - Ss V-Neck
 41304,New Balance - Crewneck
 41310,Under Armour - Pants
 41391,New Balance - V-Neck
@@ -1790,7 +1790,7 @@
 44679,New Balance - Skirt
 44687,New Balance - Crewneck
 44700,New Balance - Jacket
-44725,Adidas - SS Crewneck
+44725,Adidas - Ss Crewneck
 44762,"New Balance - Boxer Brief,New Balance - V-Neck"
 44823,"New Balance - Crew,New Balance - V-Neck"
 44842,Nike - Sports Bra
@@ -1890,7 +1890,7 @@
 47194,Silkies - Pantyhose
 47197,New Balance - Hoodie
 47256,New Balance - Tank
-47263,Adidas - LS V-Neck
+47263,Adidas - Ls V-Neck
 47278,"Adidas - Cap,Adidas - Jacket"
 47291,"New Balance - V-Neck,Silkies - Pantyhose"
 47294,"New Balance - Crewneck,New Balance - Bikini,New Balance - Wire-Free"
@@ -2077,7 +2077,7 @@
 51461,Nike - Brief
 51497,"New Balance - Sports Bra,New Balance - Tank"
 51507,New Balance - Crewneck
-51523,"Adidas - SS Crewneck,Adidas - Crewneck"
+51523,"Adidas - Ss Crewneck,Adidas - Crewneck"
 51540,Nike - Brief
 51576,"Nike - Wire-Free,New Balance - Wire-Free"
 51611,"New Balance - Boxer Brief,New Balance - Boxer"
@@ -2137,7 +2137,7 @@
 53024,New Balance - Bikini
 53085,New Balance - Sports Bra
 53113,New Balance - Jogger
-53128,Adidas - SS Crewneck
+53128,Adidas - Ss Crewneck
 53152,"New Balance - Underwire,Nike - Strapless"
 53153,Adidas - Crew
 53158,"New Balance - Polo,New Balance - Crewneck,New Balance - Pants,New Balance - Brief - Full Rise,New Balance - Jacket"
@@ -2266,7 +2266,7 @@
 56052,New Balance - Shorts
 56096,Nike - Underwire
 56120,New Balance - V-Neck
-56172,"Adidas - Shorts,Adidas - LS Crewneck"
+56172,"Adidas - Shorts,Adidas - Ls Crewneck"
 56200,New Balance - Wire-Free
 56233,"New Balance - Crewneck,New Balance - Pants"
 56299,New Balance - V-Neck
@@ -2753,12 +2753,12 @@
 68460,"Silkies - Pantyhose,Under Armour - Jogger,Under Armour - V-Neck,Under Armour - Brief"
 68469,"New Balance - Crewneck,New Balance - Hi-Cut,Silkies - Pantyhose,New Balance - Tights"
 68487,Silkies - Pantyhose
-68509,"Adidas - Pants,Adidas - Crewneck,Adidas - LS Crewneck,Adidas - SS Crewneck"
+68509,"Adidas - Pants,Adidas - Crewneck,Adidas - Ls Crewneck,Adidas - Ss Crewneck"
 68527,Adidas - Shorts
 68549,Nike - Brief
 68554,Adidas - Sports Bra
 68572,New Balance - Low Rise Brief
-68583,"Adidas - Pants,Adidas - LS Crewneck,Adidas - Cup/Band Sizes,Adidas - Racerback"
+68583,"Adidas - Pants,Adidas - Ls Crewneck,Adidas - Cup/Band Sizes,Adidas - Racerback"
 68589,"Silkies - Pantyhose,New Balance - Knee High"
 68681,New Balance - Wire-Free
 68692,New Balance - V-Neck
@@ -2883,7 +2883,7 @@
 71769,New Balance - Brief - Full Rise
 71781,New Balance - Brief - Full Rise
 71810,New Balance - Knee High
-71851,"Adidas - Pants,Adidas - SS V-Neck,New Balance - V-Neck,Adidas - Hooded Jacket"
+71851,"Adidas - Pants,Adidas - Ss V-Neck,New Balance - V-Neck,Adidas - Hooded Jacket"
 71946,Nike - Wire-Free
 71975,New Balance - Bikini
 72058,"Adidas - Racerback,Adidas - Leggings/Tights"
@@ -3012,7 +3012,7 @@
 76025,Silkies - Pantyhose
 76060,Nike - Sports Bra
 76092,Nike - Wire-Free
-76137,"Adidas - LS V-Neck,Adidas - Crewneck,Adidas - Pants,Adidas - SS Crewneck"
+76137,"Adidas - Ls V-Neck,Adidas - Crewneck,Adidas - Pants,Adidas - Ss Crewneck"
 76144,"Nike - Strapless,Nike - Underwire"
 76176,"Nike - Sports Bra,New Balance - V-Neck,Nike - Brief"
 76193,Nike - Wire-Free
@@ -3353,9 +3353,9 @@
 84262,"Adidas - Shorts,Adidas - Pants"
 84272,Nike - Underwire
 84275,New Balance - Crewneck
-84284,"Adidas - Pants,Adidas - Crewneck,Adidas - LS Crewneck"
+84284,"Adidas - Pants,Adidas - Crewneck,Adidas - Ls Crewneck"
 84285,Under Armour - Brief
-84348,"Adidas - Shorts,Adidas - SS Crewneck"
+84348,"Adidas - Shorts,Adidas - Ss Crewneck"
 84361,Nike - Underwire
 84370,Silkies - Pantyhose
 84390,"New Balance - Boxer Brief,New Balance - Crewneck"
@@ -3596,7 +3596,7 @@
 90575,New Balance - Low Rise Brief
 90599,"Nike - Underwire,New Balance - Underwire"
 90698,"New Balance - Boxer Brief,New Balance - Over The Calf"
-90703,Adidas - SS Crewneck
+90703,Adidas - Ss Crewneck
 90719,New Balance - Sports Bra
 90730,New Balance - Brief
 90740,Under Armour - Pants
@@ -3643,7 +3643,7 @@
 91834,"New Balance - Wire-Free,New Balance - Jogger,New Balance - Underwire,New Balance - Hi-Cut,New Balance - Low Rise Brief"
 91851,"New Balance - Crewneck,New Balance - Brief"
 91860,"New Balance - Wire-Free,New Balance - Brief"
-91881,"Adidas - Crewneck,Adidas - SS Crewneck"
+91881,"Adidas - Crewneck,Adidas - Ss Crewneck"
 91965,New Balance - Jogger
 92001,Adidas - Racerback
 92007,New Balance - Crewneck
@@ -3828,7 +3828,7 @@
 96381,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Brief,New Balance - Pants"
 96451,New Balance - Boxer Brief
 96453,Silkies - Knee High
-96472,"Adidas - V-Neck,Adidas - SS V-Neck,New Balance - V-Neck"
+96472,"Adidas - V-Neck,Adidas - Ss V-Neck,New Balance - V-Neck"
 96506,"Puma - Thigh High,Silkies - Pantyhose"
 96524,"New Balance - V-Neck,New Balance - Leggings/Tights"
 96577,Nike - Sports Bra
@@ -3837,7 +3837,7 @@
 96664,Nike - Wire-Free
 96700,"New Balance - Wire-Free,New Balance - Crewneck,New Balance - Henley"
 96702,"New Balance - Pants,New Balance - Crewneck"
-96718,"Adidas - SS Crewneck,Adidas - Jacket"
+96718,"Adidas - Ss Crewneck,Adidas - Jacket"
 96744,New Balance - Brief - Full Rise
 96748,New Balance - Pants
 96756,New Balance - Crewneck
@@ -4070,7 +4070,7 @@
 102477,Nike - Underwire
 102495,"New Balance - Jacket,New Balance - Wire-Free,New Balance - Crewneck,Nike - Wire-Free"
 102504,Silkies - Pantyhose
-102511,"Adidas - SS V-Neck,Adidas - Leggings/Tights,Adidas - Crewneck"
+102511,"Adidas - Ss V-Neck,Adidas - Leggings/Tights,Adidas - Crewneck"
 102539,"Under Armour - Pants,Under Armour - Brief"
 102544,New Balance - Pants
 102555,Diadora - Crewneck
@@ -4423,7 +4423,7 @@
 111240,New Balance - Hipster
 111254,New Balance - Thigh High
 111258,"Under Armour - Brief,Under Armour - Jogger"
-111277,"Adidas - Crewneck,Adidas - Crew,Adidas - LS Crewneck"
+111277,"Adidas - Crewneck,Adidas - Crew,Adidas - Ls Crewneck"
 111299,"New Balance - Crewneck,New Balance - Tank,New Balance - Hipster"
 111301,Nike - Brief
 111305,"New Balance - Jacket,New Balance - V-Neck,New Balance - Crewneck"
@@ -4439,7 +4439,7 @@
 111526,Nike - Sports Bra
 111536,Nike - Wire-Free
 111538,Adidas - Cup/Band Sizes
-111540,"Adidas - SS Crewneck,Adidas - Crewneck"
+111540,"Adidas - Ss Crewneck,Adidas - Crewneck"
 111546,Silkies - Pantyhose
 111562,Adidas - Full Zip
 111611,Adidas - Cup/Band Sizes
@@ -4448,7 +4448,7 @@
 111649,Nike - Brief
 111666,Adidas - Shorts
 111685,New Balance - Shorts
-111702,Adidas - SS V-Neck
+111702,Adidas - Ss V-Neck
 111716,New Balance - Crewneck
 111738,New Balance - Wire-Free
 111747,"Adidas - Cup/Band Sizes,New Balance - Crewneck"
@@ -4575,13 +4575,13 @@
 114974,New Balance - Knee High
 115036,"Under Armour - V-Neck,New Balance - Crewneck"
 115096,"Nike - Sports Bra,Adidas - Cami"
-115108,Adidas - SS Crewneck
+115108,Adidas - Ss Crewneck
 115171,"New Balance - Boxer Brief,New Balance - Crewneck"
 115245,New Balance - Crewneck
 115265,New Balance - Crewneck
 115287,"New Balance - Shorts,New Balance - Crewneck"
 115302,Adidas - Racerback
-115305,"Adidas - SS V-Neck,Under Armour - Jogger"
+115305,"Adidas - Ss V-Neck,Under Armour - Jogger"
 115348,"New Balance - Tank,New Balance - Crewneck,New Balance - Over The Calf"
 115351,"Adidas - V-Neck,Adidas - Shorts,Adidas - Leggings/Tights"
 115357,Silkies - Pantyhose
@@ -4644,8 +4644,8 @@
 116712,New Balance - Ankle
 116810,"Nike - Sports Bra,New Balance - Ankle"
 116850,New Balance - Jogger
-116852,"Adidas - SS Crewneck,Adidas - Jogger"
-116857,Adidas - SS Crewneck
+116852,"Adidas - Ss Crewneck,Adidas - Jogger"
+116857,Adidas - Ss Crewneck
 116913,"New Balance - Visor,New Balance - Boxer Brief,New Balance - Crewneck"
 116933,New Balance - Crewneck
 116970,New Balance - Tank
@@ -4780,7 +4780,7 @@
 119805,New Balance - Crewneck
 119813,Nike - Underwire
 119825,New Balance - Brief - Full Rise
-119840,"Adidas - LS Crewneck,Adidas - Crewneck"
+119840,"Adidas - Ls Crewneck,Adidas - Crewneck"
 119865,"New Balance - Boxer Brief,Nike - Underwire"
 119903,New Balance - Crewneck
 119987,Adidas - Racerback
@@ -4862,7 +4862,7 @@
 121962,New Balance - Crewneck
 121984,Adidas - Shorts
 121987,Nike - Underwire
-122005,"New Balance - Crew,Adidas - SS Crewneck,Adidas - Crew"
+122005,"New Balance - Crew,Adidas - Ss Crewneck,Adidas - Crew"
 122015,Adidas - Shorts
 122021,New Balance - Wire-Free
 122022,"New Balance - Crewneck,Silkies - Pantyhose"
@@ -5049,7 +5049,7 @@
 126753,New Balance - Shorts
 126798,Under Armour - Pants
 126819,New Balance - Brief
-126841,"Adidas - SS Crewneck,Adidas - Jogger,Adidas - Shorts,Adidas - Tank"
+126841,"Adidas - Ss Crewneck,Adidas - Jogger,Adidas - Shorts,Adidas - Tank"
 126844,"New Balance - Pants,New Balance - Crewneck"
 126845,Nike - Brief
 126851,New Balance - Crewneck
@@ -5285,7 +5285,7 @@
 132141,Nike - Underwire
 132165,Under Armour - Sports Bra
 132173,"Silkies - Pantyhose,New Balance - V-Neck"
-132200,Adidas - SS Crewneck
+132200,Adidas - Ss Crewneck
 132219,"New Balance - Crewneck,New Balance - Shorts,New Balance - Pants"
 132225,Nike - Wire-Free
 132231,"New Balance - V-Neck,Adidas - Cup/Band Sizes"
@@ -5440,7 +5440,7 @@
 135991,"Nike - Underwire,Nike - Strapless,Nike - Brief"
 135996,"Under Armour - Crewneck,Under Armour - Pants"
 136018,"New Balance - Crewneck,New Balance - Underwire"
-136064,Adidas - SS Crewneck
+136064,Adidas - Ss Crewneck
 136068,"Under Armour - Hoodie,Under Armour - V-Neck"
 136079,"Nike - Sports Bra,New Balance - Brief"
 136100,Under Armour - Knee High
@@ -5567,7 +5567,7 @@
 139242,New Balance - V-Neck
 139301,New Balance - Crewneck
 139337,Nike - Wire-Free
-139344,"Adidas - SS Crewneck,Adidas - Pants"
+139344,"Adidas - Ss Crewneck,Adidas - Pants"
 139400,Nike - Sports Bra
 139412,"New Balance - Hi-Cut,New Balance - Underwire"
 139418,New Balance - Hooded Jacket
@@ -5702,14 +5702,14 @@
 142781,"New Balance - Boxer,Under Armour - Brief,New Balance - Crewneck,New Balance - Jogger"
 142871,"New Balance - Wire-Free,Silkies - Pantyhose"
 142995,"Adidas - Jogger,Adidas - Crew"
-143001,Adidas - SS V-Neck
+143001,Adidas - Ss V-Neck
 143028,Nike - Underwire
 143082,"Under Armour - V-Neck,Under Armour - Crewneck,Under Armour - Jogger"
 143147,"New Balance - Jacket,New Balance - Wire-Free"
 143148,Nike - Brief
 143205,Nike - Wire-Free
 143223,New Balance - Tank
-143237,"Adidas - SS Crewneck,Adidas - Crewneck"
+143237,"Adidas - Ss Crewneck,Adidas - Crewneck"
 143269,New Balance - Underwire
 143292,New Balance - Crewneck
 143318,"New Balance - V-Neck,New Balance - Crewneck"
@@ -5815,7 +5815,7 @@
 145738,New Balance - Crewneck
 145740,Adidas - Shorts
 145806,Nike - Underwire
-145812,"Adidas - SS Crewneck,Adidas - Crewneck,Adidas - Pants"
+145812,"Adidas - Ss Crewneck,Adidas - Crewneck,Adidas - Pants"
 145819,Puma - Thigh High
 145848,Adidas - Pants
 145895,Under Armour - Sports Bra
@@ -5925,7 +5925,7 @@
 148649,Nike - Underwire
 148713,Under Armour - V-Neck
 148733,New Balance - Crewneck
-148778,"Adidas - Pants,Adidas - SS V-Neck"
+148778,"Adidas - Pants,Adidas - Ss V-Neck"
 148799,New Balance - Pants
 148805,New Balance - Knee High
 148806,"Adidas - Crewneck,Adidas - Pants"
@@ -6002,7 +6002,7 @@
 150465,Silkies - Pantyhose
 150493,Nike - Sports Bra
 150518,New Balance - Brief - Full Rise
-150524,Adidas - SS V-Neck
+150524,Adidas - Ss V-Neck
 150552,Silkies - Pantyhose
 150565,New Balance - Crewneck
 150567,"Nike - Sports Bra,New Balance - Hi-Cut"
@@ -6087,7 +6087,7 @@
 152598,"Under Armour - Jogger,Under Armour - Tank"
 152605,"New Balance - Crewneck,New Balance - Pants"
 152647,New Balance - Boxer
-152665,Adidas - SS Crewneck
+152665,Adidas - Ss Crewneck
 152668,"Adidas - Shorts,Adidas - V-Neck,Adidas - Leggings/Tights"
 152695,New Balance - Crewneck
 152697,"Adidas - Cup/Band Sizes,Adidas - Racerback"
@@ -6145,7 +6145,7 @@
 154129,New Balance - Wire-Free
 154152,Nike - Wire-Free
 154181,New Balance - Crewneck
-154207,"New Balance - Visor,Adidas - Crewneck,Adidas - SS Crewneck"
+154207,"New Balance - Visor,Adidas - Crewneck,Adidas - Ss Crewneck"
 154216,"Under Armour - V-Neck,Under Armour - Crewneck"
 154275,"New Balance - Visor,New Balance - Footie"
 154295,Silkies - Pantyhose
@@ -6164,7 +6164,7 @@
 154807,"Under Armour - Jogger,Under Armour - Crewneck,Under Armour - Pants,Under Armour - Wire-Free"
 154809,Nike - Brief
 154858,Under Armour - Jogger
-154864,"Adidas - LS Crewneck,Adidas - Tank,Adidas - Shorts"
+154864,"Adidas - Ls Crewneck,Adidas - Tank,Adidas - Shorts"
 154890,Under Armour - Sports Bra
 154963,Adidas - Pants
 154982,"Silkies - Pantyhose,New Balance - Knee High"
@@ -6281,7 +6281,7 @@
 157816,Silkies - Knee High
 157823,New Balance - Boxer
 157825,"Under Armour - V-Neck,Under Armour - Crewneck,Under Armour - Tank"
-157827,"Adidas - Shorts,Adidas - SS V-Neck"
+157827,"Adidas - Shorts,Adidas - Ss V-Neck"
 157829,New Balance - Shorts
 157854,New Balance - Wire-Free
 157896,Silkies - Pantyhose
@@ -6550,7 +6550,7 @@
 164585,New Balance - V-Neck
 164605,Nike - Sports Bra
 164615,"New Balance - Boxer Brief,New Balance - Crewneck"
-164639,"Adidas - Hoodie,Adidas - LS Crewneck"
+164639,"Adidas - Hoodie,Adidas - Ls Crewneck"
 164658,"New Balance - Crewneck,New Balance - V-Neck"
 164664,"Nike - Wire-Free,Nike - Underwire,Nike - Jogger"
 164674,New Balance - Boxer Brief
@@ -6559,7 +6559,7 @@
 164737,Nike - Underwire
 164795,Silkies - Pantyhose
 164844,New Balance - Crewneck
-164860,Adidas - LS Crewneck
+164860,Adidas - Ls Crewneck
 164917,New Balance - Tank
 164919,New Balance - Crewneck
 164949,New Balance - Crewneck
@@ -6638,7 +6638,7 @@
 166969,"New Balance - Brief,New Balance - V-Neck,New Balance - Sports Bra,New Balance - Crew,New Balance - Ankle"
 166976,Under Armour - Sports Bra
 167013,Adidas - Pants
-167055,"Adidas - Pants,Adidas - Ankle,Adidas - SS V-Neck,Adidas - Crewneck,Adidas - Crew"
+167055,"Adidas - Pants,Adidas - Ankle,Adidas - Ss V-Neck,Adidas - Crewneck,Adidas - Crew"
 167097,Under Armour - Pants
 167144,"New Balance - Crewneck,New Balance - Underwire"
 167211,"Under Armour - Hoodie,New Balance - Jacket"
@@ -6717,7 +6717,7 @@
 168915,"New Balance - Ankle,New Balance - Brief - Full Rise"
 168926,Silkies - Pantyhose
 168942,"New Balance - V-Neck,Adidas - Racerback,New Balance - Tank"
-168946,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - SS Crewneck"
+168946,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Ss Crewneck"
 168963,Nike - Underwire
 168964,Under Armour - V-Neck
 168972,"New Balance - Bikini,New Balance - Crewneck,New Balance - V-Neck"
@@ -6748,7 +6748,7 @@
 169525,Nike - Underwire
 169533,New Balance - Crewneck
 169536,"Under Armour - Jogger,Under Armour - Crewneck,Under Armour - V-Neck"
-169578,"Adidas - SS Crewneck,Adidas - Crewneck"
+169578,"Adidas - Ss Crewneck,Adidas - Crewneck"
 169591,New Balance - Boxer
 169593,Nike - Underwire
 169698,Nike - Underwire
@@ -6863,7 +6863,7 @@
 172586,Under Armour - Pants
 172607,"Under Armour - V-Neck,Under Armour - Crewneck"
 172656,Silkies - Pantyhose
-172687,"New Balance - Tank,Adidas - Shorts,Adidas - Tank,New Balance - V-Neck,Adidas - V-Neck,Adidas - SS V-Neck"
+172687,"New Balance - Tank,Adidas - Shorts,Adidas - Tank,New Balance - V-Neck,Adidas - V-Neck,Adidas - Ss V-Neck"
 172724,"Nike - Underwire,New Balance - Underwire,New Balance - Wire-Free"
 172767,"Silkies - Pantyhose,Under Armour - Knee High"
 172769,New Balance - Sports Bra
@@ -6973,7 +6973,7 @@
 175145,New Balance - Crewneck
 175172,New Balance - Boxer
 175213,New Balance - Ankle
-175233,"Adidas - Shorts,Adidas - LS Crewneck,Adidas - SS Crewneck"
+175233,"Adidas - Shorts,Adidas - Ls Crewneck,Adidas - Ss Crewneck"
 175242,Nike - Underwire
 175294,New Balance - Boxer
 175315,New Balance - Jogger
@@ -6985,9 +6985,9 @@
 175439,Puma - Swimsuit
 175487,Silkies - Pantyhose
 175491,New Balance - Crewneck
-175505,"Adidas - Pants,Adidas - SS Crewneck"
+175505,"Adidas - Pants,Adidas - Ss Crewneck"
 175531,New Balance - Shorts
-175544,"Adidas - SS Crewneck,Adidas - Shorts"
+175544,"Adidas - Ss Crewneck,Adidas - Shorts"
 175548,Nike - Brief
 175582,"Nike - Strapless,Nike - Wire-Free,Nike - Underwire"
 175591,New Balance - Polo
@@ -7093,7 +7093,7 @@
 178256,New Balance - Crewneck
 178262,"Under Armour - Crewneck,Nike - Brief"
 178370,New Balance - Crew
-178418,"Adidas - SS Crewneck,Adidas - Crewneck"
+178418,"Adidas - Ss Crewneck,Adidas - Crewneck"
 178458,"New Balance - Jacket,New Balance - Hoodie,New Balance - Brief - Full Rise"
 178486,"Adidas - Racerback,Adidas - Crewneck,Adidas - Sports Bra,Adidas - Jogger"
 178508,New Balance - Crewneck
@@ -7182,7 +7182,7 @@
 180915,Adidas - Pants
 180925,Nike - Underwire
 181004,"Under Armour - Shorts,Under Armour - Jogger,Under Armour - V-Neck,Under Armour - Pants"
-181007,"Adidas - SS Crewneck,Adidas - Pants"
+181007,"Adidas - Ss Crewneck,Adidas - Pants"
 181026,"Silkies - Pantyhose,Adidas - Cap,Adidas - Racerback"
 181041,"New Balance - Polo,New Balance - Crewneck"
 181046,New Balance - Pants
@@ -7435,7 +7435,7 @@
 186931,New Balance - Boxer
 186980,"Nike - Underwire,New Balance - Underwire"
 186993,New Balance - Boxer Brief
-187038,Adidas - LS Crewneck
+187038,Adidas - Ls Crewneck
 187086,New Balance - Crewneck
 187135,"New Balance - Tank,New Balance - Crewneck"
 187156,New Balance - Wire-Free
@@ -7472,7 +7472,7 @@
 187776,Nike - Underwire
 187793,New Balance - Wire-Free
 187848,"Adidas - Jogger,Adidas - Pants"
-187852,"Adidas - Racerback,Adidas - Pullover - 1/4 Zip,Adidas - SS Crewneck"
+187852,"Adidas - Racerback,Adidas - Pullover - 1/4 Zip,Adidas - Ss Crewneck"
 187862,"Nike - Underwire,Nike - Sports Bra,Under Armour - Pants,Under Armour - Shorts"
 187881,"New Balance - Hoodie,New Balance - Jogger"
 187944,Adidas - Racerback
@@ -7617,7 +7617,7 @@
 191271,New Balance - Underwire
 191342,Nike - Strapless
 191351,New Balance - Hipster
-191355,"Adidas - Pants,Adidas - SS V-Neck,New Balance - Wire-Free,New Balance - Jogger"
+191355,"Adidas - Pants,Adidas - Ss V-Neck,New Balance - Wire-Free,New Balance - Jogger"
 191401,Adidas - Tank
 191479,Under Armour - Hoodie
 191522,New Balance - Boxer
@@ -7721,7 +7721,7 @@
 194123,Nike - Underwire
 194158,"New Balance - Brief,New Balance - Skirt,New Balance - Crewneck,New Balance - Ankle,New Balance - Pants,New Balance - V-Neck"
 194241,"New Balance - Wire-Free,New Balance - Crewneck"
-194246,"Nike - Brief,New Balance - V-Neck,Adidas - SS V-Neck,Adidas - V-Neck"
+194246,"Nike - Brief,New Balance - V-Neck,Adidas - Ss V-Neck,Adidas - V-Neck"
 194264,"Adidas - Pants,Adidas - Crew,New Balance - V-Neck,New Balance - Boxer Brief"
 194272,Nike - Wire-Free
 194291,New Balance - Crewneck
@@ -7734,7 +7734,7 @@
 194486,New Balance - Shorts
 194517,Silkies - Pantyhose
 194521,Nike - Underwire
-194540,Adidas - SS Crewneck
+194540,Adidas - Ss Crewneck
 194547,New Balance - Crewneck
 194570,New Balance - Bikini
 194571,Nike - Brief
@@ -7905,7 +7905,7 @@
 198720,"New Balance - V-Neck,New Balance - Crewneck,New Balance - Jogger"
 198735,"New Balance - Boxer Brief,New Balance - Boxer"
 198782,New Balance - Brief - Full Rise
-198809,"Adidas - Ankle,Adidas - Sports Bra,Adidas - SS Crewneck,Adidas - Shorts"
+198809,"Adidas - Ankle,Adidas - Sports Bra,Adidas - Ss Crewneck,Adidas - Shorts"
 198874,"Nike - Sports Bra,New Balance - Brief - Full Rise"
 198886,New Balance - Bikini
 198918,New Balance - Crewneck
@@ -8056,7 +8056,7 @@
 202991,Nike - Sports Bra
 202997,Nike - Brief
 203040,"New Balance - Crewneck,New Balance - Crew"
-203084,"Adidas - SS V-Neck,Adidas - Crewneck"
+203084,"Adidas - Ss V-Neck,Adidas - Crewneck"
 203128,New Balance - Crewneck
 203139,"Under Armour - Crewneck,Under Armour - V-Neck"
 203145,New Balance - Pants
@@ -8206,7 +8206,7 @@
 206328,New Balance - Sports Bra
 206400,New Balance - V-Neck
 206409,Under Armour - Crewneck
-206433,"New Balance - Crewneck,Adidas - SS Crewneck"
+206433,"New Balance - Crewneck,Adidas - Ss Crewneck"
 206436,New Balance - Hoodie
 206452,Under Armour - Pants
 206470,New Balance - Crewneck
@@ -8274,7 +8274,7 @@
 207835,Nike - Sports Bra
 207848,New Balance - Brief - Full Rise
 207862,"New Balance - Pajama Set,New Balance - Pants"
-207872,"Adidas - SS Crewneck,Adidas - Pants,Adidas - SS V-Neck"
+207872,"Adidas - Ss Crewneck,Adidas - Pants,Adidas - Ss V-Neck"
 207883,Nike - Underwire
 207915,New Balance - Brief
 207948,New Balance - Crewneck
@@ -8298,7 +8298,7 @@
 208380,"Adidas - Pants,New Balance - Boxer Brief,New Balance - Bikini,New Balance - Boxer"
 208394,Adidas - Cup/Band Sizes
 208404,Nike - Underwire
-208409,"Adidas - SS Crewneck,Adidas - Crewneck,Adidas - Jacket"
+208409,"Adidas - Ss Crewneck,Adidas - Crewneck,Adidas - Jacket"
 208433,Under Armour - V-Neck
 208477,Silkies - Pantyhose
 208478,New Balance - Crewneck
@@ -8344,7 +8344,7 @@
 209219,New Balance - Tank
 209226,Under Armour - Dress
 209231,New Balance - Wire-Free
-209237,"Adidas - Crewneck,Adidas - SS Crewneck,Adidas - Cup/Band Sizes,Adidas - Jogger"
+209237,"Adidas - Crewneck,Adidas - Ss Crewneck,Adidas - Cup/Band Sizes,Adidas - Jogger"
 209274,New Balance - Crewneck
 209415,Nike - Underwire
 209427,"Nike - Wire-Free,Nike - Underwire"
@@ -8371,7 +8371,7 @@
 210079,New Balance - Brief - Full Rise
 210135,Under Armour - V-Neck
 210147,New Balance - Boyshort
-210185,"Adidas - SS Crewneck,New Balance - Crewneck,New Balance - V-Neck"
+210185,"Adidas - Ss Crewneck,New Balance - Crewneck,New Balance - V-Neck"
 210213,"New Balance - Crewneck,New Balance - Jacket,New Balance - V-Neck,New Balance - Crew"
 210227,Under Armour - Sports Bra
 210236,Under Armour - Pants
@@ -8782,12 +8782,12 @@
 220867,New Balance - Hoodie
 220883,"New Balance - Sports Bra,New Balance - Crewneck"
 220886,New Balance - Bikini
-220904,"Adidas - LS Crewneck,Adidas - Pants"
+220904,"Adidas - Ls Crewneck,Adidas - Pants"
 220905,Nike - Strapless
 220941,"New Balance - Hi-Cut,New Balance - Knee High"
 220990,Nike - Underwire
 221028,New Balance - Brief
-221036,"New Balance - Shorts,New Balance - Tank,New Balance - Crewneck,New Balance - Jogger,Nike - Wire-Free,Adidas - SS V-Neck,Adidas - Tank,Adidas - Cup/Band Sizes,Adidas - Shorts,New Balance - Henley,Adidas - Racerback"
+221036,"New Balance - Shorts,New Balance - Tank,New Balance - Crewneck,New Balance - Jogger,Nike - Wire-Free,Adidas - Ss V-Neck,Adidas - Tank,Adidas - Cup/Band Sizes,Adidas - Shorts,New Balance - Henley,Adidas - Racerback"
 221079,Nike - Underwire
 221135,New Balance - Shorts
 221143,Under Armour - Brief
@@ -9441,7 +9441,7 @@
 238549,"New Balance - Tank,New Balance - Crewneck,New Balance - V-Neck"
 238580,Nike - Underwire
 238592,Silkies - Pantyhose
-238612,Adidas - SS Crewneck
+238612,Adidas - Ss Crewneck
 238645,Nike - Underwire
 238682,Nike - Sports Bra
 238697,New Balance - Sports Bra
@@ -9653,7 +9653,7 @@
 244737,Under Armour - Sports Bra
 244740,"New Balance - Boxer Brief,New Balance - Crewneck"
 244757,Adidas - Crewneck
-244793,"Adidas - SS V-Neck,Adidas - Capri"
+244793,"Adidas - Ss V-Neck,Adidas - Capri"
 244800,New Balance - Underwire
 244824,Nike - Sports Bra
 244838,Under Armour - Sports Bra
@@ -10070,7 +10070,7 @@
 256761,Adidas - Hoodie
 256790,Nike - Sports Bra
 256807,"Under Armour - Pants,Under Armour - V-Neck,Under Armour - Shorts"
-256822,"Adidas - Crewneck,Adidas - SS V-Neck"
+256822,"Adidas - Crewneck,Adidas - Ss V-Neck"
 256916,New Balance - Low Cut
 256922,Nike - Wire-Free
 256933,New Balance - Crewneck
@@ -10311,7 +10311,7 @@
 263353,"Nike - Wire-Free,Nike - Underwire"
 263355,New Balance - Boxer
 263394,New Balance - V-Neck
-263403,Adidas - SS Crewneck
+263403,Adidas - Ss Crewneck
 263414,Nike - Jogger
 263446,"New Balance - Bikini,Nike - Underwire,New Balance - Brief"
 263448,Nike - Underwire
@@ -10436,7 +10436,7 @@
 266422,Nike - Underwire
 266455,New Balance - Boxer
 266479,Nike - Underwire
-266645,"Adidas - Shorts,Adidas - SS Crewneck"
+266645,"Adidas - Shorts,Adidas - Ss Crewneck"
 266679,"Under Armour - Wire-Free,Nike - Wire-Free"
 266696,"New Balance - Pants,New Balance - Crewneck"
 266712,"New Balance - Crewneck,New Balance - Cami,New Balance - Visor,New Balance - Crew"
@@ -10480,7 +10480,7 @@
 267592,Nike - Sports Bra
 267607,Adidas - Jacket
 267654,New Balance - Knee High
-267676,"Adidas - LS Crewneck,Nike - Underwire"
+267676,"Adidas - Ls Crewneck,Nike - Underwire"
 267730,"New Balance - Crewneck,New Balance - Brief - Full Rise,New Balance - Underwire"
 267738,Under Armour - Pants
 267771,"Under Armour - Tank,Under Armour - Crewneck"
@@ -10496,7 +10496,7 @@
 267976,New Balance - V-Neck
 268000,New Balance - Thigh High
 268025,Nike - Underwire
-268038,"Adidas - Low Cut,Adidas - Crewneck,Adidas - LS Crewneck,Adidas - Shorts"
+268038,"Adidas - Low Cut,Adidas - Crewneck,Adidas - Ls Crewneck,Adidas - Shorts"
 268088,Silkies - Pantyhose
 268134,New Balance - Wire-Free
 268176,New Balance - Thigh High
@@ -10946,7 +10946,7 @@
 279819,New Balance - Hipster
 279847,"Adidas - Racerback,Adidas - Crewneck,Adidas - Shorts,Adidas - Tank"
 279854,Under Armour - V-Neck
-279855,"Adidas - Crewneck,Adidas - SS V-Neck"
+279855,"Adidas - Crewneck,Adidas - Ss V-Neck"
 279866,Adidas - Racerback
 279876,New Balance - V-Neck
 279919,"Under Armour - V-Neck,Under Armour - Jogger"
@@ -11047,7 +11047,7 @@
 282566,"New Balance - Crew,Silkies - Pantyhose"
 282591,Silkies - Pantyhose
 282593,New Balance - Ankle
-282602,Adidas - LS Crewneck
+282602,Adidas - Ls Crewneck
 282640,Under Armour - Shorts
 282641,New Balance - Hooded Jacket
 282654,New Balance - Polo
@@ -11069,7 +11069,7 @@
 283175,New Balance - Crewneck
 283242,"New Balance - Crewneck,New Balance - Bikini,New Balance - V-Neck"
 283259,Adidas - Shorts
-283281,Adidas - SS V-Neck
+283281,Adidas - Ss V-Neck
 283297,"New Balance - Hooded Jacket,New Balance - Pants,New Balance - V-Neck,New Balance - Low Cut,New Balance - Crewneck,New Balance - Jacket,New Balance - Visor"
 283324,"Nike - Wire-Free,Nike - Underwire"
 283342,"New Balance - Low Rise Brief,New Balance - Hi-Cut,New Balance - Crew"
@@ -11084,7 +11084,7 @@
 283558,New Balance - Crewneck
 283564,New Balance - Brief
 283609,New Balance - Brief
-283633,Adidas - LS Crewneck
+283633,Adidas - Ls Crewneck
 283641,New Balance - Pants
 283702,"New Balance - Crewneck,New Balance - Tank"
 283748,"Nike - Hi-Cut,New Balance - Underwire,New Balance - Sports Bra"
@@ -11190,7 +11190,7 @@
 286496,Nike - Underwire
 286510,"Under Armour - V-Neck,Under Armour - Crewneck"
 286538,New Balance - Crewneck
-286543,"Adidas - LS Crewneck,Adidas - Pants"
+286543,"Adidas - Ls Crewneck,Adidas - Pants"
 286644,"New Balance - Bikini,New Balance - V-Neck"
 286665,"New Balance - Boxer Brief,New Balance - Boxer"
 286691,New Balance - Henley
@@ -11354,7 +11354,7 @@
 291272,"New Balance - Brief - Full Rise,New Balance - Brief"
 291377,"Under Armour - Dress,Under Armour - Crewneck,Under Armour - Pants,Under Armour - V-Neck"
 291405,New Balance - Wire-Free
-291410,Adidas - LS Crewneck
+291410,Adidas - Ls Crewneck
 291431,New Balance - Hoodie
 291441,"New Balance - Crew,New Balance - Boxer Brief,New Balance - V-Neck"
 291442,New Balance - Crewneck
@@ -11702,7 +11702,7 @@
 300035,New Balance - Bikini
 300060,New Balance - Crewneck
 300070,"Nike - Brief,Nike - Underwire"
-300074,"Adidas - SS Crewneck,Adidas - Shorts,Adidas - Cup/Band Sizes"
+300074,"Adidas - Ss Crewneck,Adidas - Shorts,Adidas - Cup/Band Sizes"
 300111,Nike - Underwire
 300126,New Balance - Hipster
 300136,Adidas - Polo
@@ -11781,7 +11781,7 @@
 302087,New Balance - Brief
 302111,"New Balance - Bikini,New Balance - V-Neck,New Balance - Crew,New Balance - Visor"
 302155,Under Armour - Knee High
-302181,Adidas - SS V-Neck
+302181,Adidas - Ss V-Neck
 302200,"New Balance - Crew,New Balance - Sports Bra,New Balance - Hi-Cut"
 302213,Nike - Underwire
 302235,"New Balance - Crewneck,New Balance - Hoodie"
@@ -11925,7 +11925,7 @@
 305396,Under Armour - V-Neck
 305411,Nike - Underwire
 305421,Silkies - Pantyhose
-305452,"Adidas - LS Crewneck,Adidas - Shorts,Adidas - Cap,Adidas - Boxer Brief,Adidas - Hoodie,Adidas - Crewneck"
+305452,"Adidas - Ls Crewneck,Adidas - Shorts,Adidas - Cap,Adidas - Boxer Brief,Adidas - Hoodie,Adidas - Crewneck"
 305485,New Balance - Sports Bra
 305489,Silkies - Pantyhose
 305499,"New Balance - Low Cut,New Balance - Crewneck"
@@ -11944,7 +11944,7 @@
 305904,New Balance - Brief - Full Rise
 305976,New Balance - Boxer Brief
 306019,Nike - Underwire
-306041,"Adidas - Hoodie,Adidas - LS Crewneck"
+306041,"Adidas - Hoodie,Adidas - Ls Crewneck"
 306074,"New Balance - Jogger,New Balance - Brief"
 306098,Adidas - Hooded Jacket
 306143,Nike - Underwire
@@ -11956,7 +11956,7 @@
 306316,Silkies - Pantyhose
 306329,"New Balance - Hoodie,New Balance - Hooded Jacket"
 306344,"New Balance - Crewneck,New Balance - Bikini,New Balance - Brief - Mid Rise,New Balance - Hipster,New Balance - Crew,New Balance - Brief - Full Rise"
-306350,Adidas - LS Crewneck
+306350,Adidas - Ls Crewneck
 306365,Nike - Underwire
 306397,Adidas - Leggings/Tights
 306402,Nike - Wire-Free
@@ -12177,7 +12177,7 @@
 311606,New Balance - Jogger
 311607,Nike - Underwire
 311608,New Balance - Boxer Brief
-311648,Adidas - SS Crewneck
+311648,Adidas - Ss Crewneck
 311682,New Balance - Hi-Cut
 311707,"Under Armour - Crewneck,Under Armour - Sports Bra,Under Armour - Pants,Under Armour - Jeans"
 311765,New Balance - Crewneck
@@ -12365,7 +12365,7 @@
 316594,"Under Armour - V-Neck,Under Armour - Hoodie,New Balance - Crewneck"
 316630,Adidas - Crewneck
 316649,"New Balance - Crewneck,New Balance - Boxer"
-316654,Adidas - LS Crewneck
+316654,Adidas - Ls Crewneck
 316673,Adidas - Pants
 316691,"Nike - Sports Bra,New Balance - Brief"
 316693,"New Balance - V-Neck,New Balance - Crewneck,New Balance - Tank"
@@ -12485,7 +12485,7 @@
 319370,"Nike - Underwire,Nike - Brief"
 319422,Adidas - Jacket
 319430,Adidas - Pants
-319452,Adidas - SS V-Neck
+319452,Adidas - Ss V-Neck
 319533,Nike - Underwire
 319534,Adidas - Jacket
 319542,Nike - Underwire
@@ -12541,7 +12541,7 @@
 320744,New Balance - Brief
 320764,"New Balance - Bikini,New Balance - Brief - Mid Rise"
 320790,New Balance - Crewneck
-320806,"Adidas - Jogger,Adidas - LS V-Neck"
+320806,"Adidas - Jogger,Adidas - Ls V-Neck"
 320812,Adidas - Racerback
 320827,Adidas - Shorts
 320838,Adidas - Jacket
@@ -12583,7 +12583,7 @@
 321901,New Balance - Brief
 321902,"New Balance - Crewneck,Nike - Sports Bra"
 321961,Nike - Underwire
-321981,Adidas - LS Crewneck
+321981,Adidas - Ls Crewneck
 321990,Under Armour - Tights
 322017,Silkies - Pantyhose
 322043,New Balance - Boxer Brief
@@ -12631,7 +12631,7 @@
 323123,New Balance - Hipster
 323126,Nike - Hi-Cut
 323149,New Balance - Skirt
-323183,"Adidas - Shorts,Adidas - SS Crewneck,Adidas - Boxer Brief,Adidas - Crew"
+323183,"Adidas - Shorts,Adidas - Ss Crewneck,Adidas - Boxer Brief,Adidas - Crew"
 323229,"New Balance - Wire-Free,New Balance - Tank"
 323247,Nike - Underwire
 323264,New Balance - Pants
@@ -12700,7 +12700,7 @@
 324665,Nike - Underwire
 324700,New Balance - Knee High
 324711,New Balance - Brief
-324738,"New Balance - Crewneck,Adidas - LS V-Neck"
+324738,"New Balance - Crewneck,Adidas - Ls V-Neck"
 324755,"Under Armour - Brief,Under Armour - Pants"
 324762,New Balance - Knee High
 324782,Nike - Jogger
@@ -12781,13 +12781,13 @@
 326910,New Balance - Shorts
 326917,New Balance - Crewneck
 326952,New Balance - Knee High
-326955,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - Shorts"
+326955,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Shorts"
 326995,Nike - Underwire
 326999,"New Balance - Crewneck,New Balance - Boxer Brief"
 327004,Nike - Underwire
 327046,"New Balance - Henley,New Balance - Crewneck"
 327098,New Balance - Crewneck
-327102,"Adidas - Shorts,Adidas - SS V-Neck"
+327102,"Adidas - Shorts,Adidas - Ss V-Neck"
 327123,"New Balance - Crewneck,New Balance - Tank,New Balance - Boxer Brief"
 327204,New Balance - Brief
 327210,New Balance - Crewneck
@@ -12810,7 +12810,7 @@
 327528,"New Balance - Hipster,New Balance - Brief"
 327547,"New Balance - Crewneck,New Balance - Pants"
 327639,Under Armour - Pants
-327655,Adidas - SS V-Neck
+327655,Adidas - Ss V-Neck
 327678,Silkies - Pantyhose
 327700,Nike - Brief
 327721,"Adidas - Racerback,New Balance - Jogger,Adidas - Leggings/Tights"
@@ -12898,7 +12898,7 @@
 329864,New Balance - Shorts
 329879,New Balance - Brief
 329887,"Nike - Underwire,Nike - Brief"
-329924,Adidas - SS V-Neck
+329924,Adidas - Ss V-Neck
 329992,New Balance - Crewneck
 329998,New Balance - Wire-Free
 330009,New Balance - Boxer Brief
@@ -12913,7 +12913,7 @@
 330380,Adidas - Pullover - 1/4 Zip
 330403,New Balance - Sports Bra
 330415,Under Armour - V-Neck
-330440,Adidas - SS Crewneck
+330440,Adidas - Ss Crewneck
 330463,New Balance - Crewneck
 330478,Silkies - Pantyhose
 330518,Nike - Brief
@@ -13113,7 +13113,7 @@
 335374,Nike - Brief
 335377,"New Balance - Hooded Jacket,New Balance - Brief - Full Rise,Nike - Wire-Free"
 335390,New Balance - Brief
-335414,"Adidas - Pants,Adidas - Racerback,Adidas - SS V-Neck"
+335414,"Adidas - Pants,Adidas - Racerback,Adidas - Ss V-Neck"
 335471,New Balance - Boxer Brief
 335498,New Balance - Wire-Free
 335523,Nike - Sports Bra
@@ -13319,7 +13319,7 @@
 340848,New Balance - Crewneck
 340863,Nike - Underwire
 340869,New Balance - Wire-Free
-340891,Adidas - SS Crewneck
+340891,Adidas - Ss Crewneck
 340915,Under Armour - Tunic
 340948,Nike - Underwire
 341045,"New Balance - Pants,New Balance - Visor,New Balance - Tank"
@@ -13338,7 +13338,7 @@
 341407,New Balance - Crewneck
 341438,New Balance - Crewneck
 341442,New Balance - Brief - Full Rise
-341465,Adidas - LS Crewneck
+341465,Adidas - Ls Crewneck
 341469,New Balance - Crewneck
 341514,Under Armour - Tights
 341516,New Balance - Boxer Brief
@@ -13367,7 +13367,7 @@
 342148,"New Balance - Crewneck,New Balance - Pajama Set,New Balance - Crew"
 342156,New Balance - Underwire
 342158,"New Balance - Crewneck,New Balance - V-Neck"
-342160,"Adidas - LS Crewneck,Adidas - Crewneck"
+342160,"Adidas - Ls Crewneck,Adidas - Crewneck"
 342174,New Balance - Brief - Mid Rise
 342175,"Adidas - Hoodie,Adidas - Shorts"
 342192,New Balance - Boxer Brief
@@ -13384,7 +13384,7 @@
 342344,"Adidas - Crewneck,Adidas - Shorts"
 342347,"Adidas - Tank,New Balance - Underwire"
 342364,Adidas - Racerback
-342386,"New Balance - Hi-Cut,New Balance - V-Neck,Under Armour - V-Neck,Adidas - SS V-Neck"
+342386,"New Balance - Hi-Cut,New Balance - V-Neck,Under Armour - V-Neck,Adidas - Ss V-Neck"
 342418,New Balance - Hi-Cut
 342420,New Balance - Underwire
 342442,New Balance - Crewneck
@@ -13493,7 +13493,7 @@
 345212,New Balance - Brief - Full Rise
 345213,"New Balance - Crewneck,New Balance - Brief"
 345215,"New Balance - Crewneck,New Balance - Pants"
-345224,"Adidas - Hoodie,Adidas - SS Crewneck"
+345224,"Adidas - Hoodie,Adidas - Ss Crewneck"
 345299,"New Balance - Boxer Brief,Adidas - Racerback"
 345311,Under Armour - V-Neck
 345320,Nike - Underwire
@@ -13982,7 +13982,7 @@
 356573,"New Balance - Brief,New Balance - Low Rise Brief"
 356582,Silkies - Pantyhose
 356584,New Balance - Crewneck
-356605,"Adidas - SS Crewneck,Adidas - Crewneck,Adidas - Hoodie"
+356605,"Adidas - Ss Crewneck,Adidas - Crewneck,Adidas - Hoodie"
 356652,"Adidas - Shorts,Adidas - Crewneck"
 356681,New Balance - Jacket
 356693,Adidas - Boxer Brief
@@ -13990,7 +13990,7 @@
 356724,New Balance - Crewneck
 356752,Adidas - Pants
 356754,New Balance - Crewneck
-356759,"New Balance - Bikini,New Balance - Low Cut,Adidas - Ankle,Adidas - Visor,Adidas - Footie,New Balance - Ankle,New Balance - Underwire,Adidas - Crewneck,Adidas - Shorts,New Balance - Shorts,Adidas - Boxer Brief,New Balance - Boyshort,New Balance - Boxer Brief,New Balance - Headband,Adidas - SS Crewneck,New Balance - Crewneck,Nike - Underwire,Adidas - Jacket,Adidas - Sports Bra,Under Armour - Brief,New Balance - Pants"
+356759,"New Balance - Bikini,New Balance - Low Cut,Adidas - Ankle,Adidas - Visor,Adidas - Footie,New Balance - Ankle,New Balance - Underwire,Adidas - Crewneck,Adidas - Shorts,New Balance - Shorts,Adidas - Boxer Brief,New Balance - Boyshort,New Balance - Boxer Brief,New Balance - Headband,Adidas - Ss Crewneck,New Balance - Crewneck,Nike - Underwire,Adidas - Jacket,Adidas - Sports Bra,Under Armour - Brief,New Balance - Pants"
 356763,New Balance - Hi-Cut
 356772,Adidas - Boxer Brief
 356773,"New Balance - Shorts,New Balance - Bikini"
@@ -14118,7 +14118,7 @@
 360005,New Balance - Wire-Free
 360053,New Balance - Ankle
 360076,"Under Armour - Crewneck,Under Armour - Jogger,Under Armour - Cardigan,Under Armour - Tunic"
-360104,"Under Armour - Crewneck,Under Armour - Pants,Adidas - LS Crewneck"
+360104,"Under Armour - Crewneck,Under Armour - Pants,Adidas - Ls Crewneck"
 360117,"New Balance - Pants,New Balance - Hoodie"
 360120,New Balance - Jacket
 360133,Under Armour - Crewneck
@@ -14391,12 +14391,12 @@
 367117,New Balance - Brief
 367150,"New Balance - Bikini,New Balance - Brief - Mid Rise"
 367168,"New Balance - Crew,New Balance - Crewneck,New Balance - Pants"
-367172,"Adidas - Crewneck,Adidas - LS Crewneck"
+367172,"Adidas - Crewneck,Adidas - Ls Crewneck"
 367184,"New Balance - Boxer Brief,New Balance - Crew,New Balance - Ankle"
 367210,"New Balance - Crewneck,New Balance - Jogger,Under Armour - Wire-Free,New Balance - Hi-Cut"
 367212,Under Armour - V-Neck
 367217,Adidas - Pants
-367231,"Adidas - Pants,Adidas - LS Crewneck"
+367231,"Adidas - Pants,Adidas - Ls Crewneck"
 367242,Adidas - Leggings/Tights
 367277,New Balance - Crewneck
 367293,Under Armour - Knee High
@@ -14404,7 +14404,7 @@
 367364,"New Balance - Crewneck,New Balance - V-Neck"
 367384,"New Balance - Pants,Silkies - Knee High"
 367412,"New Balance - Crewneck,Adidas - Cup/Band Sizes"
-367417,"Adidas - Pants,Adidas - Full Zip,Adidas - Crew,Adidas - SS Crewneck"
+367417,"Adidas - Pants,Adidas - Full Zip,Adidas - Crew,Adidas - Ss Crewneck"
 367485,Nike - Underwire
 367486,Nike - Underwire
 367510,"New Balance - Boxer Brief,New Balance - Tank"
@@ -14513,7 +14513,7 @@
 369673,"New Balance - Hooded Jacket,New Balance - Crewneck,New Balance - Pants"
 369691,Nike - Underwire
 369702,New Balance - Crewneck
-369714,Adidas - SS Crewneck
+369714,Adidas - Ss Crewneck
 369718,New Balance - Hipster
 369727,Adidas - Pants
 369730,"New Balance - Pants,New Balance - Crewneck"
@@ -14546,7 +14546,7 @@
 370550,"New Balance - Brief,New Balance - Underwire"
 370562,New Balance - Crewneck
 370610,New Balance - Boyshort
-370640,"Adidas - Boxer Brief,Adidas - Crewneck,Adidas - SS Crewneck,Adidas - LS Crewneck"
+370640,"Adidas - Boxer Brief,Adidas - Crewneck,Adidas - Ss Crewneck,Adidas - Ls Crewneck"
 370668,New Balance - Crewneck
 370704,"New Balance - Crewneck,New Balance - Pants"
 370709,Adidas - Leggings/Tights
@@ -14592,7 +14592,7 @@
 371558,New Balance - Crewneck
 371569,New Balance - Crewneck
 371617,Nike - Underwire
-371636,"Adidas - LS Crewneck,Adidas - Crewneck,Adidas - Pants"
+371636,"Adidas - Ls Crewneck,Adidas - Crewneck,Adidas - Pants"
 371640,New Balance - Low Cut
 371648,Adidas - Crewneck
 371649,Nike - Underwire
@@ -14630,7 +14630,7 @@
 372278,Silkies - Pantyhose
 372289,"New Balance - Crewneck,New Balance - Pants"
 372298,"Nike - Underwire,New Balance - Footie"
-372306,"Adidas - SS V-Neck,Adidas - Racerback,New Balance - Tights"
+372306,"Adidas - Ss V-Neck,Adidas - Racerback,New Balance - Tights"
 372355,"New Balance - Crewneck,New Balance - V-Neck"
 372415,"New Balance - Crewneck,New Balance - Pants"
 372458,Adidas - Pants
@@ -15092,7 +15092,7 @@
 382760,New Balance - V-Neck
 382804,New Balance - Crewneck
 382858,"New Balance - Hi-Cut,Nike - Wire-Free,Under Armour - V-Neck"
-382864,"Adidas - LS Crewneck,Adidas - Crewneck,Adidas - Leggings/Tights"
+382864,"Adidas - Ls Crewneck,Adidas - Crewneck,Adidas - Leggings/Tights"
 382876,Nike - Sports Bra
 382973,"New Balance - Hoodie,New Balance - Crewneck"
 382979,New Balance - Crewneck
@@ -15130,7 +15130,7 @@
 383646,"New Balance - Crewneck,Nike - Strapless,Nike - Underwire"
 383653,"New Balance - Crew,Under Armour - Knee High,Nike - Brief"
 383661,Nike - Wire-Free
-383696,"Adidas - Shorts,Nike - Hipster,Adidas - SS V-Neck"
+383696,"Adidas - Shorts,Nike - Hipster,Adidas - Ss V-Neck"
 383697,"New Balance - Boxer Brief,New Balance - Crewneck,New Balance - Tank"
 383734,Under Armour - V-Neck
 383749,"New Balance - Crewneck,New Balance - Pants"
@@ -15192,7 +15192,7 @@
 385086,Under Armour - Pants
 385101,"Under Armour - V-Neck,New Balance - V-Neck,New Balance - Crewneck,New Balance - Pants"
 385124,Nike - Underwire
-385168,"Adidas - Jacket,Adidas - Pants,Adidas - Crewneck,Adidas - LS Crewneck"
+385168,"Adidas - Jacket,Adidas - Pants,Adidas - Crewneck,Adidas - Ls Crewneck"
 385170,New Balance - Pajama Set
 385175,"New Balance - Hi-Cut,Adidas - Crewneck"
 385199,Nike - Brief
@@ -15327,7 +15327,7 @@
 388002,New Balance - Hoodie
 388022,"Adidas - Pants,Adidas - Visor,Nike - Sports Bra"
 388043,"New Balance - Underwire,New Balance - Wire-Free"
-388054,"Adidas - Hoodie,Adidas - Crewneck,Adidas - Pants,Adidas - Jacket,Adidas - SS Crewneck"
+388054,"Adidas - Hoodie,Adidas - Crewneck,Adidas - Pants,Adidas - Jacket,Adidas - Ss Crewneck"
 388076,"Under Armour - Brief,Under Armour - V-Neck"
 388128,Nike - Wire-Free
 388146,"New Balance - Crew,New Balance - Ankle,New Balance - Over The Calf,Adidas - Jacket,Adidas - Pants"
@@ -15444,13 +15444,13 @@
 390898,New Balance - Crewneck
 390921,"Adidas - Pants,Adidas - V-Neck,Adidas - Jogger"
 390930,"New Balance - Ankle,New Balance - Underwire,New Balance - Boyshort"
-390948,"Adidas - Boxer Brief,Adidas - SS Crewneck"
+390948,"Adidas - Boxer Brief,Adidas - Ss Crewneck"
 390964,Adidas - Crew
 390972,New Balance - Brief - Mid Rise
 390980,New Balance - Pants
 391036,New Balance - Ankle
 391083,"Adidas - Hoodie,Adidas - Jacket,Adidas - Crewneck,Adidas - Pants"
-391085,"Adidas - Crewneck,Adidas - LS V-Neck,Adidas - SS V-Neck,Adidas - SS Crewneck"
+391085,"Adidas - Crewneck,Adidas - Ls V-Neck,Adidas - Ss V-Neck,Adidas - Ss Crewneck"
 391097,"New Balance - Boxer,New Balance - Pants,New Balance - Brief"
 391109,Nike - Underwire
 391152,New Balance - V-Neck
@@ -15505,7 +15505,7 @@
 392337,Adidas - Cup/Band Sizes
 392356,Under Armour - V-Neck
 392413,New Balance - Hoodie
-392509,"Adidas - Crewneck,Adidas - Tights,Adidas - SS Crewneck"
+392509,"Adidas - Crewneck,Adidas - Tights,Adidas - Ss Crewneck"
 392520,"New Balance - Crewneck,New Balance - Hoodie"
 392523,Nike - Brief
 392527,New Balance - Crewneck
@@ -15535,7 +15535,7 @@
 393194,Silkies - Pantyhose
 393231,New Balance - Bikini
 393253,Adidas - Crew
-393275,"Adidas - Shorts,Adidas - LS Crewneck,Adidas - Crewneck,Diadora - Hoodie,Diadora - Crewneck"
+393275,"Adidas - Shorts,Adidas - Ls Crewneck,Adidas - Crewneck,Diadora - Hoodie,Diadora - Crewneck"
 393298,Nike - Brief
 393330,New Balance - Brief
 393387,"Under Armour - Tights,Silkies - Pantyhose,Under Armour - Brief"
@@ -15587,7 +15587,7 @@
 394602,"New Balance - Jacket,New Balance - Pants"
 394630,New Balance - Wire-Free
 394634,Nike - Wire-Free
-394738,Adidas - SS V-Neck
+394738,Adidas - Ss V-Neck
 394755,"Nike - Brief,Nike - Sports Bra"
 394799,"New Balance - Hoodie,New Balance - Crewneck,New Balance - Jacket"
 394808,Nike - Underwire
@@ -15648,7 +15648,7 @@
 396171,Under Armour - Tunic
 396178,"Adidas - Pants,Adidas - Hoodie,Adidas - Crewneck"
 396208,Adidas - Crewneck
-396214,"Adidas - LS Crewneck,Adidas - Crewneck"
+396214,"Adidas - Ls Crewneck,Adidas - Crewneck"
 396251,Nike - Brief
 396263,Nike - Hi-Cut
 396267,Under Armour - Crewneck
@@ -15751,7 +15751,7 @@
 398649,Nike - Wire-Free
 398663,Adidas - Boxer Brief
 398700,"New Balance - Shorts,New Balance - Sports Bra,Nike - Brief,New Balance - Crewneck"
-398710,"Adidas - SS V-Neck,New Balance - Wire-Free,New Balance - Pants,Adidas - Pants,Adidas - V-Neck,New Balance - V-Neck,Nike - Hi-Cut"
+398710,"Adidas - Ss V-Neck,New Balance - Wire-Free,New Balance - Pants,Adidas - Pants,Adidas - V-Neck,New Balance - V-Neck,Nike - Hi-Cut"
 398759,"New Balance - Crewneck,New Balance - Jacket"
 398773,Nike - Underwire
 398781,Under Armour - Tights
@@ -15853,7 +15853,7 @@
 401292,Silkies - Pantyhose
 401332,Adidas - Shorts
 401358,New Balance - Crewneck
-401368,Adidas - LS Crewneck
+401368,Adidas - Ls Crewneck
 401389,Nike - Underwire
 401394,New Balance - Brief
 401431,"New Balance - Underwire,New Balance - Crewneck,New Balance - Bikini"
@@ -15911,7 +15911,7 @@
 402745,"New Balance - Crewneck,New Balance - Brief - Mid Rise,New Balance - Tank,New Balance - V-Neck"
 402752,Nike - Hipster
 402760,Silkies - Pantyhose
-402765,"New Balance - Skirt,New Balance - Pants,Adidas - SS Crewneck,New Balance - Boxer"
+402765,"New Balance - Skirt,New Balance - Pants,Adidas - Ss Crewneck,New Balance - Boxer"
 402824,"New Balance - Boxer Brief,New Balance - Crew"
 402854,Adidas - Hoodie
 402876,"New Balance - Pants,New Balance - Crewneck"
@@ -16096,7 +16096,7 @@
 407275,Under Armour - V-Neck
 407295,New Balance - Crewneck
 407328,New Balance - Pajama Set
-407330,"Adidas - Low Cut,Adidas - SS Crewneck"
+407330,"Adidas - Low Cut,Adidas - Ss Crewneck"
 407360,Silkies - Pantyhose
 407379,"New Balance - Tights,New Balance - Sports Bra"
 407421,"New Balance - Low Rise Brief,New Balance - Brief"
@@ -16191,9 +16191,9 @@
 409501,New Balance - Underwire
 409516,"Adidas - Jacket,Adidas - Full Zip"
 409519,New Balance - Crewneck
-409574,Adidas - LS Crewneck
+409574,Adidas - Ls Crewneck
 409591,New Balance - Crewneck
-409620,"Adidas - Jogger,Adidas - Jacket,Adidas - Shorts,Adidas - SS Crewneck,New Balance - Boxer Brief"
+409620,"Adidas - Jogger,Adidas - Jacket,Adidas - Shorts,Adidas - Ss Crewneck,New Balance - Boxer Brief"
 409625,Nike - Wire-Free
 409631,Under Armour - Brief
 409671,Nike - Wire-Free
@@ -16202,7 +16202,7 @@
 409784,"Adidas - Jacket,Adidas - Crewneck,Adidas - Pants"
 409788,"Nike - Underwire,Nike - Brief"
 409815,New Balance - Crewneck
-409840,"Adidas - SS Crewneck,Adidas - Pants"
+409840,"Adidas - Ss Crewneck,Adidas - Pants"
 409892,New Balance - V-Neck
 409920,Nike - Underwire
 409936,New Balance - Brief
@@ -16290,7 +16290,7 @@
 411760,"New Balance - Pants,New Balance - Crewneck"
 411765,Adidas - Jacket
 411837,Silkies - Pantyhose
-411843,"Adidas - LS Crewneck,Adidas - Crewneck"
+411843,"Adidas - Ls Crewneck,Adidas - Crewneck"
 411857,New Balance - Hoodie
 411859,New Balance - Jacket
 411928,New Balance - Brief - Full Rise
@@ -16316,7 +16316,7 @@
 412284,"New Balance - Crewneck,New Balance - Underwire"
 412377,New Balance - Boxer Brief
 412403,New Balance - Boxer
-412418,"Adidas - SS V-Neck,Adidas - Pants"
+412418,"Adidas - Ss V-Neck,Adidas - Pants"
 412438,Nike - Underwire
 412502,"New Balance - Crew,New Balance - Ankle,New Balance - V-Neck"
 412513,"Adidas - Crewneck,Adidas - Hoodie"
@@ -16382,12 +16382,12 @@
 413992,"New Balance - Crewneck,New Balance - Hoodie"
 413997,New Balance - Pants
 414044,Adidas - Jacket
-414051,Adidas - SS Crewneck
+414051,Adidas - Ss Crewneck
 414077,"New Balance - V-Neck,New Balance - Crewneck,New Balance - Boxer Brief,New Balance - Boxer,New Balance - Brief - Full Rise"
 414112,New Balance - Crewneck
 414149,Nike - Underwire
 414151,New Balance - Pants
-414157,"Adidas - LS Crewneck,Adidas - Hoodie"
+414157,"Adidas - Ls Crewneck,Adidas - Hoodie"
 414172,Nike - Underwire
 414174,New Balance - Boxer
 414175,"Adidas - Pants,Adidas - Crewneck"
@@ -16402,9 +16402,9 @@
 414576,New Balance - Crewneck
 414585,Nike - Underwire
 414656,"Adidas - Crewneck,Adidas - Hoodie"
-414666,Adidas - LS Crewneck
+414666,Adidas - Ls Crewneck
 414670,New Balance - Pants
-414685,Adidas - SS V-Neck
+414685,Adidas - Ss V-Neck
 414698,New Balance - Sleepshirt
 414722,Adidas - Pants
 414776,New Balance - Underwire
@@ -16466,7 +16466,7 @@
 416209,Adidas - Hoodie
 416220,Under Armour - Crewneck
 416275,New Balance - Pants
-416389,"Adidas - LS Crewneck,Adidas - Full Zip,Under Armour - Tunic"
+416389,"Adidas - Ls Crewneck,Adidas - Full Zip,Under Armour - Tunic"
 416399,Nike - Brief
 416405,New Balance - Crewneck
 416410,New Balance - Ankle
@@ -16559,7 +16559,7 @@
 418539,"New Balance - Boxer Brief,New Balance - V-Neck,New Balance - Tank,New Balance - Crewneck,New Balance - Boxer,New Balance - Brief - Full Rise"
 418547,Nike - Brief
 418563,"Adidas - Boxer Brief,Adidas - Low Cut"
-418645,"Adidas - Pants,Adidas - LS Crewneck,Adidas - Crewneck"
+418645,"Adidas - Pants,Adidas - Ls Crewneck,Adidas - Crewneck"
 418664,"Adidas - Crewneck,New Balance - Crewneck"
 418688,"Under Armour - V-Neck,Under Armour - Jogger,Under Armour - Dress"
 418692,New Balance - Crewneck
@@ -16641,7 +16641,7 @@
 420041,New Balance - Hi-Cut
 420084,Nike - Underwire
 420178,Adidas - Crewneck
-420184,Adidas - LS Crewneck
+420184,Adidas - Ls Crewneck
 420268,"Adidas - Crewneck,Adidas - Tights,New Balance - Pants,Adidas - Sports Bra,Adidas - Hoodie,Adidas - Pants"
 420277,"New Balance - Ankle,Adidas - Pants,New Balance - Shorts"
 420286,New Balance - Knee High
@@ -16661,7 +16661,7 @@
 420761,Adidas - Pants
 420803,"Silkies - Pantyhose,New Balance - Boyshort,New Balance - Thigh High"
 420804,New Balance - Union Suit
-420847,"Adidas - SS V-Neck,Adidas - Pants"
+420847,"Adidas - Ss V-Neck,Adidas - Pants"
 420917,New Balance - Crewneck
 420936,New Balance - Underwire
 420990,"New Balance - Pants,New Balance - Crewneck,New Balance - Boxer,New Balance - Crew"
@@ -16931,7 +16931,7 @@
 426917,Adidas - Jacket
 426925,Nike - Underwire
 426968,New Balance - Leggings
-427017,Adidas - LS Crewneck
+427017,Adidas - Ls Crewneck
 427020,Nike - Underwire
 427025,Nike - Sports Bra
 427091,"New Balance - Boxer,New Balance - Boxer Brief"
@@ -16973,7 +16973,7 @@
 427848,New Balance - Crewneck
 427877,New Balance - Thigh High
 427878,New Balance - V-Neck
-427927,"Adidas - SS V-Neck,Adidas - LS V-Neck,New Balance - Crewneck,Adidas - Boxer Brief"
+427927,"Adidas - Ss V-Neck,Adidas - Ls V-Neck,New Balance - Crewneck,Adidas - Boxer Brief"
 427942,New Balance - Jacket
 427960,New Balance - Hooded Jacket
 427980,Nike - Underwire
@@ -16991,11 +16991,11 @@
 428173,New Balance - Hoodie
 428189,New Balance - Boxer
 428193,New Balance - Boyshort
-428225,"Adidas - SS Crewneck,Adidas - Hoodie,Adidas - Pants"
+428225,"Adidas - Ss Crewneck,Adidas - Hoodie,Adidas - Pants"
 428251,Adidas - Jacket
 428260,"New Balance - Low Rise Brief,New Balance - Crewneck"
 428288,Nike - Strapless
-428292,"Adidas - SS Crewneck,Adidas - Hoodie"
+428292,"Adidas - Ss Crewneck,Adidas - Hoodie"
 428331,Nike - Underwire
 428334,"New Balance - Pants,Adidas - Cup/Band Sizes"
 428350,New Balance - Pants
@@ -17144,7 +17144,7 @@
 431786,"New Balance - Bikini,New Balance - Boxer Brief,New Balance - Crewneck"
 431839,New Balance - Pants
 431854,New Balance - Crew
-431896,"Adidas - Shorts,Adidas - SS Crewneck,Adidas - Hoodie,Adidas - Low Cut"
+431896,"Adidas - Shorts,Adidas - Ss Crewneck,Adidas - Hoodie,Adidas - Low Cut"
 431911,"Under Armour - V-Neck,Under Armour - Dress"
 431925,New Balance - V-Neck
 431930,New Balance - Pants
@@ -17181,7 +17181,7 @@
 432598,"Adidas - Ankle,Adidas - Boxer Brief"
 432601,"New Balance - Cami,New Balance - Crewneck"
 432618,"Under Armour - Pants,Adidas - Racerback"
-432623,"Adidas - Tank,Adidas - SS V-Neck,Adidas - Leggings/Tights,Adidas - Racerback,Adidas - Pullover - 1/4 Zip,Adidas - Pants"
+432623,"Adidas - Tank,Adidas - Ss V-Neck,Adidas - Leggings/Tights,Adidas - Racerback,Adidas - Pullover - 1/4 Zip,Adidas - Pants"
 432635,"New Balance - Crewneck,New Balance - Wire-Free"
 432638,New Balance - Crewneck
 432671,Silkies - Pantyhose
@@ -17307,10 +17307,10 @@
 435253,New Balance - Crewneck
 435268,New Balance - Crewneck
 435313,"New Balance - Crewneck,New Balance - Wire-Free,New Balance - Pants"
-435332,"Adidas - SS V-Neck,Adidas - Leggings/Tights"
+435332,"Adidas - Ss V-Neck,Adidas - Leggings/Tights"
 435333,Under Armour - Brief
 435361,New Balance - Boxer Brief
-435398,"Adidas - SS V-Neck,New Balance - Brief - Full Rise,Adidas - Cup/Band Sizes"
+435398,"Adidas - Ss V-Neck,New Balance - Brief - Full Rise,Adidas - Cup/Band Sizes"
 435419,New Balance - Crewneck
 435422,"Under Armour - Pants,Under Armour - Crewneck"
 435436,Silkies - Pantyhose
@@ -17413,7 +17413,7 @@
 437399,"New Balance - Boxer Brief,New Balance - V-Neck,New Balance - Headband,New Balance - Jogger,New Balance - Crewneck,New Balance - Pants,New Balance - Boyshort,New Balance - Tank,New Balance - Hipster"
 437410,Silkies - Pantyhose
 437435,Adidas - Hoodie
-437457,"Adidas - Pants,Adidas - Crewneck,Adidas - Shorts,Adidas - LS Crewneck"
+437457,"Adidas - Pants,Adidas - Crewneck,Adidas - Shorts,Adidas - Ls Crewneck"
 437488,New Balance - Hi-Cut
 437521,Diadora - Crewneck
 437547,New Balance - Hi-Cut
@@ -17586,7 +17586,7 @@
 441701,New Balance - Thigh High
 441720,Nike - Underwire
 441727,"New Balance - Boxer Brief,New Balance - Pants,New Balance - Crewneck,New Balance - Ankle,New Balance - Crew"
-441730,Adidas - SS V-Neck
+441730,Adidas - Ss V-Neck
 441736,Silkies - Pantyhose
 441738,"New Balance - Hi-Cut,Adidas - Racerback"
 441759,New Balance - Crewneck
@@ -17689,7 +17689,7 @@
 444131,"New Balance - Jacket,New Balance - Crewneck,New Balance - Hooded Jacket,New Balance - V-Neck,New Balance - Sports Bra,Under Armour - V-Neck,New Balance - Brief"
 444142,New Balance - Boxer
 444157,New Balance - Crewneck
-444200,"Adidas - Leggings/Tights,Adidas - SS V-Neck,Adidas - Racerback"
+444200,"Adidas - Leggings/Tights,Adidas - Ss V-Neck,Adidas - Racerback"
 444210,"New Balance - Pants,New Balance - Crewneck"
 444211,Nike - Underwire
 444244,Nike - Underwire
@@ -17709,7 +17709,7 @@
 444576,Silkies - Pantyhose
 444584,New Balance - Boxer Brief
 444587,New Balance - Jacket
-444611,"Adidas - Racerback,Adidas - Leggings/Tights,Adidas - LS Crewneck"
+444611,"Adidas - Racerback,Adidas - Leggings/Tights,Adidas - Ls Crewneck"
 444632,Adidas - Hoodie
 444667,New Balance - Crewneck
 444690,"New Balance - Crewneck,New Balance - Pants"
@@ -18053,7 +18053,7 @@
 451967,New Balance - Crewneck
 452002,New Balance - Jacket
 452024,New Balance - Boxer Brief
-452046,"Adidas - Pants,Adidas - Crew,Adidas - LS Crewneck"
+452046,"Adidas - Pants,Adidas - Crew,Adidas - Ls Crewneck"
 452151,New Balance - Jogger
 452251,New Balance - Crewneck
 452290,"Silkies - Pantyhose,New Balance - Crewneck,New Balance - Pants"
@@ -18101,7 +18101,7 @@
 453320,"New Balance - Boxer,New Balance - Brief - Full Rise"
 453330,New Balance - Crewneck
 453337,New Balance - Crewneck
-453339,Adidas - LS Crewneck
+453339,Adidas - Ls Crewneck
 453382,New Balance - Crewneck
 453391,"Nike - Wire-Free,Nike - Brief"
 453392,"New Balance - Hoodie,New Balance - Crewneck"
@@ -18131,7 +18131,7 @@
 453923,Nike - Sports Bra
 453958,"New Balance - Crewneck,New Balance - Hoodie"
 454027,"New Balance - V-Neck,New Balance - Hooded Jacket"
-454057,Adidas - LS Crewneck
+454057,Adidas - Ls Crewneck
 454067,"New Balance - Pants,New Balance - Boyshort"
 454078,Silkies - Pantyhose
 454082,New Balance - Pants
@@ -18281,7 +18281,7 @@
 456722,"Under Armour - Hoodie,Under Armour - Cardigan,Under Armour - Crewneck"
 456737,New Balance - Sports Bra
 456741,"New Balance - Pants,New Balance - Boxer Brief,New Balance - Crewneck"
-456747,"New Balance - Hooded Jacket,Adidas - Jogger,Adidas - Cup/Band Sizes,Adidas - SS V-Neck,Adidas - Pants,Adidas - Low Cut"
+456747,"New Balance - Hooded Jacket,Adidas - Jogger,Adidas - Cup/Band Sizes,Adidas - Ss V-Neck,Adidas - Pants,Adidas - Low Cut"
 456785,"New Balance - Bikini,New Balance - Crewneck,New Balance - Brief - Full Rise"
 456816,New Balance - Thigh High
 456826,Nike - Underwire
@@ -18299,7 +18299,7 @@
 457180,Nike - Brief
 457252,"Adidas - Hoodie,Adidas - Pants"
 457256,Adidas - Shorts
-457286,Adidas - LS Crewneck
+457286,Adidas - Ls Crewneck
 457337,New Balance - Crewneck
 457377,"New Balance - Boxer,New Balance - Boyshort,New Balance - Pants,New Balance - Hoodie"
 457490,Under Armour - Crewneck
@@ -18357,7 +18357,7 @@
 458777,"Nike - Underwire,Nike - Hi-Cut"
 458784,New Balance - Boxer Brief
 458787,"Adidas - Sports Bra,Adidas - Shorts"
-458825,Adidas - SS Crewneck
+458825,Adidas - Ss Crewneck
 458862,Adidas - Cup/Band Sizes
 458870,"Under Armour - Hoodie,Under Armour - V-Neck,Under Armour - Cami,Adidas - Shorts,Under Armour - Jogger"
 458887,New Balance - Crewneck
@@ -18369,7 +18369,7 @@
 459054,"Nike - Underwire,New Balance - Jogger,Adidas - Racerback"
 459067,"New Balance - Hi-Cut,Adidas - Pants"
 459068,"Under Armour - Tunic,Under Armour - V-Neck,Under Armour - Crewneck"
-459090,"Adidas - Crewneck,Adidas - LS Crewneck"
+459090,"Adidas - Crewneck,Adidas - Ls Crewneck"
 459105,"Silkies - Pantyhose,Nike - Underwire,New Balance - Brief"
 459114,New Balance - Crewneck
 459135,Silkies - Pantyhose
@@ -18437,7 +18437,7 @@
 460741,New Balance - Bikini
 460744,"Nike - Jogger,Nike - Underwire"
 460749,New Balance - Pants
-460753,"Adidas - Ankle,Adidas - Jacket,Adidas - Pants,Adidas - LS Crewneck,Adidas - Leggings/Tights"
+460753,"Adidas - Ankle,Adidas - Jacket,Adidas - Pants,Adidas - Ls Crewneck,Adidas - Leggings/Tights"
 460798,"Adidas - Pants,Adidas - Crewneck"
 460832,New Balance - Pants
 460843,Adidas - Capri
@@ -19053,7 +19053,7 @@
 473657,New Balance - Polo
 473681,Silkies - Pantyhose
 473694,"New Balance - Crewneck,New Balance - Boxer Brief"
-473727,"Adidas - Shorts,Adidas - LS Crewneck"
+473727,"Adidas - Shorts,Adidas - Ls Crewneck"
 473734,Nike - Underwire
 473774,Silkies - Pantyhose
 473804,New Balance - Crewneck
@@ -19092,11 +19092,11 @@
 474386,Adidas - Cup/Band Sizes
 474387,"New Balance - Crew,Under Armour - Wire-Free,Under Armour - Brief"
 474444,"New Balance - Boxer Brief,New Balance - Tank,New Balance - Crewneck"
-474455,"Adidas - Pants,Adidas - LS V-Neck"
+474455,"Adidas - Pants,Adidas - Ls V-Neck"
 474488,"New Balance - Hoodie,New Balance - Pants"
 474499,New Balance - Jogger
 474519,"New Balance - Boxer Brief,New Balance - Jogger,New Balance - Ankle"
-474558,"New Balance - Crewneck,Adidas - SS Crewneck"
+474558,"New Balance - Crewneck,Adidas - Ss Crewneck"
 474607,"New Balance - Crew,New Balance - Crewneck,New Balance - Jacket"
 474663,Nike - Underwire
 474700,Nike - Brief
@@ -19291,7 +19291,7 @@
 479334,Adidas - Pants
 479343,"New Balance - Jogger,New Balance - Brief"
 479346,Silkies - Pantyhose
-479359,"New Balance - Tank,Adidas - Capri,Adidas - LS Crewneck,Adidas - Leggings/Tights"
+479359,"New Balance - Tank,Adidas - Capri,Adidas - Ls Crewneck,Adidas - Leggings/Tights"
 479373,New Balance - Crewneck
 479377,New Balance - Jogger
 479410,"Adidas - Leggings/Tights,Adidas - Capri,Adidas - Pants,Adidas - Racerback"
@@ -19365,7 +19365,7 @@
 480775,New Balance - Crewneck
 480780,"New Balance - Boxer Brief,New Balance - Crew"
 480809,New Balance - Wire-Free
-480883,"Adidas - Racerback,Adidas - SS V-Neck"
+480883,"Adidas - Racerback,Adidas - Ss V-Neck"
 480890,New Balance - Pants
 480896,New Balance - Hoodie
 480926,Nike - Underwire
@@ -19433,7 +19433,7 @@
 482364,"Nike - Underwire,Adidas - Racerback,New Balance - Brief"
 482369,New Balance - Socks
 482378,Adidas - Leggings/Tights
-482405,"Adidas - SS V-Neck,Adidas - Leggings/Tights"
+482405,"Adidas - Ss V-Neck,Adidas - Leggings/Tights"
 482422,New Balance - Crew
 482432,Silkies - Pantyhose
 482461,Under Armour - Brief
@@ -19453,14 +19453,14 @@
 482758,Nike - Underwire
 482760,"Under Armour - Shorts,New Balance - Crewneck,Under Armour - Crewneck"
 482805,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Jacket,New Balance - Tank"
-482916,Adidas - LS Crewneck
+482916,Adidas - Ls Crewneck
 482920,Nike - Underwire
 482935,Nike - Brief
 482939,Adidas - Cup/Band Sizes
 482981,"New Balance - Crewneck,New Balance - Pants,Nike - Brief"
 483011,"New Balance - Tank,New Balance - Pants,New Balance - Jacket"
 483015,New Balance - Crewneck
-483020,Adidas - LS Crewneck
+483020,Adidas - Ls Crewneck
 483031,"New Balance - Hipster,New Balance - Boyshort"
 483046,New Balance - Crewneck
 483079,New Balance - Shorts
@@ -19553,7 +19553,7 @@
 485267,"New Balance - Crewneck,Adidas - Crewneck"
 485268,New Balance - Pants
 485294,"New Balance - Hipster,New Balance - V-Neck"
-485296,"Adidas - LS Crewneck,New Balance - Brief - Full Rise,Adidas - Crewneck"
+485296,"Adidas - Ls Crewneck,New Balance - Brief - Full Rise,Adidas - Crewneck"
 485311,"Adidas - Pants,Adidas - Full Zip"
 485321,New Balance - Underwire
 485368,"Nike - Sports Bra,Nike - Brief"
@@ -19635,7 +19635,7 @@
 486964,New Balance - Wire-Free
 487011,Adidas - Racerback
 487013,"New Balance - V-Neck,New Balance - Tank"
-487163,"Adidas - Crewneck,Adidas - LS Crewneck"
+487163,"Adidas - Crewneck,Adidas - Ls Crewneck"
 487169,Under Armour - Hoodie
 487210,Adidas - Racerback
 487213,New Balance - Hi-Cut
@@ -19648,7 +19648,7 @@
 487366,Nike - Underwire
 487369,New Balance - Wire-Free
 487385,"New Balance - Jogger,New Balance - Pants"
-487430,"Adidas - LS Crewneck,Adidas - Crewneck"
+487430,"Adidas - Ls Crewneck,Adidas - Crewneck"
 487436,New Balance - Sports Bra
 487445,Nike - Wire-Free
 487501,Silkies - Pantyhose
@@ -19707,7 +19707,7 @@
 488625,New Balance - Crewneck
 488647,"New Balance - Tights,Silkies - Pantyhose"
 488689,"Adidas - Jacket,Adidas - Crewneck"
-488731,"Adidas - Hoodie,Adidas - SS Crewneck,Adidas - Jogger"
+488731,"Adidas - Hoodie,Adidas - Ss Crewneck,Adidas - Jogger"
 488753,"New Balance - Crewneck,Under Armour - Tights,Under Armour - Sports Bra,Under Armour - Hi-Cut"
 488760,"New Balance - Brief - Full Rise,New Balance - Crew"
 488779,"Diadora - Crewneck,Adidas - Capri,Adidas - Shorts"
@@ -19724,7 +19724,7 @@
 488974,Nike - Underwire
 488989,"New Balance - Pants,New Balance - Crewneck"
 488998,Adidas - Racerback
-489016,"Adidas - Leggings/Tights,Adidas - LS Crewneck,Adidas - Pants"
+489016,"Adidas - Leggings/Tights,Adidas - Ls Crewneck,Adidas - Pants"
 489061,New Balance - Sports Bra
 489144,New Balance - Pajama Set
 489177,Adidas - Pants
@@ -19844,17 +19844,17 @@
 491804,New Balance - V-Neck
 491816,"Under Armour - Brief,Under Armour - Pants"
 491843,Adidas - Racerback
-491909,"Adidas - Racerback,Adidas - LS Crewneck,Adidas - Shorts,Adidas - Leggings/Tights"
+491909,"Adidas - Racerback,Adidas - Ls Crewneck,Adidas - Shorts,Adidas - Leggings/Tights"
 491910,Nike - Brief
 491926,Silkies - Pantyhose
-491960,Adidas - SS V-Neck
+491960,Adidas - Ss V-Neck
 491979,"New Balance - Crewneck,New Balance - Brief - Mid Rise"
 492033,"New Balance - Crewneck,New Balance - Pants"
 492114,Under Armour - Brief
 492141,"New Balance - Boxer Brief,New Balance - Brief,Nike - Underwire"
 492143,New Balance - Crewneck
 492144,New Balance - Tank
-492145,"New Balance - V-Neck,Adidas - LS Crewneck,Adidas - Leggings/Tights,New Balance - Jogger"
+492145,"New Balance - V-Neck,Adidas - Ls Crewneck,Adidas - Leggings/Tights,New Balance - Jogger"
 492150,New Balance - Crewneck
 492184,Adidas - Cup/Band Sizes
 492199,"Nike - Brief,Nike - Jogger,New Balance - Brief,Adidas - Pants"
@@ -19867,7 +19867,7 @@
 492371,New Balance - Crewneck
 492392,New Balance - Boxer Brief
 492403,"Under Armour - Shorts,Under Armour - Crewneck"
-492466,Adidas - LS V-Neck
+492466,Adidas - Ls V-Neck
 492468,New Balance - Crewneck
 492522,Under Armour - Hoodie
 492546,Adidas - Shorts
@@ -19970,7 +19970,7 @@
 494506,Nike - Brief
 494581,New Balance - V-Neck
 494596,Under Armour - Jeans
-494598,"Adidas - Pants,Adidas - LS Crewneck"
+494598,"Adidas - Pants,Adidas - Ls Crewneck"
 494646,"Nike - Brief,New Balance - Sports Bra"
 494718,Nike - Wire-Free
 494746,New Balance - Crewneck
@@ -20040,7 +20040,7 @@
 496069,Adidas - Pants
 496149,"New Balance - Boyshort,New Balance - Hipster,New Balance - Tank,New Balance - Pants"
 496160,New Balance - Hi-Cut
-496242,Adidas - SS V-Neck
+496242,Adidas - Ss V-Neck
 496283,"Under Armour - Pants,Under Armour - Shorts,Under Armour - Brief,Under Armour - V-Neck"
 496290,New Balance - Crewneck
 496311,"Adidas - Shorts,Adidas - Crewneck"
@@ -20164,7 +20164,7 @@
 499204,New Balance - Crewneck
 499206,"Nike - Underwire,Adidas - Cup/Band Sizes"
 499315,"Nike - Underwire,New Balance - Shorts,New Balance - Brief"
-499327,"Adidas - SS V-Neck,Adidas - V-Neck,Adidas - SS Crewneck,Adidas - Crewneck"
+499327,"Adidas - Ss V-Neck,Adidas - V-Neck,Adidas - Ss Crewneck,Adidas - Crewneck"
 499339,"Under Armour - Jogger,Under Armour - Jeans,Under Armour - V-Neck,Under Armour - Brief"
 499344,New Balance - Brief
 499360,"New Balance - Brief - Full Rise,New Balance - Bikini"
@@ -20223,7 +20223,7 @@
 500731,Adidas - Leggings/Tights
 500743,New Balance - Jacket
 500749,"New Balance - Sleepshirt,Silkies - Pantyhose"
-500795,"Adidas - LS Crewneck,Adidas - Pants"
+500795,"Adidas - Ls Crewneck,Adidas - Pants"
 500822,Nike - Wire-Free
 500884,Silkies - Pantyhose
 500890,Nike - Underwire
@@ -20349,7 +20349,7 @@
 503559,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Underwire"
 503596,New Balance - Sports Bra
 503655,New Balance - Pants
-503689,"Adidas - LS V-Neck,Adidas - LS Crewneck,Adidas - Racerback,Adidas - SS V-Neck,Adidas - Jogger"
+503689,"Adidas - Ls V-Neck,Adidas - Ls Crewneck,Adidas - Racerback,Adidas - Ss V-Neck,Adidas - Jogger"
 503691,"New Balance - Pants,Nike - Wire-Free"
 503699,New Balance - Underwire
 503748,Nike - Underwire
@@ -20465,7 +20465,7 @@
 506313,Nike - Underwire
 506320,New Balance - Crewneck
 506331,Nike - Wire-Free
-506332,Adidas - SS V-Neck
+506332,Adidas - Ss V-Neck
 506341,New Balance - Hooded Jacket
 506372,Nike - Underwire
 506382,"New Balance - Bikini,New Balance - Tank,New Balance - Pants,New Balance - Hipster"
@@ -20606,7 +20606,7 @@
 509662,"Nike - Wire-Free,Nike - Underwire"
 509744,New Balance - Jogger
 509747,"Nike - Sports Bra,Nike - Hipster,Nike - Hi-Cut"
-509776,"Adidas - Shorts,Adidas - Crewneck,Adidas - V-Neck,Adidas - SS V-Neck"
+509776,"Adidas - Shorts,Adidas - Crewneck,Adidas - V-Neck,Adidas - Ss V-Neck"
 509786,"New Balance - Crew,New Balance - Brief"
 509868,New Balance - Brief - Full Rise
 509884,"Nike - Sports Bra,Nike - Underwire"
@@ -20768,7 +20768,7 @@
 513596,Nike - Brief
 513616,New Balance - Pants
 513622,"New Balance - Crewneck,New Balance - Pants"
-513679,"Adidas - SS Crewneck,New Balance - Crew"
+513679,"Adidas - Ss Crewneck,New Balance - Crew"
 513752,"New Balance - Hooded Jacket,New Balance - Pants"
 513757,Adidas - Crewneck
 513777,"Silkies - Pantyhose,Nike - Underwire"
@@ -20803,7 +20803,7 @@
 514346,New Balance - Underwire
 514386,Silkies - Pantyhose
 514429,Adidas - Pants
-514442,"Adidas - Jogger,Adidas - LS Crewneck,Adidas - Hoodie,Adidas - Pants"
+514442,"Adidas - Jogger,Adidas - Ls Crewneck,Adidas - Hoodie,Adidas - Pants"
 514448,"Nike - Brief,Nike - Underwire"
 514468,New Balance - Wire-Free
 514501,"New Balance - Brief,New Balance - Sports Bra"
@@ -20868,7 +20868,7 @@
 516046,New Balance - Crewneck
 516056,New Balance - Crewneck
 516061,"Under Armour - Pants,Under Armour - Brief,Under Armour - Jogger"
-516071,"Adidas - Leggings/Tights,Adidas - SS Crewneck"
+516071,"Adidas - Leggings/Tights,Adidas - Ss Crewneck"
 516077,"New Balance - Low Rise Brief,New Balance - Crewneck,New Balance - Boxer Brief,New Balance - V-Neck"
 516099,"Nike - Hi-Cut,New Balance - Hipster"
 516102,Nike - Brief
@@ -20927,7 +20927,7 @@
 517769,New Balance - V-Neck
 517823,Nike - Underwire
 517851,New Balance - V-Neck
-517953,"Adidas - Leggings/Tights,Adidas - LS Crewneck,Adidas - SS V-Neck,Adidas - Racerback"
+517953,"Adidas - Leggings/Tights,Adidas - Ls Crewneck,Adidas - Ss V-Neck,Adidas - Racerback"
 517955,New Balance - Tank
 518013,Silkies - Pantyhose
 518014,Adidas - Pants
@@ -20951,7 +20951,7 @@
 518483,Adidas - Shorts
 518502,Silkies - Pantyhose
 518525,Silkies - Pantyhose
-518625,"Adidas - Tank,Adidas - LS Crewneck,Adidas - Shorts"
+518625,"Adidas - Tank,Adidas - Ls Crewneck,Adidas - Shorts"
 518680,Nike - Brief
 518705,"Nike - Brief,Nike - Underwire"
 518759,Nike - Underwire
@@ -21123,7 +21123,7 @@
 522279,"Adidas - Cup/Band Sizes,New Balance - Crewneck,Adidas - Shorts"
 522366,"Under Armour - Tank,Under Armour - V-Neck"
 522375,Silkies - Pantyhose
-522378,"Adidas - Cup/Band Sizes,Adidas - Capri,Adidas - LS Crewneck"
+522378,"Adidas - Cup/Band Sizes,Adidas - Capri,Adidas - Ls Crewneck"
 522390,"New Balance - Boxer Brief,New Balance - V-Neck"
 522425,New Balance - Pants
 522453,"Nike - Underwire,Nike - Sports Bra"
@@ -21209,7 +21209,7 @@
 524701,Nike - Brief
 524704,"New Balance - Hooded Jacket,Under Armour - Pants"
 524747,New Balance - Leggings/Tights
-524843,"Under Armour - Wire-Free,Adidas - SS V-Neck,Adidas - Pants"
+524843,"Under Armour - Wire-Free,Adidas - Ss V-Neck,Adidas - Pants"
 524844,"New Balance - Wire-Free,Under Armour - Brief"
 524868,Silkies - Pantyhose
 524877,"New Balance - Crew,New Balance - V-Neck"
@@ -21256,7 +21256,7 @@
 526078,New Balance - Brief
 526089,New Balance - Brief
 526095,Adidas - Tank
-526173,"Adidas - SS Crewneck,Adidas - Pants,Adidas - Shorts"
+526173,"Adidas - Ss Crewneck,Adidas - Pants,Adidas - Shorts"
 526193,Silkies - Pantyhose
 526239,New Balance - Crewneck
 526268,New Balance - Thigh High
@@ -21285,7 +21285,7 @@
 526909,New Balance - Crewneck
 526937,Nike - Underwire
 526944,Nike - Underwire
-526951,"Adidas - SS Crewneck,Adidas - SS V-Neck,Adidas - Sports Bra"
+526951,"Adidas - Ss Crewneck,Adidas - Ss V-Neck,Adidas - Sports Bra"
 527000,Adidas - Shorts
 527029,New Balance - Crewneck
 527044,Nike - Underwire
@@ -21410,7 +21410,7 @@
 529955,Adidas - Hoodie
 529970,Nike - Sports Bra
 529972,Adidas - Shorts
-529982,"Adidas - Shorts,Adidas - SS Crewneck"
+529982,"Adidas - Shorts,Adidas - Ss Crewneck"
 530004,"Nike - Hi-Cut,Nike - Brief"
 530026,New Balance - Pants
 530053,New Balance - Crew
@@ -21643,7 +21643,7 @@
 535626,"New Balance - Crewneck,New Balance - V-Neck"
 535632,New Balance - Jacket
 535665,Under Armour - Tights
-535681,Adidas - SS Crewneck
+535681,Adidas - Ss Crewneck
 535684,Nike - Wire-Free
 535729,Nike - Underwire
 535730,New Balance - Crewneck
@@ -21771,7 +21771,7 @@
 538799,New Balance - Boxer
 538805,Nike - Brief
 538833,"Nike - Hi-Cut,Adidas - Shorts,New Balance - Sleepshirt,New Balance - V-Neck"
-538839,"Adidas - Capri,Adidas - Leggings/Tights,New Balance - Jogger,Adidas - Tank,Adidas - Jogger,Adidas - Crewneck,New Balance - Skirt,Adidas - SS V-Neck"
+538839,"Adidas - Capri,Adidas - Leggings/Tights,New Balance - Jogger,Adidas - Tank,Adidas - Jogger,Adidas - Crewneck,New Balance - Skirt,Adidas - Ss V-Neck"
 538848,New Balance - Boxer Brief
 538867,Adidas - Pants
 538870,"New Balance - Jacket,New Balance - Pants,New Balance - Hoodie"
@@ -21794,7 +21794,7 @@
 539321,"New Balance - Ankle,New Balance - Pants,New Balance - Crewneck"
 539337,Nike - Hi-Cut
 539367,New Balance - Boxer Brief
-539458,"Adidas - LS Crewneck,Adidas - Shorts,Adidas - Sports Bra"
+539458,"Adidas - Ls Crewneck,Adidas - Shorts,Adidas - Sports Bra"
 539484,Silkies - Pantyhose
 539498,"Adidas - Sports Bra,Adidas - Crewneck"
 539537,"Under Armour - Hoodie,Under Armour - V-Neck,Under Armour - Crewneck"
@@ -21837,7 +21837,7 @@
 540416,"Under Armour - Shorts,Under Armour - Pants,Under Armour - Tights"
 540443,"New Balance - Ankle,New Balance - Shorts,New Balance - V-Neck,New Balance - Crew,New Balance - Pants,New Balance - Polo"
 540456,Nike - Hi-Cut
-540474,Adidas - SS Crewneck
+540474,Adidas - Ss Crewneck
 540518,Nike - Underwire
 540535,Under Armour - Brief
 540549,"Under Armour - Sports Bra,Under Armour - Shorts"
@@ -22081,7 +22081,7 @@
 546547,"New Balance - Ankle,New Balance - Tank"
 546561,Nike - Sports Bra
 546574,Adidas - Crewneck
-546602,"Adidas - Shorts,Adidas - SS Crewneck"
+546602,"Adidas - Shorts,Adidas - Ss Crewneck"
 546616,Under Armour - Pants
 546634,"Nike - Underwire,Under Armour - Pants"
 546641,"New Balance - Jogger,New Balance - V-Neck,New Balance - Sports Bra"
@@ -22144,7 +22144,7 @@
 548014,"Under Armour - V-Neck,New Balance - Crewneck,Nike - Sports Bra"
 548018,"Adidas - Leggings/Tights,New Balance - Brief"
 548100,New Balance - Crewneck
-548116,Adidas - SS Crewneck
+548116,Adidas - Ss Crewneck
 548118,Nike - Sports Bra
 548125,New Balance - Hoodie
 548145,"New Balance - Brief,New Balance - V-Neck"
@@ -22279,7 +22279,7 @@
 550896,New Balance - Brief
 550904,New Balance - Brief
 550910,New Balance - Crewneck
-550925,"Adidas - Jacket,Adidas - SS Crewneck"
+550925,"Adidas - Jacket,Adidas - Ss Crewneck"
 550975,Nike - Underwire
 551012,Silkies - Pantyhose
 551021,"New Balance - Pants,New Balance - Jogger,New Balance - Crewneck,New Balance - Brief - Full Rise"
@@ -22309,7 +22309,7 @@
 551572,New Balance - V-Neck
 551583,Nike - Wire-Free
 551589,New Balance - Brief - Full Rise
-551664,"Adidas - Crewneck,Adidas - SS V-Neck"
+551664,"Adidas - Crewneck,Adidas - Ss V-Neck"
 551736,New Balance - Crewneck
 551747,Nike - Underwire
 551764,New Balance - Hi-Cut
@@ -22411,7 +22411,7 @@
 553848,New Balance - Footie
 553875,"Nike - Underwire,New Balance - Wire-Free"
 553890,Adidas - Shorts
-553903,"Adidas - Crewneck,Adidas - Jogger,Adidas - SS Crewneck,Adidas - Tank"
+553903,"Adidas - Crewneck,Adidas - Jogger,Adidas - Ss Crewneck,Adidas - Tank"
 553905,"New Balance - Brief - Mid Rise,New Balance - Shorts,Under Armour - Brief,New Balance - Hoodie,New Balance - Crew,New Balance - Wire-Free,New Balance - Crewneck"
 553914,New Balance - V-Neck
 553919,New Balance - Crewneck
@@ -22454,11 +22454,11 @@
 554963,New Balance - Bikini
 554969,New Balance - Crewneck
 555012,New Balance - Shorts
-555031,"Adidas - SS V-Neck,Adidas - Capri,Puma - Swimsuit"
+555031,"Adidas - Ss V-Neck,Adidas - Capri,Puma - Swimsuit"
 555044,"Adidas - Hoodie,Adidas - V-Neck,Adidas - Crewneck,Adidas - Shorts"
 555053,New Balance - Crewneck
 555069,Nike - Underwire
-555088,"Adidas - SS Crewneck,Adidas - Crewneck"
+555088,"Adidas - Ss Crewneck,Adidas - Crewneck"
 555102,Under Armour - V-Neck
 555105,"Adidas - Hoodie,Adidas - Crewneck"
 555138,"Adidas - Pants,Adidas - Jacket,Adidas - Tank"
@@ -22512,7 +22512,7 @@
 556052,Nike - Underwire
 556086,"Nike - Underwire,New Balance - Wire-Free"
 556143,Nike - Underwire
-556156,"Adidas - V-Neck,Adidas - SS V-Neck"
+556156,"Adidas - V-Neck,Adidas - Ss V-Neck"
 556180,New Balance - Crewneck
 556187,New Balance - Boxer Brief
 556219,Silkies - Pantyhose
@@ -22563,7 +22563,7 @@
 556974,Silkies - Pantyhose
 556998,Nike - Sports Bra
 557080,New Balance - Hoodie
-557116,"Adidas - Hooded Jacket,Adidas - Shorts,Adidas - Capri,Adidas - Tank,Adidas - SS Crewneck,Adidas - Leggings/Tights,Adidas - Hoodie,Adidas - Racerback"
+557116,"Adidas - Hooded Jacket,Adidas - Shorts,Adidas - Capri,Adidas - Tank,Adidas - Ss Crewneck,Adidas - Leggings/Tights,Adidas - Hoodie,Adidas - Racerback"
 557140,Nike - Sports Bra
 557153,"New Balance - Crewneck,New Balance - Pants,New Balance - V-Neck"
 557166,"Silkies - Pantyhose,Nike - Underwire"
@@ -22584,7 +22584,7 @@
 557744,New Balance - Underwire
 557752,"New Balance - Pants,New Balance - Jacket"
 557766,New Balance - Crewneck
-557770,"Nike - Underwire,Adidas - SS V-Neck,Silkies - Pantyhose"
+557770,"Nike - Underwire,Adidas - Ss V-Neck,Silkies - Pantyhose"
 557789,"New Balance - Brief - Full Rise,New Balance - Crew,New Balance - Underwire,New Balance - Brief"
 557892,"Under Armour - Knee High,Silkies - Pantyhose,Nike - Underwire"
 557924,Adidas - Racerback
@@ -22705,7 +22705,7 @@
 560977,New Balance - Wire-Free
 560984,"New Balance - Wire-Free,New Balance - Hi-Cut"
 561029,Adidas - Racerback
-561071,"Adidas - Pants,Adidas - SS Crewneck"
+561071,"Adidas - Pants,Adidas - Ss Crewneck"
 561073,"Under Armour - Pants,Under Armour - Hoodie"
 561127,New Balance - Underwire
 561195,Nike - Underwire
@@ -22778,7 +22778,7 @@
 562805,Adidas - Boxer Brief
 562814,Adidas - Hoodie
 562840,"Under Armour - Jeans,Nike - Brief"
-562846,"Adidas - LS Crewneck,Adidas - Pants"
+562846,"Adidas - Ls Crewneck,Adidas - Pants"
 562859,"New Balance - Crewneck,New Balance - Skirt"
 562874,New Balance - Crew
 562921,New Balance - Crewneck
@@ -22838,7 +22838,7 @@
 564240,New Balance - Brief
 564263,Silkies - Pantyhose
 564288,Adidas - Racerback
-564308,"Adidas - V-Neck,Adidas - SS Crewneck"
+564308,"Adidas - V-Neck,Adidas - Ss Crewneck"
 564315,New Balance - Sports Bra
 564361,"New Balance - Bikini,New Balance - Hipster,New Balance - Hi-Cut,New Balance - Cami,New Balance - Jogger"
 564365,Nike - Brief
@@ -22976,7 +22976,7 @@
 567928,New Balance - Sports Bra
 567937,Adidas - Hoodie
 568058,Adidas - Cup/Band Sizes
-568089,"Adidas - SS Crewneck,Adidas - Pants"
+568089,"Adidas - Ss Crewneck,Adidas - Pants"
 568091,"New Balance - Pants,New Balance - Crewneck,New Balance - Hooded Jacket"
 568098,Under Armour - Crewneck
 568117,"New Balance - Sports Bra,New Balance - Crew,Under Armour - Shorts,New Balance - Hipster,New Balance - Brief - Full Rise,New Balance - Jogger"
@@ -22995,7 +22995,7 @@
 568336,"New Balance - Crewneck,New Balance - V-Neck"
 568337,New Balance - Brief
 568401,"Nike - Brief,Nike - Underwire"
-568443,"Adidas - SS Crewneck,Adidas - Shorts"
+568443,"Adidas - Ss Crewneck,Adidas - Shorts"
 568451,"New Balance - Pants,New Balance - Crewneck,New Balance - Sports Bra"
 568485,"New Balance - V-Neck,New Balance - Hi-Cut,New Balance - Crewneck,New Balance - Brief"
 568491,"New Balance - Crewneck,Adidas - Full Zip,New Balance - Jacket"
@@ -23180,7 +23180,7 @@
 573333,New Balance - Hi-Cut
 573355,"New Balance - Boxer Brief,Adidas - Racerback"
 573429,New Balance - Sports Bra
-573443,Adidas - SS V-Neck
+573443,Adidas - Ss V-Neck
 573490,"Under Armour - Jogger,New Balance - Pants"
 573515,"Nike - Brief,New Balance - Brief"
 573555,"New Balance - Crewneck,Adidas - Boxer Brief"
@@ -23372,18 +23372,18 @@
 578222,New Balance - Boxer Brief
 578250,Silkies - Pantyhose
 578364,Nike - Underwire
-578404,"Adidas - Shorts,Adidas - SS Crewneck"
+578404,"Adidas - Shorts,Adidas - Ss Crewneck"
 578415,"New Balance - Crewneck,New Balance - Jogger,Under Armour - Pants,Under Armour - Crewneck"
 578424,"Under Armour - V-Neck,Under Armour - Crewneck"
 578426,"Silkies - Pantyhose,Under Armour - Pants"
 578431,New Balance - Brief
 578451,"New Balance - Crewneck,New Balance - Pants"
 578461,"New Balance - Brief,New Balance - Pants,New Balance - Crewneck"
-578491,"Adidas - SS Crewneck,Adidas - Crewneck"
+578491,"Adidas - Ss Crewneck,Adidas - Crewneck"
 578506,"Under Armour - V-Neck,Under Armour - Jogger"
 578540,Adidas - Crewneck
 578566,Puma - Pajama Set
-578602,"Adidas - SS Crewneck,New Balance - Boxer Brief"
+578602,"Adidas - Ss Crewneck,New Balance - Boxer Brief"
 578616,Silkies - Pantyhose
 578646,"New Balance - Tights,Nike - Brief"
 578656,New Balance - Boxer Brief
@@ -23400,7 +23400,7 @@
 578980,New Balance - Crewneck
 578989,"Nike - Brief,Nike - Jogger"
 578996,New Balance - Hi-Cut
-579007,Adidas - SS Crewneck
+579007,Adidas - Ss Crewneck
 579026,"Nike - Strapless,Nike - Underwire,New Balance - Boxer"
 579041,New Balance - Crewneck
 579061,New Balance - Tank
@@ -23430,7 +23430,7 @@
 579555,Nike - Hipster
 579627,Silkies - Pantyhose
 579658,Under Armour - Brief
-579732,"Adidas - Pants,Adidas - LS Crewneck,Adidas - Full Zip,Adidas - Boxer Brief"
+579732,"Adidas - Pants,Adidas - Ls Crewneck,Adidas - Full Zip,Adidas - Boxer Brief"
 579783,New Balance - Crewneck
 579880,New Balance - Boxer Brief
 579929,Adidas - Tank
@@ -23748,7 +23748,7 @@
 587323,New Balance - Crewneck
 587348,New Balance - Shorts
 587393,New Balance - Shorts
-587417,"Adidas - V-Neck,Adidas - Jogger,Adidas - SS V-Neck"
+587417,"Adidas - V-Neck,Adidas - Jogger,Adidas - Ss V-Neck"
 587450,"New Balance - Pants,New Balance - Crewneck"
 587632,Adidas - Boxer Brief
 587652,"New Balance - Jogger,New Balance - V-Neck"
@@ -23928,7 +23928,7 @@
 591597,"New Balance - Polo,New Balance - Crew,New Balance - Crewneck"
 591607,New Balance - Crewneck
 591609,"Nike - Sports Bra,New Balance - Visor"
-591634,"Adidas - SS Crewneck,Adidas - Sports Bra"
+591634,"Adidas - Ss Crewneck,Adidas - Sports Bra"
 591642,New Balance - V-Neck
 591688,New Balance - V-Neck
 591705,New Balance - Crewneck
@@ -23965,7 +23965,7 @@
 592357,Silkies - Pantyhose
 592368,"Under Armour - Jogger,Under Armour - V-Neck"
 592430,Nike - Brief
-592440,"Adidas - SS V-Neck,Under Armour - Shorts"
+592440,"Adidas - Ss V-Neck,Under Armour - Shorts"
 592452,"Under Armour - Jogger,Under Armour - Shorts"
 592496,New Balance - Boxer Brief
 592516,"New Balance - Jacket,New Balance - Boxer Brief"
@@ -24012,10 +24012,10 @@
 593369,"New Balance - Brief,Under Armour - Pants,Under Armour - Crewneck,New Balance - Thigh High"
 593373,Silkies - Pantyhose
 593381,New Balance - Crewneck
-593404,Adidas - SS Crewneck
+593404,Adidas - Ss Crewneck
 593422,New Balance - V-Neck
 593423,Nike - Wire-Free
-593450,"Adidas - SS V-Neck,New Balance - Low Cut,Under Armour - Pants"
+593450,"Adidas - Ss V-Neck,New Balance - Low Cut,Under Armour - Pants"
 593485,New Balance - Crewneck
 593525,Silkies - Pantyhose
 593530,"Silkies - Pantyhose,Nike - Brief"
@@ -24121,7 +24121,7 @@
 595999,Silkies - Pantyhose
 596001,New Balance - Brief
 596013,"New Balance - Crewneck,New Balance - V-Neck"
-596057,"Adidas - Capri,Adidas - Tank,Adidas - SS V-Neck"
+596057,"Adidas - Capri,Adidas - Tank,Adidas - Ss V-Neck"
 596072,Nike - Brief
 596121,New Balance - Pants
 596123,"Under Armour - Crewneck,Under Armour - Jogger,Under Armour - Brief"
@@ -24176,7 +24176,7 @@
 597206,"Under Armour - Shorts,New Balance - Hooded Jacket,New Balance - Hi-Cut"
 597221,Silkies - Pantyhose
 597244,"New Balance - Crewneck,Adidas - Jacket"
-597284,Adidas - SS Crewneck
+597284,Adidas - Ss Crewneck
 597287,"New Balance - Pants,New Balance - Hooded Jacket"
 597289,"New Balance - Skirt,New Balance - Tights"
 597303,"New Balance - Boxer Brief,Under Armour - Pants,New Balance - Polo"
@@ -24223,7 +24223,7 @@
 598135,"Nike - Sports Bra,Nike - Hi-Cut,New Balance - Sports Bra,Nike - Brief"
 598141,"Nike - Hi-Cut,Nike - Brief,New Balance - V-Neck"
 598145,"Silkies - Knee High,New Balance - Crewneck"
-598152,"Adidas - Pants,New Balance - Brief,Adidas - SS Crewneck,Adidas - Shorts"
+598152,"Adidas - Pants,New Balance - Brief,Adidas - Ss Crewneck,Adidas - Shorts"
 598185,New Balance - Crewneck
 598219,New Balance - Boxer Brief
 598237,Nike - Wire-Free
@@ -24251,7 +24251,7 @@
 598626,New Balance - Boxer Brief
 598629,"Under Armour - Tank,Under Armour - Hoodie,Under Armour - Brief,Under Armour - Crewneck"
 598639,Adidas - Shorts
-598676,"Adidas - Tank,Adidas - Cup/Band Sizes,Adidas - SS V-Neck"
+598676,"Adidas - Tank,Adidas - Cup/Band Sizes,Adidas - Ss V-Neck"
 598680,"New Balance - V-Neck,Adidas - Pants"
 598721,"Nike - Underwire,Nike - Wire-Free,Nike - Jogger,New Balance - Wire-Free"
 598750,New Balance - Wire-Free
@@ -24327,7 +24327,7 @@
 601060,Nike - Brief
 601062,Adidas - Cup/Band Sizes
 601160,New Balance - Hipster
-601171,Adidas - SS V-Neck
+601171,Adidas - Ss V-Neck
 601199,New Balance - Crewneck
 601216,Nike - Underwire
 601224,"New Balance - Crewneck,New Balance - V-Neck"
@@ -24388,13 +24388,13 @@
 602407,New Balance - Low Cut
 602420,"New Balance - Crewneck,New Balance - Boxer,New Balance - Visor"
 602444,Nike - Underwire
-602536,Adidas - SS Crewneck
+602536,Adidas - Ss Crewneck
 602611,Adidas - Shorts
 602641,Nike - Underwire
 602680,New Balance - Crewneck
 602710,"Nike - Underwire,Nike - Sports Bra"
 602714,Adidas - Windwear
-602737,"Adidas - Jogger,Adidas - LS V-Neck,Adidas - Full Zip"
+602737,"Adidas - Jogger,Adidas - Ls V-Neck,Adidas - Full Zip"
 602762,"New Balance - V-Neck,New Balance - Jogger,Under Armour - Crewneck,Puma - Sleepshirt,New Balance - Crewneck,New Balance - Pants,New Balance - Sports Bra"
 602769,Silkies - Pantyhose
 602795,Silkies - Pantyhose
@@ -24456,7 +24456,7 @@
 603986,Silkies - Pantyhose
 604002,"Adidas - Crew,Adidas - Shorts"
 604028,Under Armour - Jeans
-604046,"Adidas - SS Crewneck,Adidas - Crewneck"
+604046,"Adidas - Ss Crewneck,Adidas - Crewneck"
 604062,"Nike - Underwire,New Balance - Knee High"
 604111,New Balance - Pants
 604149,New Balance - Underwire
@@ -24582,7 +24582,7 @@
 607356,New Balance - Underwire
 607383,Under Armour - Brief
 607393,"Nike - Hi-Cut,Under Armour - Tights,Under Armour - Sports Bra,Under Armour - Pants,Under Armour - Knee High"
-607427,"Adidas - SS V-Neck,Adidas - Crew,Adidas - Ankle,Adidas - V-Neck,Adidas - Jacket,Adidas - Hoodie"
+607427,"Adidas - Ss V-Neck,Adidas - Crew,Adidas - Ankle,Adidas - V-Neck,Adidas - Jacket,Adidas - Hoodie"
 607431,"New Balance - V-Neck,New Balance - Hooded Jacket"
 607446,Under Armour - Sports Bra
 607450,New Balance - Brief
@@ -24638,7 +24638,7 @@
 608511,New Balance - Crewneck
 608541,Nike - Underwire
 608577,New Balance - Bikini
-608693,Adidas - SS Crewneck
+608693,Adidas - Ss Crewneck
 608704,"Under Armour - Crewneck,Under Armour - Jogger"
 608711,"New Balance - Boxer Brief,New Balance - Hi-Cut"
 608749,New Balance - Tank
@@ -24694,7 +24694,7 @@
 610023,Adidas - Pants
 610033,Nike - Underwire
 610057,"New Balance - Underwire,Silkies - Pantyhose"
-610071,"Adidas - Cup/Band Sizes,Adidas - SS V-Neck,Adidas - Crewneck"
+610071,"Adidas - Cup/Band Sizes,Adidas - Ss V-Neck,Adidas - Crewneck"
 610145,New Balance - Jogger
 610154,Silkies - Pantyhose
 610229,Adidas - Crewneck
@@ -24713,7 +24713,7 @@
 610405,"Adidas - Pants,Adidas - Jogger"
 610428,"Under Armour - Pants,Under Armour - Jogger,Under Armour - V-Neck"
 610442,"New Balance - Hooded Jacket,New Balance - Pants"
-610450,"Adidas - SS Crewneck,Adidas - SS V-Neck,Adidas - Crewneck"
+610450,"Adidas - Ss Crewneck,Adidas - Ss V-Neck,Adidas - Crewneck"
 610452,"New Balance - Pants,New Balance - Knee High,New Balance - Crewneck"
 610461,Adidas - Crewneck
 610504,New Balance - Wire-Free
@@ -24828,7 +24828,7 @@
 613447,New Balance - Shorts
 613488,"Adidas - Capri,Adidas - Pants"
 613498,New Balance - Brief - Full Rise
-613504,"Adidas - SS Crewneck,Adidas - Shorts"
+613504,"Adidas - Ss Crewneck,Adidas - Shorts"
 613505,New Balance - Brief - Mid Rise
 613506,Adidas - Tank
 613523,Adidas - Racerback
@@ -24868,7 +24868,7 @@
 614248,"New Balance - Pants,New Balance - Tank"
 614272,"New Balance - Hipster,New Balance - Boxer Brief"
 614297,New Balance - Brief
-614300,"Adidas - SS V-Neck,New Balance - V-Neck,New Balance - Tank,Adidas - Racerback,Adidas - Jogger"
+614300,"Adidas - Ss V-Neck,New Balance - V-Neck,New Balance - Tank,Adidas - Racerback,Adidas - Jogger"
 614318,New Balance - V-Neck
 614357,Nike - Underwire
 614363,"New Balance - Jogger,New Balance - Hi-Cut,New Balance - V-Neck,New Balance - Wire-Free"
@@ -24921,7 +24921,7 @@
 615823,Adidas - Cup/Band Sizes
 615825,Adidas - Cup/Band Sizes
 615841,New Balance - Sports Bra
-615852,"Adidas - SS Crewneck,Adidas - V-Neck,Adidas - Shorts"
+615852,"Adidas - Ss Crewneck,Adidas - V-Neck,Adidas - Shorts"
 615887,New Balance - Crewneck
 615951,"Nike - Underwire,Nike - Jogger"
 615982,"New Balance - Jogger,New Balance - Sports Bra"
@@ -24962,7 +24962,7 @@
 616778,New Balance - Brief
 616888,New Balance - Hipster
 616892,New Balance - Boxer Brief
-616933,"Adidas - Capri,Adidas - Footie,Adidas - SS V-Neck,Adidas - Pants"
+616933,"Adidas - Capri,Adidas - Footie,Adidas - Ss V-Neck,Adidas - Pants"
 616935,New Balance - Underwire
 616972,New Balance - Crewneck
 616985,"New Balance - Crewneck,Under Armour - Pants"
@@ -25030,7 +25030,7 @@
 618603,"New Balance - Boxer Brief,New Balance - Jogger"
 618604,New Balance - Sports Bra
 618623,New Balance - Crew
-618628,"Adidas - Jogger,Adidas - SS V-Neck,Adidas - Jacket,Adidas - Crewneck,Adidas - Hoodie,Adidas - Shorts,Adidas - SS Crewneck,Adidas - Pants,Adidas - V-Neck"
+618628,"Adidas - Jogger,Adidas - Ss V-Neck,Adidas - Jacket,Adidas - Crewneck,Adidas - Hoodie,Adidas - Shorts,Adidas - Ss Crewneck,Adidas - Pants,Adidas - V-Neck"
 618660,"New Balance - Crewneck,New Balance - Pants"
 618665,"New Balance - Tank,New Balance - Crewneck"
 618674,"Silkies - Pantyhose,New Balance - Boxer Brief"
@@ -25069,7 +25069,7 @@
 619619,New Balance - Crewneck
 619630,Adidas - Crewneck
 619641,Nike - Underwire
-619667,"Under Armour - Pants,Under Armour - Jogger,New Balance - Crewneck,Adidas - SS V-Neck,New Balance - Pants"
+619667,"Under Armour - Pants,Under Armour - Jogger,New Balance - Crewneck,Adidas - Ss V-Neck,New Balance - Pants"
 619671,Under Armour - Sports Bra
 619678,"Under Armour - Crewneck,Under Armour - Jogger"
 619683,Under Armour - Shorts
@@ -25120,7 +25120,7 @@
 620778,Nike - Underwire
 620781,Adidas - Shorts
 620795,"New Balance - Jogger,Under Armour - Sports Bra"
-620800,"Adidas - SS Crewneck,Nike - Underwire"
+620800,"Adidas - Ss Crewneck,Nike - Underwire"
 620827,Nike - Underwire
 620830,"Under Armour - Tunic,Under Armour - Wire-Free,New Balance - Pants"
 620854,New Balance - Crewneck
@@ -25266,7 +25266,7 @@
 624036,New Balance - Jogger
 624043,"New Balance - V-Neck,New Balance - Tank"
 624064,New Balance - Wire-Free
-624072,"Adidas - SS Crewneck,Adidas - Hoodie"
+624072,"Adidas - Ss Crewneck,Adidas - Hoodie"
 624102,"New Balance - Crewneck,New Balance - Hipster"
 624104,New Balance - Crewneck
 624112,Nike - Sports Bra
@@ -25316,7 +25316,7 @@
 625340,"New Balance - Brief,New Balance - Brief - Full Rise"
 625345,"New Balance - Sports Bra,Nike - Underwire"
 625427,Under Armour - Sports Bra
-625446,"Adidas - LS V-Neck,Under Armour - Wire-Free,Adidas - Pants,Under Armour - Pants,Under Armour - Brief,New Balance - Tank"
+625446,"Adidas - Ls V-Neck,Under Armour - Wire-Free,Adidas - Pants,Under Armour - Pants,Under Armour - Brief,New Balance - Tank"
 625457,New Balance - Polo
 625465,New Balance - Underwire
 625494,Nike - Underwire
@@ -25356,7 +25356,7 @@
 626351,New Balance - V-Neck
 626375,"Adidas - Crewneck,Adidas - Boxer Brief,Adidas - Leggings/Tights"
 626400,New Balance - Crewneck
-626418,"Adidas - SS Crewneck,Adidas - Capri"
+626418,"Adidas - Ss Crewneck,Adidas - Capri"
 626435,New Balance - Boxer Brief
 626464,"New Balance - Crewneck,New Balance - Pants"
 626491,New Balance - Polo
@@ -25404,7 +25404,7 @@
 627415,New Balance - Crewneck
 627461,"New Balance - Boxer Brief,New Balance - Crewneck,New Balance - Crew"
 627534,Nike - Sports Bra
-627539,"Adidas - SS Crewneck,Adidas - Shorts"
+627539,"Adidas - Ss Crewneck,Adidas - Shorts"
 627567,Nike - Brief
 627591,"New Balance - Boxer Brief,New Balance - Crewneck"
 627596,Nike - Strapless
@@ -25475,7 +25475,7 @@
 628867,New Balance - V-Neck
 628901,Nike - Strapless
 628905,New Balance - V-Neck
-628917,"Adidas - Hoodie,Adidas - Capri,New Balance - Pants,Adidas - SS V-Neck,Adidas - Leggings/Tights"
+628917,"Adidas - Hoodie,Adidas - Capri,New Balance - Pants,Adidas - Ss V-Neck,Adidas - Leggings/Tights"
 628947,Adidas - Pants
 628966,New Balance - Crewneck
 628976,"New Balance - Boxer Brief,New Balance - Tank"
@@ -25599,7 +25599,7 @@
 631650,New Balance - Sports Bra
 631653,Under Armour - Brief
 631674,"New Balance - Ankle,New Balance - V-Neck,New Balance - Low Cut"
-631678,"Adidas - Crewneck,Adidas - Shorts,Adidas - V-Neck,Adidas - SS Crewneck,Adidas - SS V-Neck"
+631678,"Adidas - Crewneck,Adidas - Shorts,Adidas - V-Neck,Adidas - Ss Crewneck,Adidas - Ss V-Neck"
 631707,"New Balance - Boxer Brief,New Balance - V-Neck,New Balance - Crewneck"
 631778,New Balance - Crewneck
 631809,New Balance - Boxer Brief
@@ -25626,7 +25626,7 @@
 632091,New Balance - V-Neck
 632092,"New Balance - Crewneck,New Balance - Boxer"
 632127,"New Balance - Wire-Free,New Balance - Cami,New Balance - Hooded Jacket"
-632137,Adidas - SS Crewneck
+632137,Adidas - Ss Crewneck
 632190,Silkies - Pantyhose
 632195,Nike - Sports Bra
 632227,Nike - Sports Bra
@@ -25655,7 +25655,7 @@
 632774,"Puma - Pajama Set,New Balance - Jogger"
 632785,"New Balance - V-Neck,New Balance - Tank"
 632787,Under Armour - Tights
-632812,"Adidas - SS V-Neck,Adidas - SS Crewneck"
+632812,"Adidas - Ss V-Neck,Adidas - Ss Crewneck"
 632837,New Balance - Brief - Full Rise
 632865,"New Balance - Crewneck,New Balance - Sports Bra,New Balance - Boxer Brief,New Balance - Pants"
 632883,New Balance - V-Neck
@@ -25720,7 +25720,7 @@
 634153,Adidas - Cup/Band Sizes
 634179,Under Armour - V-Neck
 634187,New Balance - Crewneck
-634219,"Adidas - SS V-Neck,Under Armour - Crewneck,Under Armour - Shorts,Under Armour - Brief,Under Armour - Pants"
+634219,"Adidas - Ss V-Neck,Under Armour - Crewneck,Under Armour - Shorts,Under Armour - Brief,Under Armour - Pants"
 634228,New Balance - Crewneck
 634249,New Balance - Crewneck
 634254,New Balance - Crewneck
@@ -25780,7 +25780,7 @@
 635549,New Balance - Crewneck
 635582,"New Balance - Boxer Brief,New Balance - Crewneck"
 635609,"Adidas - Cup/Band Sizes,Adidas - Racerback"
-635624,Adidas - SS Crewneck
+635624,Adidas - Ss Crewneck
 635644,Silkies - Pantyhose
 635654,Nike - Underwire
 635674,New Balance - Boxer Brief
@@ -25837,7 +25837,7 @@
 636854,New Balance - Tank
 636875,"New Balance - Brief - Full Rise,New Balance - Visor"
 636887,"New Balance - Boxer Brief,New Balance - Crewneck,New Balance - Crew"
-636946,"Adidas - Pants,Adidas - Shorts,Adidas - SS Crewneck"
+636946,"Adidas - Pants,Adidas - Shorts,Adidas - Ss Crewneck"
 637000,"New Balance - Boxer Brief,New Balance - Crew,New Balance - Crewneck"
 637019,New Balance - Crew
 637038,"New Balance - Tank,New Balance - Crewneck"
@@ -25990,7 +25990,7 @@
 640429,"New Balance - Bikini,Adidas - Hipster"
 640443,"New Balance - Tank,New Balance - Crewneck"
 640484,Under Armour - Brief
-640487,Adidas - SS Crewneck
+640487,Adidas - Ss Crewneck
 640509,"Under Armour - Pants,Under Armour - V-Neck"
 640517,Under Armour - Shorts
 640551,New Balance - V-Neck
@@ -26012,7 +26012,7 @@
 641007,New Balance - V-Neck
 641014,New Balance - Thigh High
 641020,"Under Armour - V-Neck,Nike - Sports Bra"
-641080,"New Balance - Crewneck,New Balance - Low Cut,New Balance - Jacket,Adidas - LS Crewneck,New Balance - Crew"
+641080,"New Balance - Crewneck,New Balance - Low Cut,New Balance - Jacket,Adidas - Ls Crewneck,New Balance - Crew"
 641089,"Silkies - Pantyhose,New Balance - Brief"
 641094,"New Balance - Boxer,New Balance - Tank"
 641106,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Brief,New Balance - Hi-Cut"
@@ -26058,7 +26058,7 @@
 641976,"Nike - Brief,Nike - Jogger"
 641983,New Balance - Sports Bra
 641985,Adidas - Pants
-641991,"Adidas - LS Crewneck,Adidas - Sports Bra,Adidas - Shorts"
+641991,"Adidas - Ls Crewneck,Adidas - Sports Bra,Adidas - Shorts"
 642023,New Balance - V-Neck
 642042,New Balance - Hooded Jacket
 642049,Nike - Underwire
@@ -26079,7 +26079,7 @@
 642498,"Adidas - Cup/Band Sizes,Adidas - Racerback"
 642500,"New Balance - Tank,New Balance - Henley"
 642512,"New Balance - Low Cut,New Balance - Crewneck,New Balance - Shorts"
-642596,"Adidas - Shorts,Adidas - SS Crewneck"
+642596,"Adidas - Shorts,Adidas - Ss Crewneck"
 642601,"New Balance - Boyshort,New Balance - Low Rise Brief,New Balance - Boxer Brief,New Balance - Jogger"
 642605,"New Balance - Boxer,New Balance - Crewneck"
 642620,"Under Armour - Sports Bra,New Balance - Boxer Brief,New Balance - Polo"
@@ -26125,7 +26125,7 @@
 643740,Silkies - Pantyhose
 643784,Nike - Sports Bra
 643795,"New Balance - Hi-Cut,Under Armour - Pants,Under Armour - Shorts,Under Armour - Leggings"
-643801,"Adidas - SS V-Neck,Adidas - Shorts"
+643801,"Adidas - Ss V-Neck,Adidas - Shorts"
 643810,New Balance - Boxer
 643832,"New Balance - Boxer Brief,New Balance - Crew,New Balance - Crewneck"
 643850,"Under Armour - Wire-Free,Nike - Brief,New Balance - Low Cut,Under Armour - Brief"
@@ -26137,7 +26137,7 @@
 643960,"New Balance - Tank,New Balance - Crewneck"
 643995,Nike - Brief
 644040,Nike - Sports Bra
-644067,Adidas - SS Crewneck
+644067,Adidas - Ss Crewneck
 644108,New Balance - Sports Bra
 644137,Under Armour - V-Neck
 644139,New Balance - Brief - Full Rise
@@ -26224,7 +26224,7 @@
 645974,New Balance - Bikini
 645978,"New Balance - Crewneck,New Balance - V-Neck"
 645994,Nike - Sports Bra
-646001,Adidas - SS Crewneck
+646001,Adidas - Ss Crewneck
 646011,"New Balance - V-Neck,New Balance - Brief - Full Rise,New Balance - Sports Bra"
 646012,New Balance - Crewneck
 646055,New Balance - Crew
@@ -26456,7 +26456,7 @@
 651686,"Nike - Sports Bra,Nike - Underwire"
 651720,Adidas - Hoodie
 651766,New Balance - V-Neck
-651791,"Silkies - Pantyhose,Adidas - SS Crewneck,New Balance - Pants,Adidas - Crew"
+651791,"Silkies - Pantyhose,Adidas - Ss Crewneck,New Balance - Pants,Adidas - Crew"
 651794,Adidas - Crewneck
 651802,Nike - Underwire
 651806,Nike - Hi-Cut
@@ -26592,7 +26592,7 @@
 654964,Nike - Underwire
 654973,Adidas - Racerback
 654976,"New Balance - Jacket,New Balance - Crewneck"
-654985,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - V-Neck"
+654985,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - V-Neck"
 655023,"Nike - Wire-Free,Under Armour - Brief"
 655029,"Silkies - Pantyhose,Puma - Sleepshirt,New Balance - Crew,New Balance - Low Cut"
 655059,Silkies - Pantyhose
@@ -26648,7 +26648,7 @@
 656242,Nike - Underwire
 656270,New Balance - Bikini
 656346,Adidas - Cup/Band Sizes
-656409,"Adidas - Shorts,Adidas - SS Crewneck"
+656409,"Adidas - Shorts,Adidas - Ss Crewneck"
 656424,New Balance - Shorts
 656471,Silkies - Pantyhose
 656501,"Under Armour - Brief,Under Armour - V-Neck,New Balance - Tank,Under Armour - Tank"
@@ -26720,7 +26720,7 @@
 658286,"Nike - Underwire,Nike - Brief"
 658347,"New Balance - Thigh High,New Balance - Knee High"
 658354,"New Balance - Crewneck,New Balance - Pants"
-658383,Adidas - LS V-Neck
+658383,Adidas - Ls V-Neck
 658394,"New Balance - Hipster,Nike - Hi-Cut"
 658432,"New Balance - Crewneck,New Balance - Boxer,New Balance - Crew"
 658480,Under Armour - Leggings
@@ -26749,7 +26749,7 @@
 659094,"New Balance - Boxer Brief,New Balance - Polo"
 659104,Nike - Underwire
 659107,Nike - Underwire
-659115,Adidas - LS Crewneck
+659115,Adidas - Ls Crewneck
 659121,New Balance - Crewneck
 659122,Nike - Underwire
 659149,Under Armour - V-Neck
@@ -26843,7 +26843,7 @@
 661521,Under Armour - Sports Bra
 661590,New Balance - V-Neck
 661606,New Balance - Pajama Set
-661629,"Adidas - Pants,Adidas - SS V-Neck"
+661629,"Adidas - Pants,Adidas - Ss V-Neck"
 661666,Nike - Underwire
 661729,"New Balance - V-Neck,New Balance - Crewneck"
 661772,Nike - Underwire
@@ -26870,7 +26870,7 @@
 662238,"Nike - Underwire,Under Armour - V-Neck,Under Armour - Dress,Under Armour - Brief"
 662239,Adidas - Tank
 662285,"New Balance - Tank,New Balance - Crewneck"
-662328,Adidas - SS Crewneck
+662328,Adidas - Ss Crewneck
 662363,Silkies - Pantyhose
 662378,Adidas - Boxer Brief
 662381,New Balance - Sports Bra
@@ -26887,7 +26887,7 @@
 662598,New Balance - Crewneck
 662633,Silkies - Pantyhose
 662641,"New Balance - Underwire,New Balance - Visor,Under Armour - Cardigan,Under Armour - Jogger,New Balance - Crewneck,New Balance - Hi-Cut"
-662662,"Adidas - SS Crewneck,Adidas - Polo,Adidas - Crewneck"
+662662,"Adidas - Ss Crewneck,Adidas - Polo,Adidas - Crewneck"
 662683,New Balance - Over The Calf
 662685,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Hipster,New Balance - Sports Bra"
 662713,Nike - Sports Bra
@@ -26934,7 +26934,7 @@
 663923,Adidas - Sports Bra
 663946,Silkies - Pantyhose
 663955,"New Balance - Boxer Brief,New Balance - Crewneck"
-663986,Adidas - SS Crewneck
+663986,Adidas - Ss Crewneck
 664011,"Under Armour - V-Neck,New Balance - V-Neck"
 664043,New Balance - Shorts
 664063,New Balance - Jogger
@@ -26970,7 +26970,7 @@
 664837,Nike - Sports Bra
 664846,"New Balance - Crewneck,Adidas - Leggings/Tights"
 664876,"New Balance - Brief - Mid Rise,New Balance - Crewneck"
-664908,"Adidas - LS Crewneck,New Balance - Tank,New Balance - Crewneck"
+664908,"Adidas - Ls Crewneck,New Balance - Tank,New Balance - Crewneck"
 664946,"New Balance - Crewneck,New Balance - Brief - Mid Rise"
 664965,"New Balance - Tank,New Balance - Crewneck"
 664998,"New Balance - Crewneck,New Balance - Brief"
@@ -26988,7 +26988,7 @@
 665291,Under Armour - Pants
 665372,"Silkies - Pantyhose,Nike - Hipster"
 665429,New Balance - Crewneck
-665491,Adidas - SS Crewneck
+665491,Adidas - Ss Crewneck
 665494,"New Balance - Crewneck,New Balance - Pants"
 665496,"New Balance - Crewneck,Silkies - Pantyhose"
 665498,"New Balance - Underwire,New Balance - Pants,New Balance - Crewneck,New Balance - Jogger"
@@ -27049,7 +27049,7 @@
 666735,"New Balance - Crewneck,New Balance - Bikini,New Balance - Brief - Full Rise,Puma - Pajama Set,New Balance - Polo,Under Armour - Wire-Free"
 666737,"Nike - Sports Bra,Adidas - Cup/Band Sizes"
 666773,"New Balance - Sports Bra,Nike - Hi-Cut,Nike - Underwire,New Balance - Brief"
-666778,"Adidas - SS Crewneck,Adidas - Shorts,Adidas - Racerback"
+666778,"Adidas - Ss Crewneck,Adidas - Shorts,Adidas - Racerback"
 666817,New Balance - Crewneck
 666819,New Balance - Brief
 666835,"Under Armour - Crewneck,New Balance - Crewneck,New Balance - Pants,New Balance - Brief"
@@ -27064,7 +27064,7 @@
 667071,Nike - Underwire
 667089,Adidas - Pants
 667106,Nike - Underwire
-667124,Adidas - SS V-Neck
+667124,Adidas - Ss V-Neck
 667183,"New Balance - Crewneck,New Balance - Pants"
 667196,New Balance - Hi-Cut
 667210,Adidas - Ankle
@@ -27117,7 +27117,7 @@
 668379,"New Balance - V-Neck,New Balance - Underwire"
 668403,Under Armour - Brief
 668430,"New Balance - Crewneck,New Balance - Boxer"
-668466,"Adidas - LS Crewneck,New Balance - Hoodie"
+668466,"Adidas - Ls Crewneck,New Balance - Hoodie"
 668474,New Balance - Wire-Free
 668508,New Balance - Sports Bra
 668558,Puma - Pajama Set
@@ -27270,7 +27270,7 @@
 672575,Nike - Underwire
 672577,"New Balance - V-Neck,New Balance - Crewneck,New Balance - Boxer Brief"
 672623,"Nike - Jogger,Nike - Wire-Free"
-672633,Adidas - SS Crewneck
+672633,Adidas - Ss Crewneck
 672657,Nike - Brief
 672674,"New Balance - V-Neck,New Balance - Crewneck"
 672679,"New Balance - Boxer Brief,New Balance - Crewneck"
@@ -27511,7 +27511,7 @@
 678443,Nike - Underwire
 678479,New Balance - Crewneck
 678480,Nike - Underwire
-678545,"Adidas - Tank,Adidas - SS V-Neck"
+678545,"Adidas - Tank,Adidas - Ss V-Neck"
 678581,"New Balance - Crewneck,New Balance - Low Cut"
 678591,New Balance - Crewneck
 678692,"New Balance - Crewneck,New Balance - Hipster"
@@ -27529,7 +27529,7 @@
 678858,Silkies - Pantyhose
 678868,Adidas - Shorts
 678876,Under Armour - Sports Bra
-678883,Adidas - LS Crewneck
+678883,Adidas - Ls Crewneck
 678894,"New Balance - Crewneck,New Balance - Brief - Mid Rise"
 678917,"Nike - Underwire,New Balance - Crewneck"
 678931,Under Armour - Brief
@@ -27538,7 +27538,7 @@
 679018,"Under Armour - Pants,Under Armour - V-Neck"
 679038,New Balance - Crewneck
 679045,"New Balance - Crewneck,New Balance - Boxer Brief"
-679112,Adidas - SS Crewneck
+679112,Adidas - Ss Crewneck
 679123,Nike - Underwire
 679128,New Balance - V-Neck
 679192,"New Balance - Boyshort,New Balance - Crewneck"
@@ -27579,7 +27579,7 @@
 680487,New Balance - Brief - Mid Rise
 680504,New Balance - Boxer
 680524,New Balance - Crewneck
-680569,"Adidas - Crewneck,Adidas - SS V-Neck"
+680569,"Adidas - Crewneck,Adidas - Ss V-Neck"
 680573,New Balance - Crewneck
 680594,"Nike - Jogger,Nike - Brief"
 680597,Silkies - Pantyhose
@@ -27724,7 +27724,7 @@
 684088,"Adidas - Pants,Adidas - Crewneck"
 684095,"New Balance - Crewneck,New Balance - V-Neck"
 684116,"New Balance - Crewneck,New Balance - Brief - Mid Rise"
-684121,"Adidas - SS Crewneck,Adidas - Crewneck"
+684121,"Adidas - Ss Crewneck,Adidas - Crewneck"
 684130,"Adidas - Jogger,Adidas - Polo"
 684152,"New Balance - Boxer Brief,New Balance - Crewneck"
 684181,New Balance - Underwire
@@ -27839,7 +27839,7 @@
 686691,"New Balance - Crewneck,New Balance - Brief - Mid Rise"
 686699,New Balance - Crewneck
 686729,New Balance - Crewneck
-686760,"Adidas - SS V-Neck,Adidas - Racerback,New Balance - Hooded Jacket,Adidas - Pullover - 1/4 Zip,New Balance - Bikini,Adidas - Pants,New Balance - Boxer Brief,Adidas - Tank,New Balance - Crewneck"
+686760,"Adidas - Ss V-Neck,Adidas - Racerback,New Balance - Hooded Jacket,Adidas - Pullover - 1/4 Zip,New Balance - Bikini,Adidas - Pants,New Balance - Boxer Brief,Adidas - Tank,New Balance - Crewneck"
 686781,Adidas - Capri
 686837,Nike - Underwire
 686851,Nike - Underwire
@@ -27901,7 +27901,7 @@
 688211,Nike - Underwire
 688283,Adidas - Hoodie
 688356,New Balance - Crewneck
-688361,"Adidas - SS Crewneck,Adidas - Shorts,Adidas - Polo"
+688361,"Adidas - Ss Crewneck,Adidas - Shorts,Adidas - Polo"
 688377,New Balance - V-Neck
 688382,"New Balance - Shorts,New Balance - Jogger"
 688393,Nike - Strapless
@@ -27937,7 +27937,7 @@
 689339,New Balance - Sports Bra
 689374,New Balance - Crewneck
 689421,Nike - Sports Bra
-689477,"Adidas - SS V-Neck,Adidas - Racerback"
+689477,"Adidas - Ss V-Neck,Adidas - Racerback"
 689499,"New Balance - Bikini,New Balance - Hipster,New Balance - Crewneck"
 689531,"New Balance - Pants,New Balance - Crewneck"
 689540,"Adidas - Shorts,New Balance - Crewneck,New Balance - Ankle"
@@ -27995,9 +27995,9 @@
 690829,Adidas - Boxer Brief
 690872,"New Balance - Brief,New Balance - Crewneck"
 690883,New Balance - Brief
-690903,"Adidas - Cup/Band Sizes,Adidas - SS Crewneck"
+690903,"Adidas - Cup/Band Sizes,Adidas - Ss Crewneck"
 690929,"New Balance - Low Rise Brief,New Balance - V-Neck,Nike - Underwire"
-690954,Adidas - SS Crewneck
+690954,Adidas - Ss Crewneck
 691048,Nike - Strapless
 691073,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Boxer Brief"
 691075,Nike - Underwire
@@ -28011,7 +28011,7 @@
 691249,"Nike - Brief,New Balance - V-Neck,Silkies - Pantyhose,New Balance - Bikini"
 691287,New Balance - Crewneck
 691302,New Balance - Crewneck
-691334,"Adidas - SS Crewneck,Adidas - Crewneck"
+691334,"Adidas - Ss Crewneck,Adidas - Crewneck"
 691363,Nike - Underwire
 691367,"New Balance - Crewneck,New Balance - Hi-Cut,New Balance - Pants,New Balance - Wire-Free"
 691383,Silkies - Pantyhose
@@ -28074,7 +28074,7 @@
 692879,"Adidas - Crewneck,Adidas - Shorts"
 692913,"Nike - Jogger,Nike - Brief"
 692923,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Jogger"
-692958,"Nike - Underwire,Adidas - V-Neck,Adidas - SS V-Neck"
+692958,"Nike - Underwire,Adidas - V-Neck,Adidas - Ss V-Neck"
 692971,"New Balance - Crewneck,New Balance - Boxer"
 692991,"New Balance - Visor,New Balance - V-Neck,New Balance - Crewneck,New Balance - Hipster"
 693027,"Adidas - Shorts,Adidas - Capri"
@@ -28179,7 +28179,7 @@
 695342,"New Balance - Brief,New Balance - V-Neck,New Balance - Crewneck"
 695362,New Balance - Brief
 695412,Nike - Underwire
-695435,Adidas - SS Crewneck
+695435,Adidas - Ss Crewneck
 695479,"Nike - Underwire,Nike - Hi-Cut"
 695522,Adidas - Crewneck
 695569,New Balance - Crewneck
@@ -28203,13 +28203,13 @@
 696013,"New Balance - V-Neck,New Balance - Crewneck"
 696043,New Balance - Crewneck
 696053,New Balance - Sports Bra
-696062,"Adidas - Shorts,Adidas - Crewneck,Adidas - SS Crewneck"
+696062,"Adidas - Shorts,Adidas - Crewneck,Adidas - Ss Crewneck"
 696085,Adidas - Racerback
 696128,New Balance - Crewneck
 696139,Adidas - Crewneck
 696142,Adidas - Crewneck
 696174,Adidas - Crewneck
-696175,"Adidas - Crewneck,Adidas - Shorts,Adidas - SS Crewneck"
+696175,"Adidas - Crewneck,Adidas - Shorts,Adidas - Ss Crewneck"
 696205,New Balance - Crewneck
 696237,"Under Armour - Pants,Under Armour - Tank,Under Armour - V-Neck,New Balance - Bikini,Under Armour - Hoodie,Under Armour - Crewneck"
 696246,"Under Armour - Crewneck,Under Armour - Sports Bra"
@@ -28300,7 +28300,7 @@
 698626,New Balance - Cami
 698637,New Balance - Pants
 698665,"New Balance - Boxer Brief,New Balance - Underwire,New Balance - Crewneck"
-698679,"New Balance - V-Neck,Adidas - Shorts,New Balance - Crewneck,Adidas - Crewneck,Adidas - SS V-Neck,Adidas - Tank"
+698679,"New Balance - V-Neck,Adidas - Shorts,New Balance - Crewneck,Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Tank"
 698684,"New Balance - Pants,New Balance - Crewneck,New Balance - Hooded Jacket"
 698710,"New Balance - Crewneck,Puma - Pajama Set"
 698717,"New Balance - Bikini,New Balance - Crewneck,New Balance - Shorts,New Balance - Jogger"
@@ -28400,8 +28400,8 @@
 700974,New Balance - Crewneck
 701023,New Balance - Crewneck
 701033,New Balance - Crew
-701037,"New Balance - Visor,New Balance - Ankle,Adidas - SS Crewneck,Adidas - Crewneck"
-701068,"Adidas - Jacket,Adidas - SS V-Neck"
+701037,"New Balance - Visor,New Balance - Ankle,Adidas - Ss Crewneck,Adidas - Crewneck"
+701068,"Adidas - Jacket,Adidas - Ss V-Neck"
 701089,New Balance - Crewneck
 701121,"New Balance - Crewneck,Nike - Wire-Free,New Balance - Wire-Free"
 701149,New Balance - Tank
@@ -28434,7 +28434,7 @@
 701794,Under Armour - Wire-Free
 701805,New Balance - Crewneck
 701819,Nike - Wire-Free
-701845,Adidas - SS Crewneck
+701845,Adidas - Ss Crewneck
 701898,"New Balance - Hoodie,New Balance - Shorts,New Balance - Jacket"
 701905,New Balance - Pants
 701913,Adidas - Racerback
@@ -28585,7 +28585,7 @@
 705171,Nike - Underwire
 705231,Under Armour - Shorts
 705252,Under Armour - Sports Bra
-705285,Adidas - SS Crewneck
+705285,Adidas - Ss Crewneck
 705328,New Balance - Visor
 705338,Under Armour - Sports Bra
 705392,"New Balance - Polo,New Balance - Crewneck"
@@ -28633,7 +28633,7 @@
 706327,New Balance - Crewneck
 706349,"New Balance - V-Neck,New Balance - Crewneck"
 706384,"New Balance - Underwire,New Balance - Crewneck,New Balance - V-Neck"
-706406,"Adidas - Hipster,Adidas - Brief - Mid Rise,New Balance - Crewneck,Adidas - SS Crewneck,Adidas - V-Neck"
+706406,"Adidas - Hipster,Adidas - Brief - Mid Rise,New Balance - Crewneck,Adidas - Ss Crewneck,Adidas - V-Neck"
 706441,Nike - Underwire
 706476,New Balance - Crewneck
 706489,New Balance - Crewneck
@@ -28683,7 +28683,7 @@
 707498,"New Balance - Boyshort,New Balance - V-Neck,Nike - Wire-Free,Under Armour - V-Neck,New Balance - Brief - Mid Rise,New Balance - Crewneck,New Balance - Brief"
 707507,"New Balance - Crewneck,New Balance - Tank"
 707513,Silkies - Pantyhose
-707546,"Adidas - Crewneck,Adidas - SS Crewneck"
+707546,"Adidas - Crewneck,Adidas - Ss Crewneck"
 707549,"Adidas - Shorts,Adidas - Tank,Adidas - Leggings/Tights"
 707551,New Balance - Boxer Brief
 707576,Adidas - Racerback
@@ -28739,7 +28739,7 @@
 708572,New Balance - V-Neck
 708611,Nike - Underwire
 708626,New Balance - Boyshort
-708632,Adidas - SS Crewneck
+708632,Adidas - Ss Crewneck
 708683,Adidas - Shorts
 708696,New Balance - Bikini
 708709,New Balance - Underwire
@@ -28773,7 +28773,7 @@
 709325,"New Balance - V-Neck,New Balance - Shorts"
 709332,"New Balance - Underwire,New Balance - Hipster"
 709352,"New Balance - Hooded Jacket,New Balance - Sports Bra,New Balance - Low Cut"
-709359,"Adidas - Crewneck,Adidas - SS V-Neck"
+709359,"Adidas - Crewneck,Adidas - Ss V-Neck"
 709369,New Balance - Sports Bra
 709380,Nike - Underwire
 709399,Nike - Hi-Cut
@@ -28817,7 +28817,7 @@
 710339,New Balance - Polo
 710352,New Balance - Sports Bra
 710367,New Balance - V-Neck
-710396,"Adidas - Crewneck,Adidas - SS Crewneck"
+710396,"Adidas - Crewneck,Adidas - Ss Crewneck"
 710397,Adidas - Shorts
 710400,New Balance - Boxer Brief
 710411,Adidas - Shorts
@@ -28908,7 +28908,7 @@
 712726,New Balance - Hoodie
 712809,New Balance - Underwire
 712826,"Adidas - Hoodie,Adidas - Shorts"
-712845,New Balance - SS Crewneck
+712845,New Balance - Ss Crewneck
 712847,"New Balance - Crewneck,New Balance - Brief - Full Rise"
 712850,"New Balance - Brief,New Balance - Hooded Jacket,New Balance - Polo"
 712881,Adidas - Shorts
@@ -28925,7 +28925,7 @@
 713178,"New Balance - Crewneck,New Balance - Pants"
 713187,"New Balance - V-Neck,New Balance - Tank"
 713202,"Under Armour - Brief,Silkies - Pantyhose,New Balance - V-Neck"
-713215,"Adidas - Racerback,Adidas - SS V-Neck,Adidas - Shorts"
+713215,"Adidas - Racerback,Adidas - Ss V-Neck,Adidas - Shorts"
 713240,New Balance - Crewneck
 713246,New Balance - Boxer
 713269,Adidas - Racerback
@@ -28977,9 +28977,9 @@
 714221,Adidas - Headband
 714256,"New Balance - V-Neck,New Balance - Hooded Jacket,New Balance - Jogger"
 714262,"New Balance - Thigh High,Adidas - Boxer Brief"
-714272,"Adidas - SS Crewneck,Adidas - Polo,Adidas - SS V-Neck"
+714272,"Adidas - Ss Crewneck,Adidas - Polo,Adidas - Ss V-Neck"
 714335,"Adidas - Hoodie,Adidas - Shorts,Adidas - Crewneck"
-714341,"New Balance - LS Crewneck,Adidas - SS V-Neck,Adidas - Crewneck"
+714341,"New Balance - Ls Crewneck,Adidas - Ss V-Neck,Adidas - Crewneck"
 714342,Under Armour - Shorts
 714423,New Balance - Boxer Brief
 714428,"Adidas - Brief - Mid Rise,Adidas - Boxer Brief"
@@ -29041,7 +29041,7 @@
 715581,Nike - Underwire
 715674,Silkies - Pantyhose
 715675,"New Balance - Crewneck,New Balance - Shorts"
-715686,"Adidas - SS V-Neck,Adidas - Shorts,New Balance - V-Neck"
+715686,"Adidas - Ss V-Neck,Adidas - Shorts,New Balance - V-Neck"
 715696,New Balance - V-Neck
 715707,Silkies - Pantyhose
 715772,New Balance - Brief
@@ -29154,7 +29154,7 @@
 718422,Adidas - Cup/Band Sizes
 718428,New Balance - Brief
 718435,"New Balance - Crewneck,Under Armour - V-Neck"
-718451,New Balance - SS Crewneck
+718451,New Balance - Ss Crewneck
 718490,"Nike - Underwire,Nike - Strapless"
 718492,Under Armour - Crewneck
 718499,Nike - Underwire
@@ -29205,7 +29205,7 @@
 719436,New Balance - Boxer Brief
 719440,"New Balance - Brief - Full Rise,Nike - Sports Bra,Nike - Brief,New Balance - V-Neck"
 719447,New Balance - Polo
-719451,New Balance - SS Crewneck
+719451,New Balance - Ss Crewneck
 719483,Nike - Brief
 719518,Nike - Brief
 719580,"New Balance - Tank,Nike - Sports Bra,New Balance - Hi-Cut"
@@ -29222,7 +29222,7 @@
 719899,Nike - Underwire
 719934,New Balance - Sports Bra
 719944,"New Balance - Boxer Brief,New Balance - V-Neck,New Balance - Crewneck"
-719959,"Under Armour - V-Neck,Adidas - LS V-Neck,Adidas - Pants"
+719959,"Under Armour - V-Neck,Adidas - Ls V-Neck,Adidas - Pants"
 719965,New Balance - Brief
 719966,New Balance - Crewneck
 719976,"New Balance - Sports Bra,Under Armour - Brief"
@@ -29245,9 +29245,9 @@
 720390,"Nike - Brief,New Balance - Low Cut"
 720395,New Balance - Underwire
 720405,"Nike - Underwire,Nike - Sports Bra"
-720449,"Adidas - Racerback,Adidas - LS Crewneck"
+720449,"Adidas - Racerback,Adidas - Ls Crewneck"
 720474,Nike - Brief
-720481,New Balance - SS Crewneck
+720481,New Balance - Ss Crewneck
 720527,New Balance - Tank
 720557,New Balance - Crewneck
 720605,New Balance - Boxer Brief
@@ -29262,10 +29262,10 @@
 720872,"New Balance - Jogger,New Balance - Crew"
 720874,"New Balance - Hipster,New Balance - Boyshort"
 720882,Nike - Brief
-720884,New Balance - SS Crewneck
+720884,New Balance - Ss Crewneck
 720886,"New Balance - Crewneck,Nike - Hi-Cut"
 720982,"New Balance - Jogger,New Balance - Crewneck"
-720989,New Balance - SS Crewneck
+720989,New Balance - Ss Crewneck
 721075,New Balance - Crewneck
 721126,Nike - Sports Bra
 721127,"Under Armour - V-Neck,Under Armour - Jogger,New Balance - Crewneck,New Balance - Brief,New Balance - Jacket"
@@ -29276,7 +29276,7 @@
 721241,New Balance - Crewneck
 721261,Nike - Underwire
 721266,"Under Armour - Hoodie,Nike - Underwire,Under Armour - Tights,Under Armour - Pants"
-721276,New Balance - SS Crewneck
+721276,New Balance - Ss Crewneck
 721339,"New Balance - Polo,New Balance - V-Neck,New Balance - Jacket"
 721351,Nike - Hi-Cut
 721352,"Under Armour - Cami,Nike - Sports Bra"
@@ -29351,7 +29351,7 @@
 723148,New Balance - Tank
 723164,"New Balance - Tank,New Balance - Crewneck,New Balance - V-Neck"
 723187,New Balance - Crewneck
-723216,Adidas - SS Crewneck
+723216,Adidas - Ss Crewneck
 723256,"New Balance - Jogger,New Balance - Hipster,New Balance - Wire-Free"
 723307,"Nike - Brief,New Balance - Low Rise Brief"
 723316,"Adidas - Shorts,Adidas - Pants,Adidas - Boxer Brief"
@@ -29403,7 +29403,7 @@
 724344,"New Balance - Bikini,New Balance - Crewneck"
 724361,New Balance - Crewneck
 724363,"Nike - Sports Bra,New Balance - Crewneck"
-724412,Adidas - SS Crewneck
+724412,Adidas - Ss Crewneck
 724424,New Balance - Knee High
 724440,"New Balance - Ankle,New Balance - Crewneck,New Balance - Boxer Brief"
 724448,Nike - Brief
@@ -29417,7 +29417,7 @@
 724582,Adidas - Racerback
 724584,"Adidas - Visor,Adidas - Brief - Mid Rise"
 724644,New Balance - Crewneck
-724674,"Adidas - LS Crewneck,Adidas - SS Crewneck"
+724674,"Adidas - Ls Crewneck,Adidas - Ss Crewneck"
 724751,"New Balance - Underwire,New Balance - Brief,New Balance - Sports Bra,Adidas - Headband"
 724800,"New Balance - Pants,New Balance - Crewneck,New Balance - V-Neck"
 724842,Nike - Brief
@@ -29446,7 +29446,7 @@
 725554,Nike - Sports Bra
 725564,Adidas - Visor
 725577,Adidas - Racerback
-725579,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - Shorts,Adidas - Tank"
+725579,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Shorts,Adidas - Tank"
 725581,New Balance - Brief - Full Rise
 725637,Nike - Underwire
 725639,New Balance - Crewneck
@@ -29456,7 +29456,7 @@
 725804,New Balance - Over The Calf
 725848,New Balance - V-Neck
 725879,New Balance - Crewneck
-725887,New Balance - SS Crewneck
+725887,New Balance - Ss Crewneck
 725889,Nike - Brief
 725928,"Under Armour - Hoodie,Under Armour - Wire-Free,Under Armour - V-Neck"
 725947,"New Balance - Jogger,New Balance - Crewneck"
@@ -29466,7 +29466,7 @@
 726086,"New Balance - Brief - Mid Rise,New Balance - Crewneck,New Balance - V-Neck,New Balance - Brief - Full Rise,New Balance - Ankle"
 726113,Adidas - Boxer Brief
 726153,Nike - Underwire
-726196,New Balance - SS Crewneck
+726196,New Balance - Ss Crewneck
 726215,"New Balance - Pajama Set,New Balance - Brief - Full Rise"
 726233,New Balance - Brief
 726240,Nike - Underwire
@@ -29481,7 +29481,7 @@
 726532,Nike - Sports Bra
 726555,Silkies - Pantyhose
 726600,New Balance - Jogger
-726613,New Balance - SS Crewneck
+726613,New Balance - Ss Crewneck
 726651,"New Balance - Hi-Cut,New Balance - Sports Bra"
 726719,New Balance - Brief
 726721,"Adidas - Leggings/Tights,New Balance - Jogger,Adidas - Racerback,New Balance - Sports Bra,Adidas - Capri,New Balance - V-Neck,Puma - Swimsuit,New Balance - Brief,New Balance - Crewneck,New Balance - Hi-Cut,New Balance - Boyshort"
@@ -29518,7 +29518,7 @@
 727437,New Balance - Hi-Cut
 727533,New Balance - Boyshort
 727544,Under Armour - Hoodie
-727550,Adidas - LS Crewneck
+727550,Adidas - Ls Crewneck
 727553,"Adidas - Headband,New Balance - Sports Bra,New Balance - Headband"
 727557,New Balance - Brief - Mid Rise
 727580,New Balance - Wire-Free
@@ -29528,9 +29528,9 @@
 727762,Under Armour - Hipster
 727816,Under Armour - V-Neck
 727817,"New Balance - Crew,New Balance - Boxer Brief,New Balance - Crewneck"
-727837,"Adidas - SS Crewneck,Adidas - V-Neck"
+727837,"Adidas - Ss Crewneck,Adidas - V-Neck"
 727849,New Balance - Crewneck
-727864,Adidas - LS Crewneck
+727864,Adidas - Ls Crewneck
 727881,"New Balance - Boxer Brief,New Balance - Brief"
 727889,New Balance - Crewneck
 727921,Adidas - Crewneck
@@ -29607,7 +29607,7 @@
 729520,Under Armour - Sports Bra
 729521,New Balance - Brief - Mid Rise
 729541,New Balance - Wire-Free
-729552,Adidas - SS Crewneck
+729552,Adidas - Ss Crewneck
 729560,"New Balance - Visor,New Balance - Hi-Cut,New Balance - Crewneck"
 729564,New Balance - Sports Bra
 729637,Under Armour - Knee High
@@ -29636,7 +29636,7 @@
 730243,Nike - Strapless
 730246,New Balance - Hi-Cut
 730260,Under Armour - Sports Bra
-730278,Adidas - SS Crewneck
+730278,Adidas - Ss Crewneck
 730280,New Balance - Boxer Brief
 730313,New Balance - Boxer
 730415,Nike - Sports Bra
@@ -29693,7 +29693,7 @@
 731793,"Nike - Underwire,New Balance - Crewneck,New Balance - Ankle"
 731810,New Balance - Crewneck
 731815,"New Balance - Crew,New Balance - Over The Calf"
-731845,New Balance - SS Crewneck
+731845,New Balance - Ss Crewneck
 731856,"Adidas - Boxer Brief,New Balance - Crewneck,New Balance - Polo"
 731867,Nike - Underwire
 731951,"New Balance - Crewneck,New Balance - Pants"
@@ -29759,7 +29759,7 @@
 733075,Nike - Underwire
 733094,Adidas - Racerback
 733126,New Balance - Shorts
-733131,"Adidas - Hoodie,New Balance - SS Crewneck"
+733131,"Adidas - Hoodie,New Balance - Ss Crewneck"
 733174,"New Balance - Hi-Cut,Silkies - Pantyhose"
 733197,Nike - Underwire
 733201,Adidas - Cup/Band Sizes
@@ -29769,7 +29769,7 @@
 733265,New Balance - Crewneck
 733309,New Balance - V-Neck
 733311,Under Armour - Sports Bra
-733331,New Balance - SS Crewneck
+733331,New Balance - Ss Crewneck
 733352,New Balance - V-Neck
 733449,New Balance - Crewneck
 733461,Nike - Underwire
@@ -29798,7 +29798,7 @@
 733964,New Balance - Crewneck
 734018,Nike - Underwire
 734042,"New Balance - Jogger,New Balance - Pants"
-734063,Adidas - SS Crewneck
+734063,Adidas - Ss Crewneck
 734103,New Balance - Tank
 734105,Under Armour - Wire-Free
 734112,New Balance - Jogger
@@ -29923,7 +29923,7 @@
 737043,"Under Armour - V-Neck,Under Armour - Crewneck"
 737048,New Balance - V-Neck
 737090,"New Balance - V-Neck,Adidas - Shorts"
-737138,"Adidas - Boxer Brief,New Balance - LS Crewneck"
+737138,"Adidas - Boxer Brief,New Balance - Ls Crewneck"
 737142,New Balance - Boxer
 737145,Nike - Underwire
 737179,New Balance - Crewneck
@@ -29950,7 +29950,7 @@
 737593,New Balance - Boxer Brief
 737612,New Balance - Crewneck
 737617,New Balance - Boxer
-737622,"Adidas - Crewneck,New Balance - LS Crewneck"
+737622,"Adidas - Crewneck,New Balance - Ls Crewneck"
 737633,"New Balance - Tank,New Balance - Boxer Brief"
 737666,Adidas - Crewneck
 737671,"Adidas - Shorts,Adidas - Ankle"
@@ -29960,7 +29960,7 @@
 737736,Adidas - V-Neck
 737782,"Nike - Sports Bra,New Balance - Crewneck"
 737795,Nike - Underwire
-737796,New Balance - SS Crewneck
+737796,New Balance - Ss Crewneck
 737831,"Under Armour - Crewneck,Under Armour - Shorts"
 737839,Nike - Underwire
 737851,Nike - Brief
@@ -29974,7 +29974,7 @@
 738110,New Balance - Crewneck
 738129,"New Balance - V-Neck,New Balance - Brief - Full Rise"
 738155,Nike - Underwire
-738159,Adidas - SS Crewneck
+738159,Adidas - Ss Crewneck
 738173,"New Balance - V-Neck,New Balance - Brief - Mid Rise"
 738185,"Silkies - Pantyhose,New Balance - Visor"
 738235,Adidas - Crewneck
@@ -29985,7 +29985,7 @@
 738369,"New Balance - Ankle,New Balance - Brief - Full Rise"
 738371,Adidas - Shorts
 738376,Nike - Wire-Free
-738386,"Adidas - Shorts,Adidas - Racerback,Adidas - Pants,Adidas - Tank,Adidas - Visor,Adidas - SS V-Neck,Adidas - Hipster"
+738386,"Adidas - Shorts,Adidas - Racerback,Adidas - Pants,Adidas - Tank,Adidas - Visor,Adidas - Ss V-Neck,Adidas - Hipster"
 738394,New Balance - Hoodie
 738409,Nike - Underwire
 738412,New Balance - Brief
@@ -30025,13 +30025,13 @@
 739280,Nike - Underwire
 739305,New Balance - Crewneck
 739334,New Balance - Crewneck
-739344,"Adidas - SS Crewneck,Adidas - Hoodie"
+739344,"Adidas - Ss Crewneck,Adidas - Hoodie"
 739347,New Balance - Brief - Full Rise
 739355,"New Balance - Tank,New Balance - V-Neck,New Balance - Headband,New Balance - Underwire"
 739382,New Balance - Brief
 739405,Nike - Underwire
 739454,New Balance - Crewneck
-739500,New Balance - SS Crewneck
+739500,New Balance - Ss Crewneck
 739502,New Balance - Boxer Brief
 739551,"Nike - Underwire,New Balance - Hipster,New Balance - Brief - Full Rise"
 739593,Nike - Hi-Cut
@@ -30077,7 +30077,7 @@
 740383,"Adidas - Crewneck,Adidas - Visor,Adidas - Polo"
 740389,Nike - Underwire
 740400,New Balance - Crewneck
-740431,New Balance - SS Crewneck
+740431,New Balance - Ss Crewneck
 740463,Nike - Sports Bra
 740481,"New Balance - Jacket,New Balance - Underwire,New Balance - Hi-Cut,New Balance - Hooded Jacket"
 740491,Nike - Underwire
@@ -30162,7 +30162,7 @@
 742185,Nike - Underwire
 742239,Adidas - Hooded Jacket
 742252,Nike - Brief
-742315,New Balance - LS Crewneck
+742315,New Balance - Ls Crewneck
 742322,New Balance - Hi-Cut
 742336,"New Balance - Underwire,New Balance - Hi-Cut,New Balance - Pants,New Balance - Crewneck,Adidas - Boyshort,New Balance - Boxer,New Balance - Jogger,New Balance - Hipster"
 742343,Adidas - Crewneck
@@ -30204,7 +30204,7 @@
 743200,New Balance - Tank
 743218,"Adidas - Pants,Adidas - Shorts"
 743227,New Balance - Crewneck
-743231,Adidas - SS Crewneck
+743231,Adidas - Ss Crewneck
 743243,New Balance - Crewneck
 743268,Nike - Underwire
 743275,New Balance - V-Neck
@@ -30301,7 +30301,7 @@
 745612,"Under Armour - Pants,Under Armour - V-Neck"
 745643,"New Balance - Crew,New Balance - Crewneck"
 745650,New Balance - Underwire
-745654,Adidas - SS Crewneck
+745654,Adidas - Ss Crewneck
 745667,New Balance - Hi-Cut
 745671,"New Balance - Pants,New Balance - Polo"
 745693,"New Balance - Tank,New Balance - Crewneck"
@@ -31759,7 +31759,7 @@
 779617,Silkies - Pantyhose
 779634,"Adidas - Cup/Band Sizes,Ted Baker - Jogger"
 779670,"New Balance - Pants,New Balance - Ankle,New Balance - Crew,New Balance - Boxer Brief,New Balance - Jacket,New Balance - Crewneck"
-779678,Adidas - SS V-Neck
+779678,Adidas - Ss V-Neck
 779708,Nike - Jogger
 779737,Adidas - Pants
 779749,Nike - Brief
@@ -31886,7 +31886,7 @@
 782430,"Nike - Jogger,Nike - Wire-Free"
 782440,Nike - Wire-Free
 782467,Nike - Underwire
-782471,"Adidas - SS V-Neck,Adidas - V-Neck"
+782471,"Adidas - Ss V-Neck,Adidas - V-Neck"
 782505,Nike - Underwire
 782550,"New Balance - Brief - Full Rise,Nike - Brief"
 782582,New Balance - Jacket
@@ -32448,7 +32448,7 @@
 796252,Under Armour - Sports Bra
 796258,New Balance - Underwire
 796264,Nike - Brief
-796268,"Adidas - SS V-Neck,Adidas - Cup/Band Sizes,Adidas - Crewneck"
+796268,"Adidas - Ss V-Neck,Adidas - Cup/Band Sizes,Adidas - Crewneck"
 796271,"New Balance - Shorts,Adidas - Cup/Band Sizes"
 796297,"Nike - Brief,Nike - Hi-Cut,New Balance - Thigh High,Silkies - Pantyhose"
 796300,"Nike - Brief,Nike - Sports Bra"
@@ -33436,7 +33436,7 @@
 821334,"New Balance - Crew,New Balance - Jacket,New Balance - Crewneck"
 821336,"New Balance - Crewneck,New Balance - Pants"
 821353,New Balance - Crewneck
-821447,"Adidas - Pants,Adidas - SS V-Neck"
+821447,"Adidas - Pants,Adidas - Ss V-Neck"
 821458,New Balance - Crewneck
 821474,Silkies - Pantyhose
 821500,New Balance - Jacket
@@ -33634,7 +33634,7 @@
 826039,Nike - Hi-Cut
 826051,"New Balance - Polo,New Balance - Boxer Brief,New Balance - Pants"
 826104,Under Armour - Crewneck
-826143,Adidas - SS V-Neck
+826143,Adidas - Ss V-Neck
 826218,Under Armour - Crewneck
 826224,"Adidas - Leggings/Tights,New Balance - Crewneck,New Balance - V-Neck"
 826238,Nike - Underwire
@@ -33856,7 +33856,7 @@
 831944,New Balance - Jogger
 831955,Under Armour - Sports Bra
 831969,Under Armour - Pants
-831973,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - Racerback"
+831973,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Racerback"
 832022,New Balance - Brief
 832024,New Balance - Jogger
 832056,New Balance - Crewneck
@@ -33962,7 +33962,7 @@
 834819,New Balance - Crew
 834841,Adidas - Pants
 834889,Puma - Jogger
-834900,"Adidas - Shorts,Adidas - Sports Bra,Adidas - V-Neck,Adidas - SS V-Neck"
+834900,"Adidas - Shorts,Adidas - Sports Bra,Adidas - V-Neck,Adidas - Ss V-Neck"
 834907,New Balance - Jogger
 834938,"New Balance - V-Neck,New Balance - Boxer,Silkies - Pantyhose"
 834940,New Balance - Knee High
@@ -34138,7 +34138,7 @@
 839643,"Under Armour - Hipster,Under Armour - Brief"
 839646,New Balance - Thigh High
 839669,"New Balance - Jacket,New Balance - Pants"
-839672,Adidas - SS V-Neck
+839672,Adidas - Ss V-Neck
 839691,New Balance - Brief - Full Rise
 839704,New Balance - Ankle
 839731,"Under Armour - Trouser Socks,Silkies - Pantyhose,Under Armour - Tights"
@@ -35046,7 +35046,7 @@
 862725,"Nike - Underwire,New Balance - Boxer"
 862726,Nike - Underwire
 862742,New Balance - Boxer Brief
-862783,"Adidas - SS V-Neck,Adidas - Crewneck"
+862783,"Adidas - Ss V-Neck,Adidas - Crewneck"
 862825,"New Balance - Polo,New Balance - Brief - Full Rise"
 862838,"New Balance - V-Neck,New Balance - Boxer Brief"
 862840,Nike - Brief
@@ -35101,7 +35101,7 @@
 864123,"Under Armour - V-Neck,Under Armour - Crewneck"
 864136,Under Armour - Knee High
 864138,Adidas - Cup/Band Sizes
-864150,"Adidas - Shorts,Adidas - SS V-Neck"
+864150,"Adidas - Shorts,Adidas - Ss V-Neck"
 864243,New Balance - Underwire
 864247,New Balance - Brief
 864266,Nike - Underwire
@@ -36963,7 +36963,7 @@
 914744,New Balance - Sports Bra
 914758,Nike - Sports Bra
 914765,Nike - Brief
-914784,"Adidas - SS V-Neck,Adidas - Shorts"
+914784,"Adidas - Ss V-Neck,Adidas - Shorts"
 914825,New Balance - Crewneck
 914843,Under Armour - Brief
 914900,New Balance - Brief
@@ -37814,7 +37814,7 @@
 937569,"Silkies - Pantyhose,New Balance - Knee High"
 937607,New Balance - Shorts
 937639,New Balance - V-Neck
-937675,"Adidas - Pants,Adidas - Shorts,Adidas - Ankle,Adidas - SS V-Neck,Adidas - Sports Bra"
+937675,"Adidas - Pants,Adidas - Shorts,Adidas - Ankle,Adidas - Ss V-Neck,Adidas - Sports Bra"
 937725,New Balance - Wire-Free
 937731,"Adidas - Cup/Band Sizes,Adidas - Jogger"
 937744,"Adidas - Crewneck,Adidas - Shorts"
@@ -40074,7 +40074,7 @@
 1000532,Nike - Hi-Cut
 1000536,Nike - Underwire
 1000568,"New Balance - V-Neck,New Balance - Brief - Full Rise"
-1000610,"Adidas - SS V-Neck,Adidas - Leggings/Tights,Adidas - Cup/Band Sizes"
+1000610,"Adidas - Ss V-Neck,Adidas - Leggings/Tights,Adidas - Cup/Band Sizes"
 1000627,Nike - Underwire
 1000670,Silkies - Pantyhose
 1000693,"New Balance - Crewneck,New Balance - V-Neck"
@@ -40784,12 +40784,12 @@
 1019358,New Balance - Crew
 1019363,"New Balance - Hoodie,New Balance - Boxer,New Balance - Hipster"
 1019368,"New Balance - V-Neck,New Balance - Crewneck"
-1019398,"Adidas - Sports Bra,Adidas - SS V-Neck"
+1019398,"Adidas - Sports Bra,Adidas - Ss V-Neck"
 1019413,Silkies - Pantyhose
 1019429,New Balance - Brief
 1019447,Nike - Underwire
 1019491,Under Armour - Crewneck
-1019492,"Adidas - Crewneck,Adidas - SS Crewneck,Adidas - Shorts"
+1019492,"Adidas - Crewneck,Adidas - Ss Crewneck,Adidas - Shorts"
 1019493,Under Armour - Sports Bra
 1019530,"New Balance - V-Neck,Nike - Jogger,New Balance - Brief"
 1019548,"Adidas - Hoodie,Adidas - Tank"
@@ -40929,7 +40929,7 @@
 1022994,New Balance - Hipster
 1023032,Ted Baker - Hipster
 1023044,Nike - Sports Bra
-1023064,"Adidas - Crewneck,Adidas - SS Crewneck,Adidas - Low Cut,Adidas - Crew,Adidas - Shorts"
+1023064,"Adidas - Crewneck,Adidas - Ss Crewneck,Adidas - Low Cut,Adidas - Crew,Adidas - Shorts"
 1023143,New Balance - Boxer Brief
 1023145,Adidas - Racerback
 1023164,Nike - Wire-Free
@@ -41625,7 +41625,7 @@
 1042377,Ted Baker - Sports Bra
 1042399,New Balance - Brief
 1042462,"Adidas - Pants,Adidas - Shorts"
-1042505,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - Sports Bra,Adidas - Shorts"
+1042505,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Sports Bra,Adidas - Shorts"
 1042557,Nike - Underwire
 1042599,Under Armour - Wire-Free
 1042607,New Balance - Crewneck
@@ -41671,7 +41671,7 @@
 1043758,"New Balance - Jogger,New Balance - Wire-Free"
 1043787,New Balance - Boxer Brief
 1043802,Silkies - Pantyhose
-1043868,"Adidas - SS V-Neck,Adidas - Shorts"
+1043868,"Adidas - Ss V-Neck,Adidas - Shorts"
 1043901,"New Balance - Crewneck,New Balance - Ankle,New Balance - Boxer Brief"
 1043947,Adidas - Cup/Band Sizes
 1043988,"Adidas - Pants,Adidas - Cup/Band Sizes"
@@ -42252,7 +42252,7 @@
 1060133,"New Balance - Hipster,New Balance - Jacket"
 1060138,Silkies - Pantyhose
 1060146,New Balance - Pants
-1060162,"Adidas - Shorts,Adidas - Pants,Adidas - Crewneck,Adidas - SS V-Neck"
+1060162,"Adidas - Shorts,Adidas - Pants,Adidas - Crewneck,Adidas - Ss V-Neck"
 1060163,"Adidas - Cup/Band Sizes,Adidas - Jogger"
 1060181,Nike - Underwire
 1060201,"New Balance - Hi-Cut,Puma - Toe Cover"
@@ -42322,7 +42322,7 @@
 1061953,New Balance - Pants
 1061976,New Balance - Low Rise Brief
 1061999,Nike - Underwire
-1062017,"Adidas - Crewneck,Adidas - Shorts,Adidas - Pants,Adidas - SS V-Neck"
+1062017,"Adidas - Crewneck,Adidas - Shorts,Adidas - Pants,Adidas - Ss V-Neck"
 1062059,Nike - Underwire
 1062068,Under Armour - Wire-Free
 1062127,Nike - Underwire
@@ -42478,7 +42478,7 @@
 1065912,"New Balance - Underwire,New Balance - Brief - Full Rise"
 1065913,"Nike - Underwire,New Balance - Brief"
 1065974,"New Balance - Crew,New Balance - Brief - Full Rise"
-1065978,"Adidas - Shorts,Adidas - SS V-Neck,Adidas - Crewneck,New Balance - Knee High"
+1065978,"Adidas - Shorts,Adidas - Ss V-Neck,Adidas - Crewneck,New Balance - Knee High"
 1066034,"New Balance - Crew,New Balance - Brief - Full Rise,New Balance - Boxer,New Balance - Crewneck"
 1066067,"New Balance - Bikini,New Balance - Crewneck,New Balance - Low Rise Brief"
 1066094,Nike - Underwire
@@ -42580,7 +42580,7 @@
 1068564,"New Balance - Crewneck,New Balance - Ankle"
 1068568,Nike - Sports Bra
 1068578,"Nike - Underwire,Nike - Wire-Free,Nike - Jogger,Silkies - Pantyhose"
-1068592,"Adidas - Crewneck,Adidas - Sports Bra,Adidas - SS V-Neck,Adidas - Shorts"
+1068592,"Adidas - Crewneck,Adidas - Sports Bra,Adidas - Ss V-Neck,Adidas - Shorts"
 1068634,Adidas - Pants
 1068640,"Nike - Underwire,Adidas - Cup/Band Sizes"
 1068647,Under Armour - Pants
@@ -43087,7 +43087,7 @@
 1080857,Under Armour - Pants
 1080873,New Balance - V-Neck
 1080898,Ted Baker - Wire-Free
-1080928,"Adidas - SS V-Neck,Nike - Underwire"
+1080928,"Adidas - Ss V-Neck,Nike - Underwire"
 1080971,Nike - Sports Bra
 1080999,New Balance - Knee High
 1081013,Nike - Underwire
@@ -43126,7 +43126,7 @@
 1082168,"New Balance - Low Cut,New Balance - Crewneck,New Balance - Hoodie,New Balance - Pants"
 1082170,New Balance - Boxer Brief
 1082174,"Nike - Brief,Nike - Underwire"
-1082177,"Adidas - SS V-Neck,Adidas - Leggings/Tights"
+1082177,"Adidas - Ss V-Neck,Adidas - Leggings/Tights"
 1082208,Adidas - Shorts
 1082215,Adidas - Shorts
 1082321,Nike - Underwire
@@ -43774,7 +43774,7 @@
 1099342,New Balance - Brief
 1099381,Nike - Wire-Free
 1099384,New Balance - Underwire
-1099391,Adidas - SS V-Neck
+1099391,Adidas - Ss V-Neck
 1099415,"Under Armour - V-Neck,Under Armour - Crewneck"
 1099430,Silkies - Pantyhose
 1099432,"New Balance - Jogger,New Balance - Crewneck"
@@ -43899,10 +43899,10 @@
 1102873,"Ted Baker - Sports Bra,New Balance - Bikini"
 1102883,Nike - Underwire
 1102922,"Adidas - Jacket,Adidas - Pants"
-1102947,"Adidas - Pants,Adidas - SS V-Neck"
+1102947,"Adidas - Pants,Adidas - Ss V-Neck"
 1102989,Diadora - Crewneck
 1103000,New Balance - V-Neck
-1103003,"Adidas - Pants,Adidas - SS Crewneck"
+1103003,"Adidas - Pants,Adidas - Ss Crewneck"
 1103040,Nike - Underwire
 1103109,Adidas - Cup/Band Sizes
 1103129,Nike - Underwire
@@ -44353,7 +44353,7 @@
 1113866,"Diadora - Crewneck,Adidas - Hoodie,Diadora - Hoodie"
 1113883,New Balance - Thigh High
 1113908,"Nike - Sports Bra,Nike - Underwire"
-1113923,"Adidas - Jogger,Adidas - SS V-Neck"
+1113923,"Adidas - Jogger,Adidas - Ss V-Neck"
 1113972,Nike - Hi-Cut
 1113974,New Balance - Crew
 1113986,New Balance - Tights
@@ -45311,7 +45311,7 @@
 1138803,New Balance - V-Neck
 1138838,"New Balance - Pants,New Balance - Crewneck,New Balance - Hooded Jacket"
 1138861,New Balance - Brief
-1138878,"Adidas - Crewneck,Adidas - Jogger,Adidas - SS V-Neck"
+1138878,"Adidas - Crewneck,Adidas - Jogger,Adidas - Ss V-Neck"
 1138927,New Balance - Crewneck
 1138930,"Adidas - Pants,Adidas - Jacket"
 1138953,Adidas - Shorts
@@ -45583,7 +45583,7 @@
 1146051,New Balance - Crewneck
 1146059,New Balance - Crew
 1146070,"Under Armour - Tights,Puma - Tights"
-1146073,Adidas - SS V-Neck
+1146073,Adidas - Ss V-Neck
 1146077,"New Balance - Crew,Silkies - Pantyhose"
 1146209,Nike - Underwire
 1146238,Nike - Underwire
@@ -45965,7 +45965,7 @@
 1156474,Silkies - Pantyhose
 1156505,Under Armour - Brief
 1156520,"New Balance - Crewneck,New Balance - V-Neck"
-1156539,"Adidas - Crewneck,Adidas - Tank,Adidas - SS V-Neck"
+1156539,"Adidas - Crewneck,Adidas - Tank,Adidas - Ss V-Neck"
 1156663,New Balance - Hipster
 1156675,"New Balance - Pants,New Balance - Crewneck,New Balance - Jacket"
 1156678,Ted Baker - Sports Bra
@@ -46039,7 +46039,7 @@
 1158313,Adidas - Hoodie
 1158317,"Adidas - Jacket,Adidas - Pants"
 1158352,Nike - Wire-Free
-1158419,Adidas - SS V-Neck
+1158419,Adidas - Ss V-Neck
 1158491,Nike - Underwire
 1158498,Nike - Wire-Free
 1158502,"New Balance - Hi-Cut,New Balance - Brief"
@@ -46059,7 +46059,7 @@
 1158802,New Balance - Boxer Brief
 1158806,New Balance - Underwire
 1158840,"New Balance - Jacket,New Balance - Pants,New Balance - Crewneck"
-1158844,"Adidas - SS V-Neck,Nike - Hi-Cut"
+1158844,"Adidas - Ss V-Neck,Nike - Hi-Cut"
 1158866,Nike - Brief
 1158872,New Balance - Crewneck
 1158924,Nike - Sports Bra
@@ -46102,7 +46102,7 @@
 1159686,"New Balance - Bikini,New Balance - Bikini - String"
 1159687,Nike - Sports Bra
 1159732,New Balance - Brief - Full Rise
-1159742,Adidas - SS V-Neck
+1159742,Adidas - Ss V-Neck
 1159746,New Balance - Crewneck
 1159766,"New Balance - Brief,Silkies - Pantyhose"
 1159767,Nike - Sports Bra
@@ -46147,7 +46147,7 @@
 1160568,"New Balance - Visor,New Balance - Over The Calf,New Balance - Crew"
 1160574,"Nike - Sports Bra,New Balance - Ankle"
 1160582,"New Balance - Crewneck,New Balance - Jacket"
-1160605,Adidas - SS V-Neck
+1160605,Adidas - Ss V-Neck
 1160625,Under Armour - Pants
 1160648,"Nike - Sports Bra,Nike - Brief"
 1160660,New Balance - Jacket
@@ -46193,7 +46193,7 @@
 1161844,"Nike - Jogger,New Balance - Jogger,Nike - Brief"
 1161910,Adidas - Hoodie
 1161914,"Nike - Hi-Cut,Nike - Underwire,Nike - Sports Bra"
-1161916,"Adidas - SS V-Neck,New Balance - Thigh High"
+1161916,"Adidas - Ss V-Neck,New Balance - Thigh High"
 1161937,"Silkies - Pantyhose,New Balance - Underwire,New Balance - Jacket,New Balance - Hipster"
 1161944,Under Armour - Jeans
 1161958,Ted Baker - Sports Bra
@@ -46234,7 +46234,7 @@
 1162808,"New Balance - Pants,New Balance - Crew,New Balance - Hooded Jacket,New Balance - Jacket"
 1162847,Under Armour - Pants
 1162868,Nike - Underwire
-1162910,"New Balance - Tights,Nike - Sports Bra,Adidas - SS V-Neck,New Balance - Shorts,Silkies - Tights,New Balance - Jacket"
+1162910,"New Balance - Tights,Nike - Sports Bra,Adidas - Ss V-Neck,New Balance - Shorts,Silkies - Tights,New Balance - Jacket"
 1162999,Adidas - Pants
 1163022,Silkies - Pantyhose
 1163031,Adidas - Racerback
@@ -46243,7 +46243,7 @@
 1163161,"New Balance - Jogger,New Balance - Hi-Cut"
 1163188,Nike - Underwire
 1163233,"New Balance - Crewneck,Nike - Sports Bra"
-1163265,"New Balance - Hipster,New Balance - Set,New Balance - Boxer Brief,New Balance - Crewneck,Adidas - SS V-Neck,New Balance - Underwire,New Balance - Pants,New Balance - Hoodie"
+1163265,"New Balance - Hipster,New Balance - Set,New Balance - Boxer Brief,New Balance - Crewneck,Adidas - Ss V-Neck,New Balance - Underwire,New Balance - Pants,New Balance - Hoodie"
 1163330,Nike - Underwire
 1163362,New Balance - Pants
 1163375,Nike - Brief
@@ -46268,7 +46268,7 @@
 1163881,Silkies - Pantyhose
 1163894,New Balance - Pants
 1163898,New Balance - Crewneck
-1163911,Adidas - SS V-Neck
+1163911,Adidas - Ss V-Neck
 1163919,Under Armour - V-Neck
 1164014,Nike - Jogger
 1164018,New Balance - Pants
@@ -46281,7 +46281,7 @@
 1164154,Silkies - Tights
 1164234,New Balance - Boxer Brief
 1164268,Silkies - Pantyhose
-1164279,"Adidas - SS V-Neck,Nike - Underwire"
+1164279,"Adidas - Ss V-Neck,Nike - Underwire"
 1164300,New Balance - Shorts
 1164325,Adidas - Crewneck
 1164341,Silkies - Pantyhose
@@ -46302,7 +46302,7 @@
 1164571,New Balance - Crewneck
 1164607,New Balance - Pants
 1164630,Silkies - Pantyhose
-1164631,"Nike - Underwire,Adidas - SS V-Neck"
+1164631,"Nike - Underwire,Adidas - Ss V-Neck"
 1164666,"Nike - Hipster,Nike - Underwire"
 1164714,Nike - Sports Bra
 1164735,New Balance - Boxer
@@ -46895,7 +46895,7 @@
 1178810,New Balance - Crewneck
 1178815,"New Balance - Crewneck,New Balance - Brief - Full Rise"
 1178868,New Balance - Pants
-1178915,"Adidas - Crewneck,Adidas - Hoodie,Adidas - V-Neck,Adidas - SS V-Neck,Adidas - Jogger"
+1178915,"Adidas - Crewneck,Adidas - Hoodie,Adidas - V-Neck,Adidas - Ss V-Neck,Adidas - Jogger"
 1178957,"Adidas - Visor,Adidas - Ankle,Adidas - Crew"
 1178958,New Balance - Tank
 1178987,Nike - Underwire
@@ -46982,7 +46982,7 @@
 1181349,Nike - Underwire
 1181379,Ted Baker - Underwire
 1181402,Nike - Underwire
-1181424,Adidas - SS V-Neck
+1181424,Adidas - Ss V-Neck
 1181440,Nike - Underwire
 1181441,New Balance - V-Neck
 1181442,Nike - Underwire
@@ -46990,7 +46990,7 @@
 1181492,"Nike - Underwire,Under Armour - Crewneck,Under Armour - Hoodie"
 1181526,Nike - Underwire
 1181543,Nike - Hi-Cut
-1181553,"Adidas - SS V-Neck,New Balance - Boxer Brief"
+1181553,"Adidas - Ss V-Neck,New Balance - Boxer Brief"
 1181574,Adidas - Crewneck
 1181626,New Balance - Crewneck
 1181646,Silkies - Pantyhose
@@ -47026,7 +47026,7 @@
 1182485,Adidas - Cup/Band Sizes
 1182486,"Under Armour - Trouser Socks,Puma - Knee High"
 1182491,New Balance - Crewneck
-1182600,Adidas - SS V-Neck
+1182600,Adidas - Ss V-Neck
 1182639,"New Balance - Brief,New Balance - Set,New Balance - Low Cut,New Balance - Boxer Brief,New Balance - Boyshort,New Balance - Hipster"
 1182758,New Balance - Brief - Full Rise
 1182772,New Balance - Wire-Free
@@ -47161,7 +47161,7 @@
 1186898,"New Balance - Boxer Brief,New Balance - Pants,New Balance - Crewneck,New Balance - Pajama Set"
 1186901,Nike - Underwire
 1186912,Silkies - Pantyhose
-1186920,Adidas - SS V-Neck
+1186920,Adidas - Ss V-Neck
 1186921,New Balance - Crewneck
 1186936,New Balance - V-Neck
 1186949,Silkies - Pantyhose
@@ -47276,7 +47276,7 @@
 1189697,New Balance - Hipster
 1189704,New Balance - Pants
 1189777,New Balance - Crewneck
-1189861,"Silkies - Pantyhose,Adidas - SS V-Neck"
+1189861,"Silkies - Pantyhose,Adidas - Ss V-Neck"
 1189884,"Ted Baker - Jogger,Ted Baker - Hipster,Ted Baker - Bikini"
 1189895,Under Armour - Wire-Free
 1189924,"New Balance - Tights,Silkies - Tights"
@@ -47300,14 +47300,14 @@
 1190313,New Balance - Crewneck
 1190316,"Silkies - Pantyhose,Ted Baker - Sports Bra"
 1190332,Nike - Underwire
-1190384,Adidas - SS V-Neck
+1190384,Adidas - Ss V-Neck
 1190393,"Adidas - Jacket,New Balance - Pants"
 1190423,"Nike - Underwire,Nike - Brief"
 1190505,Nike - Underwire
 1190517,"New Balance - Crewneck,New Balance - Hoodie"
 1190534,New Balance - Underwire
 1190558,New Balance - Hooded Jacket
-1190573,Adidas - SS V-Neck
+1190573,Adidas - Ss V-Neck
 1190575,"Nike - Jogger,Nike - Hipster"
 1190594,New Balance - Boxer Brief
 1190595,Silkies - Pantyhose
@@ -47344,7 +47344,7 @@
 1191504,Silkies - Pantyhose
 1191519,New Balance - Crewneck
 1191547,"New Balance - Boxer Brief,New Balance - Pajama Set"
-1191563,Adidas - SS V-Neck
+1191563,Adidas - Ss V-Neck
 1191570,New Balance - Underwire
 1191632,"Under Armour - Brief,Under Armour - Sports Bra,Under Armour - Knee High"
 1191642,Nike - Hipster
@@ -47502,7 +47502,7 @@
 1195519,New Balance - Jacket
 1195559,Nike - Underwire
 1195572,"New Balance - Boxer Brief,New Balance - Crewneck"
-1195652,Adidas - SS V-Neck
+1195652,Adidas - Ss V-Neck
 1195720,"New Balance - Crewneck,New Balance - Boxer"
 1195751,"New Balance - Ankle,New Balance - Boxer Brief,New Balance - Crewneck,New Balance - Hoodie"
 1195788,Silkies - Capri
@@ -47809,7 +47809,7 @@
 1204167,Nike - Underwire
 1204177,"New Balance - Crewneck,New Balance - Pants"
 1204205,New Balance - Brief - Full Rise
-1204220,Adidas - SS V-Neck
+1204220,Adidas - Ss V-Neck
 1204309,Nike - Underwire
 1204352,Nike - Underwire
 1204360,"New Balance - Crewneck,New Balance - Polo,Under Armour - Jogger,Under Armour - Jacket"
@@ -47981,7 +47981,7 @@
 1208711,New Balance - Boxer Brief
 1208729,New Balance - Hooded Jacket
 1208744,Puma - Thigh High
-1208773,"New Balance - Sports Bra,Adidas - SS V-Neck,New Balance - Crewneck,Adidas - Crewneck"
+1208773,"New Balance - Sports Bra,Adidas - Ss V-Neck,New Balance - Crewneck,Adidas - Crewneck"
 1208788,"Silkies - Pantyhose,Nike - Brief,Nike - Sports Bra"
 1208825,"New Balance - Jogger,New Balance - Bikini"
 1208848,Under Armour - Crewneck
@@ -47997,7 +47997,7 @@
 1209110,"New Balance - Crew,New Balance - V-Neck,New Balance - Crewneck"
 1209176,New Balance - Crewneck
 1209220,"New Balance - Hipster,New Balance - Boyshort"
-1209239,Adidas - SS V-Neck
+1209239,Adidas - Ss V-Neck
 1209269,"Nike - Underwire,New Balance - Crewneck,Adidas - Pants,Adidas - Sports Bra"
 1209325,Nike - Sports Bra
 1209331,"New Balance - V-Neck,New Balance - Crewneck"
@@ -48176,7 +48176,7 @@
 1214178,Silkies - Pantyhose
 1214198,Nike - Underwire
 1214201,Nike - Brief
-1214250,"Adidas - Visor,Adidas - SS V-Neck,Adidas - Ankle"
+1214250,"Adidas - Visor,Adidas - Ss V-Neck,Adidas - Ankle"
 1214285,"Under Armour - Crewneck,Nike - Brief"
 1214287,"Nike - Underwire,Nike - Sports Bra"
 1214290,"New Balance - Knee High,Silkies - Pantyhose"
@@ -48208,7 +48208,7 @@
 1214774,Nike - Sports Bra
 1214802,New Balance - Hi-Cut
 1214804,"Silkies - Pantyhose,Nike - Brief,Nike - Underwire"
-1214837,"Adidas - SS Crewneck,Adidas - Shorts,Adidas - Crewneck,Adidas - Jacket"
+1214837,"Adidas - Ss Crewneck,Adidas - Shorts,Adidas - Crewneck,Adidas - Jacket"
 1214845,Nike - Underwire
 1214876,New Balance - Boxer Brief
 1214909,New Balance - Crewneck
@@ -48887,7 +48887,7 @@
 1233651,"Nike - Underwire,New Balance - Crewneck"
 1233673,"Silkies - Pantyhose,Under Armour - Crewneck"
 1233705,Under Armour - Brief
-1233714,Adidas - SS V-Neck
+1233714,Adidas - Ss V-Neck
 1233715,Adidas - Pants
 1233729,New Balance - Pants
 1233773,Nike - Underwire
@@ -49069,7 +49069,7 @@
 1238584,Nike - Underwire
 1238592,New Balance - Hi-Cut
 1238601,"Nike - Hi-Cut,Nike - Jogger,Nike - Bikini"
-1238608,Adidas - SS V-Neck
+1238608,Adidas - Ss V-Neck
 1238629,Adidas - Crewneck
 1238659,New Balance - Crewneck
 1238702,New Balance - Pants
@@ -49401,7 +49401,7 @@
 1248526,New Balance - Crewneck
 1248580,New Balance - Hipster
 1248606,"Adidas - Pants,Diadora - Crewneck"
-1248611,Adidas - SS V-Neck
+1248611,Adidas - Ss V-Neck
 1248645,New Balance - Brief - Full Rise
 1248719,Nike - Underwire
 1248765,"Adidas - Leggings/Tights,Adidas - Pants,Adidas - Racerback"
@@ -49634,7 +49634,7 @@
 1254893,"New Balance - Pants,New Balance - Crewneck"
 1254947,New Balance - V-Neck
 1255028,Silkies - Pantyhose
-1255068,"Adidas - SS V-Neck,New Balance - Crew,New Balance - Visor,New Balance - Boxer,New Balance - Hipster"
+1255068,"Adidas - Ss V-Neck,New Balance - Crew,New Balance - Visor,New Balance - Boxer,New Balance - Hipster"
 1255120,Nike - Underwire
 1255131,"Nike - Sports Bra,Under Armour - Jeans,New Balance - Hoodie,New Balance - Hipster"
 1255141,"New Balance - Knee High,Silkies - Pantyhose"
@@ -49879,7 +49879,7 @@
 1261500,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Sports Bra,Ted Baker - Headband"
 1261603,"New Balance - Crewneck,New Balance - Pants"
 1261615,Nike - Strapless
-1261645,Adidas - SS V-Neck
+1261645,Adidas - Ss V-Neck
 1261667,Nike - Strapless
 1261748,"New Balance - Brief,New Balance - Leggings"
 1261769,Under Armour - Pants
@@ -50272,7 +50272,7 @@
 1272156,Silkies - Knee High
 1272167,New Balance - Jogger
 1272210,Under Armour - Jeans
-1272230,Adidas - SS V-Neck
+1272230,Adidas - Ss V-Neck
 1272258,Adidas - Crewneck
 1272289,"Nike - Sports Bra,Nike - Brief"
 1272299,"New Balance - Crewneck,New Balance - Pants,New Balance - Boxer"
@@ -50290,7 +50290,7 @@
 1272716,New Balance - Crew
 1272717,New Balance - Crewneck
 1272751,Nike - Wire-Free
-1272780,"Adidas - SS V-Neck,Adidas - Pants"
+1272780,"Adidas - Ss V-Neck,Adidas - Pants"
 1272948,"Under Armour - Crewneck,Under Armour - Jeans"
 1272953,"New Balance - Hoodie,New Balance - Pants,New Balance - Crewneck"
 1272963,"Nike - Hi-Cut,Nike - Underwire"
@@ -50338,7 +50338,7 @@
 1274352,Adidas - Pants
 1274377,Silkies - Pantyhose
 1274387,"Adidas - Pants,Adidas - Crewneck"
-1274415,Adidas - SS V-Neck
+1274415,Adidas - Ss V-Neck
 1274465,New Balance - Brief
 1274477,"Under Armour - V-Neck,New Balance - Boxer Brief,New Balance - Brief - Full Rise"
 1274489,Under Armour - Tights
@@ -50559,7 +50559,7 @@
 1280071,"New Balance - Crewneck,New Balance - Pants,New Balance - Hoodie"
 1280124,New Balance - Hi-Cut
 1280150,Under Armour - Sports Bra
-1280155,Adidas - SS V-Neck
+1280155,Adidas - Ss V-Neck
 1280193,New Balance - Crewneck
 1280225,Nike - Hi-Cut
 1280235,Nike - Underwire
@@ -50654,7 +50654,7 @@
 1282739,Nike - Underwire
 1282748,Nike - Underwire
 1282772,New Balance - Underwire
-1282773,"Silkies - Tights,Adidas - SS V-Neck,New Balance - Pants"
+1282773,"Silkies - Tights,Adidas - Ss V-Neck,New Balance - Pants"
 1282784,"Nike - Hipster,Silkies - Knee High,Silkies - Pantyhose,New Balance - Tank"
 1282795,"New Balance - Low Cut,New Balance - Hoodie"
 1282798,Under Armour - Pants
@@ -50874,7 +50874,7 @@
 1288629,New Balance - V-Neck
 1288636,"New Balance - V-Neck,New Balance - Crewneck"
 1288644,"Adidas - Cup/Band Sizes,Nike - Underwire"
-1288645,"New Balance - Crewneck,New Balance - Boxer Brief,Adidas - SS V-Neck"
+1288645,"New Balance - Crewneck,New Balance - Boxer Brief,Adidas - Ss V-Neck"
 1288664,New Balance - Crewneck
 1288689,Nike - Underwire
 1288700,Nike - Sports Bra
@@ -51827,7 +51827,7 @@
 1314124,New Balance - Tights
 1314145,"New Balance - Boyshort,New Balance - Wire-Free,Adidas - Racerback"
 1314192,"New Balance - Crewneck,New Balance - Boxer Brief,New Balance - Crew"
-1314202,"Adidas - SS V-Neck,New Balance - Crewneck,New Balance - Boxer Brief"
+1314202,"Adidas - Ss V-Neck,New Balance - Crewneck,New Balance - Boxer Brief"
 1314222,Silkies - Pantyhose
 1314226,"Nike - Underwire,New Balance - Hi-Cut"
 1314232,"Ted Baker - Boyshort,Nike - Hipster"
@@ -52361,7 +52361,7 @@
 1327851,Nike - Underwire
 1327883,Nike - Sports Bra
 1327931,New Balance - Skirt
-1327971,"Adidas - SS V-Neck,New Balance - Boxer Brief,New Balance - Boyshort,New Balance - Crew"
+1327971,"Adidas - Ss V-Neck,New Balance - Boxer Brief,New Balance - Boyshort,New Balance - Crew"
 1327990,"New Balance - Boxer Brief,Adidas - Cup/Band Sizes"
 1328005,Under Armour - Pants
 1328027,Silkies - Pantyhose
@@ -52595,7 +52595,7 @@
 1333882,New Balance - Tights
 1333883,Under Armour - Wire-Free
 1333884,Nike - Brief
-1333913,Adidas - SS V-Neck
+1333913,Adidas - Ss V-Neck
 1333927,"Adidas - Cup/Band Sizes,Adidas - Polo,Nike - Jogger"
 1333946,"New Balance - Sports Bra,New Balance - Skirt"
 1333951,Nike - Underwire
@@ -52615,7 +52615,7 @@
 1334344,New Balance - Wire-Free
 1334358,Nike - Sports Bra
 1334378,New Balance - Boxer Brief
-1334445,"Under Armour - Knee High,New Balance - Cami,Adidas - SS V-Neck"
+1334445,"Under Armour - Knee High,New Balance - Cami,Adidas - Ss V-Neck"
 1334469,Adidas - Shorts
 1334503,"Adidas - Crewneck,Adidas - Hoodie"
 1334538,Adidas - Shorts
@@ -52939,7 +52939,7 @@
 1342586,Nike - Brief
 1342667,New Balance - Pants
 1342697,"New Balance - Brief,New Balance - Hipster,Under Armour - Jogger"
-1342722,Adidas - SS V-Neck
+1342722,Adidas - Ss V-Neck
 1342754,Nike - Underwire
 1342793,New Balance - Crewneck
 1342832,"Adidas - Cup/Band Sizes,New Balance - Ankle,New Balance - Crewneck"
@@ -53433,11 +53433,11 @@
 1355417,"New Balance - Brief - Full Rise,New Balance - Crewneck"
 1355427,New Balance - Pants
 1355469,New Balance - Boxer Brief
-1355556,Adidas - SS V-Neck
+1355556,Adidas - Ss V-Neck
 1355566,New Balance - Boxer Brief
 1355619,Silkies - Pantyhose
 1355684,New Balance - Boxer
-1355690,Adidas - SS V-Neck
+1355690,Adidas - Ss V-Neck
 1355774,New Balance - Sports Bra
 1355781,New Balance - Bikini
 1355819,"New Balance - Brief,New Balance - Hipster"
@@ -53659,7 +53659,7 @@
 1361501,Adidas - Cup/Band Sizes
 1361563,New Balance - Crew
 1361564,Under Armour - Wire-Free
-1361567,"Nike - Underwire,Adidas - SS V-Neck,New Balance - Polo"
+1361567,"Nike - Underwire,Adidas - Ss V-Neck,New Balance - Polo"
 1361589,"New Balance - V-Neck,New Balance - Crewneck"
 1361627,New Balance - Bikini
 1361661,"New Balance - Brief,Nike - Underwire"
@@ -53777,7 +53777,7 @@
 1364812,Nike - Underwire
 1364815,"New Balance - Boyshort,New Balance - Hipster"
 1364835,"Nike - Hi-Cut,New Balance - Hi-Cut"
-1364845,"Adidas - Shorts,Adidas - SS V-Neck"
+1364845,"Adidas - Shorts,Adidas - Ss V-Neck"
 1364862,New Balance - Crewneck
 1364923,Under Armour - Sports Bra
 1364944,New Balance - Boxer
@@ -53922,7 +53922,7 @@
 1369017,Nike - Brief
 1369027,Nike - Jogger
 1369055,Adidas - Cup/Band Sizes
-1369099,"New Balance - Hi-Cut,Nike - Underwire,Adidas - SS V-Neck"
+1369099,"New Balance - Hi-Cut,Nike - Underwire,Adidas - Ss V-Neck"
 1369105,Adidas - Shorts
 1369116,"Silkies - Pantyhose,New Balance - V-Neck"
 1369193,Under Armour - Brief
@@ -54173,7 +54173,7 @@
 1375818,New Balance - Crewneck
 1375839,New Balance - Jacket
 1375840,New Balance - Shorts
-1375849,Adidas - SS V-Neck
+1375849,Adidas - Ss V-Neck
 1375861,"New Balance - Shorts,New Balance - Crewneck"
 1375887,"New Balance - Ankle,New Balance - Shorts,New Balance - Crewneck"
 1375896,New Balance - V-Neck
@@ -54416,7 +54416,7 @@
 1381754,New Balance - Thigh High
 1381773,Under Armour - Crewneck
 1381780,New Balance - Boxer Brief
-1381791,"Adidas - SS V-Neck,Nike - Underwire"
+1381791,"Adidas - Ss V-Neck,Nike - Underwire"
 1381805,"New Balance - Hooded Jacket,New Balance - Polo"
 1381818,Under Armour - Sports Bra
 1381870,Nike - Underwire
@@ -55288,7 +55288,7 @@
 1404686,"Silkies - Pantyhose,New Balance - Crewneck"
 1404722,"Nike - Underwire,Nike - Brief"
 1404766,"New Balance - Brief,Nike - Underwire,Nike - Wire-Free"
-1404774,"Adidas - SS V-Neck,Adidas - Racerback,Adidas - V-Neck,Adidas - Cami,Nike - Hi-Cut,Under Armour - Pants,New Balance - Hooded Jacket"
+1404774,"Adidas - Ss V-Neck,Adidas - Racerback,Adidas - V-Neck,Adidas - Cami,Nike - Hi-Cut,Under Armour - Pants,New Balance - Hooded Jacket"
 1404798,Nike - Underwire
 1404891,"New Balance - V-Neck,New Balance - Pants,New Balance - Jacket"
 1404892,Silkies - Pantyhose
@@ -55430,7 +55430,7 @@
 1408331,Nike - Underwire
 1408350,New Balance - Underwire
 1408371,Adidas - Pants
-1408374,"Silkies - Tights,Adidas - SS V-Neck,Adidas - Racerback,Adidas - Shorts,Adidas - Crewneck"
+1408374,"Silkies - Tights,Adidas - Ss V-Neck,Adidas - Racerback,Adidas - Shorts,Adidas - Crewneck"
 1408438,Nike - Underwire
 1408494,Puma - Swim Top
 1408496,Under Armour - Brief
@@ -55880,7 +55880,7 @@
 1419317,Adidas - Racerback
 1419342,Under Armour - Hoodie
 1419387,Nike - Brief
-1419399,"Adidas - Shorts,Adidas - SS V-Neck"
+1419399,"Adidas - Shorts,Adidas - Ss V-Neck"
 1419515,New Balance - Underwire
 1419516,Silkies - Pantyhose
 1419520,"Nike - Wire-Free,Nike - Underwire"
@@ -56666,7 +56666,7 @@
 1440349,"New Balance - Pants,New Balance - Crewneck"
 1440418,"New Balance - Low Rise Brief,New Balance - Brief"
 1440499,Nike - Underwire
-1440504,"Adidas - SS V-Neck,New Balance - V-Neck"
+1440504,"Adidas - Ss V-Neck,New Balance - V-Neck"
 1440506,"Nike - Underwire,Adidas - Leggings/Tights"
 1440512,"New Balance - V-Neck,New Balance - Crewneck"
 1440573,"New Balance - Crewneck,New Balance - Boxer"
@@ -56902,7 +56902,7 @@
 1446902,Nike - Underwire
 1446909,New Balance - Brief
 1446939,Nike - Brief
-1446952,"New Balance - Tank,New Balance - Boxer Brief,Adidas - SS V-Neck"
+1446952,"New Balance - Tank,New Balance - Boxer Brief,Adidas - Ss V-Neck"
 1446953,Nike - Underwire
 1447009,Nike - Underwire
 1447033,"New Balance - Brief,New Balance - Cami"
@@ -57262,7 +57262,7 @@
 1456538,Puma - Jogger
 1456541,"Nike - Underwire,Puma - Swimsuit"
 1456551,Adidas - Pants
-1456585,"Adidas - Racerback,Adidas - SS V-Neck,Adidas - V-Neck"
+1456585,"Adidas - Racerback,Adidas - Ss V-Neck,Adidas - V-Neck"
 1456614,"New Balance - Low Rise Brief,New Balance - Pants,New Balance - Sports Bra"
 1456649,Adidas - Pants
 1456650,New Balance - Crewneck
@@ -58073,7 +58073,7 @@
 1477685,"Silkies - Pantyhose,Under Armour - Wire-Free"
 1477692,Adidas - Cup/Band Sizes
 1477760,New Balance - Thigh High
-1477773,"Adidas - Crewneck,Adidas - SS V-Neck,Adidas - Tank"
+1477773,"Adidas - Crewneck,Adidas - Ss V-Neck,Adidas - Tank"
 1477843,Nike - Strapless
 1477849,Nike - Underwire
 1477882,New Balance - V-Neck
@@ -58197,7 +58197,7 @@
 1481162,New Balance - Crewneck
 1481216,"New Balance - Visor,New Balance - Boxer Brief,New Balance - Crew,New Balance - Ankle"
 1481269,New Balance - Skirt
-1481275,"Adidas - Crewneck,Adidas - Jogger,Adidas - V-Neck,Adidas - Polo,Adidas - SS V-Neck,Adidas - Cup/Band Sizes"
+1481275,"Adidas - Crewneck,Adidas - Jogger,Adidas - V-Neck,Adidas - Polo,Adidas - Ss V-Neck,Adidas - Cup/Band Sizes"
 1481293,"New Balance - Crewneck,New Balance - Wire-Free,New Balance - Boxer Brief,New Balance - Underwire,New Balance - Hoodie,New Balance - Brief - Full Rise,New Balance - Hipster"
 1481304,"Nike - Underwire,Nike - Brief"
 1481316,"New Balance - V-Neck,New Balance - Tank"
@@ -58429,7 +58429,7 @@
 1487560,"Under Armour - Tank,Under Armour - Shorts"
 1487576,"Nike - Brief,Nike - Sports Bra"
 1487579,New Balance - Crewneck
-1487626,Adidas - SS V-Neck
+1487626,Adidas - Ss V-Neck
 1487631,"New Balance - Jogger,New Balance - Crewneck"
 1487636,Under Armour - Tank
 1487639,"New Balance - Tank,New Balance - Cami,New Balance - Hi-Cut"
@@ -58658,7 +58658,7 @@
 1493589,Nike - Brief
 1493604,Nike - Underwire
 1493621,Nike - Underwire
-1493630,"Adidas - SS V-Neck,Adidas - Pants"
+1493630,"Adidas - Ss V-Neck,Adidas - Pants"
 1493664,"New Balance - Sports Bra,New Balance - Hi-Cut"
 1493684,Nike - Underwire
 1493711,"New Balance - Shorts,New Balance - Pants"
@@ -58772,7 +58772,7 @@
 1496986,"Nike - Brief,Adidas - Hoodie"
 1496990,New Balance - Crewneck
 1497000,"New Balance - Brief,New Balance - Tank"
-1497014,"Adidas - Sports Bra,Adidas - SS V-Neck"
+1497014,"Adidas - Sports Bra,Adidas - Ss V-Neck"
 1497034,New Balance - Brief
 1497075,New Balance - Crewneck
 1497095,"New Balance - Thigh High,Adidas - Racerback"
@@ -59430,7 +59430,7 @@
 1514948,Nike - Brief
 1514995,New Balance - Jacket
 1515127,"New Balance - Bikini - String,New Balance - Bikini"
-1515131,"Adidas - SS V-Neck,Adidas - Shorts,Adidas - Pants,Adidas - Tank"
+1515131,"Adidas - Ss V-Neck,Adidas - Shorts,Adidas - Pants,Adidas - Tank"
 1515142,Under Armour - Sports Bra
 1515148,Nike - Underwire
 1515187,Nike - Underwire
@@ -59492,7 +59492,7 @@
 1516283,Adidas - Shorts
 1516323,Nike - Underwire
 1516329,"Nike - Hi-Cut,New Balance - Low Rise Brief,New Balance - Hi-Cut,New Balance - Brief"
-1516349,Adidas - SS V-Neck
+1516349,Adidas - Ss V-Neck
 1516360,New Balance - Polo
 1516423,Nike - Underwire
 1516441,"Adidas - Jacket,Adidas - Crewneck,Adidas - Cup/Band Sizes"
@@ -60137,7 +60137,7 @@
 1534626,New Balance - Low Rise Brief
 1534660,Nike - Sports Bra
 1534682,New Balance - Boxer
-1534741,Adidas - SS Crewneck
+1534741,Adidas - Ss Crewneck
 1534746,"New Balance - Crew,New Balance - Crewneck"
 1534807,"Adidas - Leggings/Tights,Adidas - Racerback"
 1534815,Nike - Sports Bra
@@ -60157,7 +60157,7 @@
 1535184,"New Balance - Brief - Full Rise,New Balance - Pants"
 1535240,Nike - Underwire
 1535247,"New Balance - Boxer Brief,Adidas - Crewneck"
-1535275,"Adidas - Leggings/Tights,Adidas - Crewneck,Adidas - LS Crewneck,Adidas - Shorts,Adidas - Pants"
+1535275,"Adidas - Leggings/Tights,Adidas - Crewneck,Adidas - Ls Crewneck,Adidas - Shorts,Adidas - Pants"
 1535299,Nike - Underwire
 1535364,"Nike - Underwire,Nike - Hi-Cut"
 1535369,Under Armour - Jeans
@@ -60366,7 +60366,7 @@
 1541953,Nike - Underwire
 1541958,"New Balance - Crewneck,New Balance - Boxer Brief,New Balance - Ankle,New Balance - Low Cut"
 1541963,"New Balance - Brief - Full Rise,New Balance - Bikini"
-1542019,"New Balance - Wire-Free,Adidas - Visor,New Balance - Knee High,Adidas - Tank,Adidas - Leggings/Tights,Adidas - Crewneck,Adidas - SS V-Neck"
+1542019,"New Balance - Wire-Free,Adidas - Visor,New Balance - Knee High,Adidas - Tank,Adidas - Leggings/Tights,Adidas - Crewneck,Adidas - Ss V-Neck"
 1542025,New Balance - Crewneck
 1542032,Nike - Underwire
 1542075,Adidas - Boxer Brief
@@ -60448,7 +60448,7 @@
 1544225,"New Balance - Jacket,New Balance - Pants"
 1544254,Nike - Underwire
 1544297,New Balance - Crewneck
-1544306,Adidas - LS Crewneck
+1544306,Adidas - Ls Crewneck
 1544326,"New Balance - Pants,New Balance - Crewneck"
 1544332,New Balance - Crewneck
 1544414,Under Armour - Crewneck
@@ -61046,7 +61046,7 @@
 1558949,Adidas - Boxer Brief
 1558979,New Balance - Crew
 1558981,New Balance - Crewneck
-1558983,"Adidas - Leggings/Tights,Adidas - LS Crewneck"
+1558983,"Adidas - Leggings/Tights,Adidas - Ls Crewneck"
 1558990,Under Armour - Crewneck
 1559032,Under Armour - V-Neck
 1559051,New Balance - V-Neck
@@ -61481,7 +61481,7 @@
 1569766,Under Armour - Tights
 1569767,"New Balance - Underwire,New Balance - Crewneck"
 1569918,Nike - Underwire
-1569927,"Nike - Sports Bra,Adidas - SS Crewneck,Adidas - Polo"
+1569927,"Nike - Sports Bra,Adidas - Ss Crewneck,Adidas - Polo"
 1569928,New Balance - Pajama Set
 1569943,Under Armour - Wire-Free
 1569949,"New Balance - V-Neck,New Balance - Boxer Brief"
@@ -61528,7 +61528,7 @@
 1571092,"New Balance - Boyshort,New Balance - Hoodie,New Balance - Crewneck,New Balance - Pants"
 1571099,"New Balance - Brief,New Balance - Boxer Brief"
 1571100,New Balance - Tank
-1571123,"Adidas - Cup/Band Sizes,Adidas - Racerback,Adidas - SS V-Neck,Adidas - Leggings/Tights"
+1571123,"Adidas - Cup/Band Sizes,Adidas - Racerback,Adidas - Ss V-Neck,Adidas - Leggings/Tights"
 1571158,New Balance - Crewneck
 1571167,New Balance - Brief
 1571179,Under Armour - Hoodie
@@ -62176,7 +62176,7 @@
 1587074,New Balance - Thigh High
 1587083,Nike - Underwire
 1587094,"New Balance - Crewneck,Adidas - Leggings/Tights,New Balance - Pants,Adidas - Crewneck,New Balance - V-Neck,New Balance - Tank,Adidas - V-Neck,Adidas - Pants,New Balance - Boyshort"
-1587120,"Adidas - Leggings/Tights,Adidas - Hoodie,Adidas - Jogger,Adidas - Pullover - 1/4 Zip,Adidas - LS Crewneck"
+1587120,"Adidas - Leggings/Tights,Adidas - Hoodie,Adidas - Jogger,Adidas - Pullover - 1/4 Zip,Adidas - Ls Crewneck"
 1587133,"New Balance - Crewneck,New Balance - Sports Bra,New Balance - Shorts,New Balance - V-Neck,New Balance - Boxer,New Balance - Jogger"
 1587135,Adidas - Shorts
 1587136,"New Balance - Ankle,New Balance - Crew"
@@ -62691,7 +62691,7 @@
 1599973,Nike - Underwire
 1599989,"New Balance - Boxer,New Balance - Crewneck"
 1600004,Under Armour - Tights
-1600006,"Adidas - SS V-Neck,Adidas - Shorts"
+1600006,"Adidas - Ss V-Neck,Adidas - Shorts"
 1600021,Adidas - Racerback
 1600027,"Adidas - Jacket,Adidas - Crewneck,Adidas - Hoodie"
 1600028,New Balance - Crewneck
@@ -62787,7 +62787,7 @@
 1602428,New Balance - Thigh High
 1602432,"Nike - Wire-Free,Nike - Hi-Cut,Under Armour - Brief"
 1602447,New Balance - Crewneck
-1602478,"Nike - Underwire,Adidas - SS V-Neck,Adidas - Sports Bra"
+1602478,"Nike - Underwire,Adidas - Ss V-Neck,Adidas - Sports Bra"
 1602486,"New Balance - Skirt,New Balance - Wire-Free"
 1602505,New Balance - Sports Bra
 1602511,New Balance - Crewneck
@@ -62966,7 +62966,7 @@
 1607112,Under Armour - Wire-Free
 1607187,New Balance - Wire-Free
 1607209,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Sports Bra"
-1607251,"Adidas - Leggings/Tights,Adidas - Capri,Adidas - LS V-Neck"
+1607251,"Adidas - Leggings/Tights,Adidas - Capri,Adidas - Ls V-Neck"
 1607256,New Balance - Knee High
 1607257,"Under Armour - Pants,New Balance - Hooded Jacket,New Balance - Pants"
 1607325,Adidas - Sports Bra
@@ -63342,7 +63342,7 @@
 1616846,New Balance - Crewneck
 1616856,"Nike - Underwire,Nike - Brief"
 1616892,"New Balance - Crewneck,New Balance - Crew"
-1616935,"Adidas - Crewneck,Adidas - SS V-Neck"
+1616935,"Adidas - Crewneck,Adidas - Ss V-Neck"
 1616967,Under Armour - Pants
 1616979,Under Armour - Wire-Free
 1616981,New Balance - Sports Bra
@@ -63423,7 +63423,7 @@
 1618666,"New Balance - Low Rise Brief,Under Armour - Tights,Puma - Tights"
 1618707,New Balance - V-Neck
 1618759,Adidas - Boxer Brief
-1618763,"New Balance - Crewneck,New Balance - V-Neck,Adidas - Leggings/Tights,Adidas - Hoodie,Adidas - LS V-Neck"
+1618763,"New Balance - Crewneck,New Balance - V-Neck,Adidas - Leggings/Tights,Adidas - Hoodie,Adidas - Ls V-Neck"
 1618788,New Balance - Pants
 1618903,Nike - Underwire
 1618911,Silkies - Pantyhose
@@ -63798,7 +63798,7 @@
 1628109,"Nike - Brief,Nike - Sports Bra"
 1628121,New Balance - Crewneck
 1628135,Nike - Sports Bra
-1628189,"Adidas - SS Crewneck,Adidas - Crewneck,Adidas - Shorts"
+1628189,"Adidas - Ss Crewneck,Adidas - Crewneck,Adidas - Shorts"
 1628199,New Balance - Leggings
 1628227,New Balance - V-Neck
 1628232,Nike - Strapless
@@ -63828,7 +63828,7 @@
 1628756,New Balance - Brief
 1628772,"Nike - Underwire,Adidas - Crewneck,New Balance - Crewneck"
 1628778,Nike - Underwire
-1628779,Adidas - LS Crewneck
+1628779,Adidas - Ls Crewneck
 1628824,Under Armour - Crewneck
 1628827,Nike - Sports Bra
 1628832,"New Balance - Crewneck,New Balance - Pants"
@@ -64050,7 +64050,7 @@
 1634017,"New Balance - Jacket,New Balance - Hoodie"
 1634030,New Balance - Crewneck
 1634042,Nike - Underwire
-1634052,Adidas - LS Crewneck
+1634052,Adidas - Ls Crewneck
 1634083,Under Armour - Pants
 1634085,Adidas - Racerback
 1634139,Under Armour - Sports Bra
@@ -64118,7 +64118,7 @@
 1635729,"New Balance - Shorts,New Balance - Crewneck"
 1635752,New Balance - Boxer Brief
 1635796,Adidas - Shorts
-1635802,"Adidas - Hoodie,Adidas - LS Crewneck"
+1635802,"Adidas - Hoodie,Adidas - Ls Crewneck"
 1635804,"Under Armour - Sports Bra,New Balance - Brief - Full Rise"
 1635814,New Balance - Crewneck
 1635827,Nike - Underwire
@@ -64154,7 +64154,7 @@
 1636498,"New Balance - Crewneck,New Balance - Pants,New Balance - Boxer Brief,New Balance - Jacket"
 1636510,Adidas - Crew
 1636551,New Balance - Crewneck
-1636560,"Adidas - LS V-Neck,Adidas - Hoodie"
+1636560,"Adidas - Ls V-Neck,Adidas - Hoodie"
 1636561,Nike - Sports Bra
 1636573,New Balance - Crewneck
 1636574,Silkies - Pantyhose
@@ -64190,7 +64190,7 @@
 1637056,Nike - Underwire
 1637067,Adidas - Pants
 1637076,Nike - Underwire
-1637085,"Adidas - Pants,Adidas - Racerback,Adidas - LS Crewneck"
+1637085,"Adidas - Pants,Adidas - Racerback,Adidas - Ls Crewneck"
 1637086,New Balance - Brief
 1637110,Adidas - Cup/Band Sizes
 1637134,"New Balance - Hi-Cut,Diadora - Crewneck"
@@ -64261,7 +64261,7 @@
 1638806,"New Balance - V-Neck,Nike - Brief"
 1638869,Nike - Underwire
 1638886,"Under Armour - Pants,Under Armour - Hoodie"
-1638927,"Adidas - Footie,Adidas - LS Crewneck,Adidas - Visor,Adidas - Shorts,Adidas - Hoodie"
+1638927,"Adidas - Footie,Adidas - Ls Crewneck,Adidas - Visor,Adidas - Shorts,Adidas - Hoodie"
 1638953,"New Balance - Crewneck,New Balance - Visor,New Balance - V-Neck"
 1638970,"Nike - Brief,Nike - Sports Bra"
 1638989,New Balance - Crewneck
@@ -64862,7 +64862,7 @@
 1654831,New Balance - Brief - Full Rise
 1654910,"Silkies - Pantyhose,New Balance - Thigh High"
 1655013,Nike - Underwire
-1655015,"Adidas - SS V-Neck,Adidas - Shorts,Adidas - Pants"
+1655015,"Adidas - Ss V-Neck,Adidas - Shorts,Adidas - Pants"
 1655024,Puma - Thigh High
 1655039,"New Balance - Pants,New Balance - Hoodie,New Balance - Jacket"
 1655103,Under Armour - Jeans
@@ -64968,7 +64968,7 @@
 1657179,Nike - Brief
 1657240,"New Balance - Brief - Full Rise,New Balance - Crewneck"
 1657245,Nike - Sports Bra
-1657278,Adidas - LS V-Neck
+1657278,Adidas - Ls V-Neck
 1657280,New Balance - Hoodie
 1657296,New Balance - V-Neck
 1657315,New Balance - Brief
@@ -65071,7 +65071,7 @@
 1659635,New Balance - Crewneck
 1659636,"Under Armour - Jacket,Under Armour - V-Neck"
 1659637,Nike - Sports Bra
-1659689,"Adidas - Crewneck,Adidas - SS V-Neck"
+1659689,"Adidas - Crewneck,Adidas - Ss V-Neck"
 1659713,"Nike - Jogger,New Balance - Wire-Free"
 1659714,Nike - Sports Bra
 1659740,Nike - Underwire
@@ -65083,7 +65083,7 @@
 1660017,"Nike - Underwire,New Balance - Shorts"
 1660074,Adidas - Shorts
 1660109,"New Balance - Crewneck,New Balance - Boxer,Adidas - Hoodie,Adidas - Crewneck,Adidas - Jacket"
-1660158,"Adidas - Leggings/Tights,Adidas - Crewneck,Adidas - LS V-Neck"
+1660158,"Adidas - Leggings/Tights,Adidas - Crewneck,Adidas - Ls V-Neck"
 1660168,Adidas - Racerback
 1660190,Under Armour - Brief
 1660202,"New Balance - Underwire,New Balance - Brief"
@@ -65199,7 +65199,7 @@
 1662740,"Under Armour - Pants,Under Armour - Crewneck"
 1662747,New Balance - Hooded Jacket
 1662823,"New Balance - Brief - Full Rise,New Balance - Crewneck"
-1662825,"Adidas - Crewneck,Adidas - V-Neck,Adidas - SS V-Neck,New Balance - Cardigan"
+1662825,"Adidas - Crewneck,Adidas - V-Neck,Adidas - Ss V-Neck,New Balance - Cardigan"
 1662831,New Balance - Sports Bra
 1662842,Silkies - Pantyhose
 1662857,Silkies - Pantyhose
@@ -65252,7 +65252,7 @@
 1664126,Puma - Thigh High
 1664162,Nike - Sports Bra
 1664300,New Balance - Hoodie
-1664348,Adidas - SS V-Neck
+1664348,Adidas - Ss V-Neck
 1664390,"New Balance - Hoodie,New Balance - V-Neck"
 1664417,Silkies - Pantyhose
 1664442,Under Armour - Brief
@@ -65738,7 +65738,7 @@
 1676581,"New Balance - Boxer,Adidas - V-Neck,Nike - Hi-Cut"
 1676633,New Balance - Boxer Brief
 1676641,New Balance - Sports Bra
-1676647,"Adidas - SS V-Neck,Adidas - Tank"
+1676647,"Adidas - Ss V-Neck,Adidas - Tank"
 1676677,New Balance - Pants
 1676707,New Balance - Visor
 1676732,"Nike - Underwire,New Balance - Crewneck,New Balance - Visor,New Balance - Brief,New Balance - Boxer Brief"
@@ -65882,7 +65882,7 @@
 1680196,Nike - Underwire
 1680228,Adidas - Racerback
 1680307,"New Balance - Crewneck,Under Armour - V-Neck"
-1680311,"Adidas - Sports Bra,Adidas - SS V-Neck"
+1680311,"Adidas - Sports Bra,Adidas - Ss V-Neck"
 1680350,New Balance - Crewneck
 1680363,"Adidas - V-Neck,New Balance - Pants"
 1680365,"New Balance - Boxer,New Balance - Crewneck"
@@ -66087,7 +66087,7 @@
 1685809,Silkies - Pantyhose
 1685830,Nike - Wire-Free
 1685835,Silkies - Pantyhose
-1685865,"Adidas - Pants,Diadora - Crewneck,Adidas - Jogger,Adidas - SS V-Neck,Adidas - V-Neck,Adidas - Crewneck"
+1685865,"Adidas - Pants,Diadora - Crewneck,Adidas - Jogger,Adidas - Ss V-Neck,Adidas - V-Neck,Adidas - Crewneck"
 1685922,"Under Armour - Crewneck,New Balance - Boxer Brief"
 1685966,New Balance - Crewneck
 1685982,New Balance - Boxer
@@ -66147,7 +66147,7 @@
 1687627,Under Armour - Sports Bra
 1687663,Adidas - Crewneck
 1687711,"Under Armour - Pants,Under Armour - Crewneck"
-1687738,"New Balance - Shorts,Adidas - SS V-Neck,New Balance - Cardigan,Adidas - Crewneck"
+1687738,"New Balance - Shorts,Adidas - Ss V-Neck,New Balance - Cardigan,Adidas - Crewneck"
 1687794,Adidas - Crewneck
 1687809,"New Balance - Knee High,Nike - Sports Bra"
 1687847,Nike - Sports Bra
@@ -66409,7 +66409,7 @@
 1693243,"New Balance - Sports Bra,New Balance - Brief"
 1693247,"New Balance - Pants,New Balance - Crew"
 1693249,Nike - Underwire
-1693265,Adidas - LS Crewneck
+1693265,Adidas - Ls Crewneck
 1693277,"Nike - Wire-Free,New Balance - Brief"
 1693297,"Under Armour - Crewneck,Under Armour - Pants"
 1693315,"New Balance - Over The Calf,New Balance - Hoodie,New Balance - Crewneck"
@@ -66708,7 +66708,7 @@
 1701169,New Balance - Crewneck
 1701172,Under Armour - Brief
 1701178,New Balance - Brief - Full Rise
-1701203,"Adidas - Jacket,Adidas - Crewneck,Adidas - Shorts,Adidas - SS V-Neck,Adidas - Pants"
+1701203,"Adidas - Jacket,Adidas - Crewneck,Adidas - Shorts,Adidas - Ss V-Neck,Adidas - Pants"
 1701229,"New Balance - Boxer Brief,New Balance - Crewneck"
 1701286,"Under Armour - Tights,Silkies - Pantyhose"
 1701345,Nike - Underwire
@@ -66916,7 +66916,7 @@
 1706604,"New Balance - Crewneck,New Balance - Hoodie,New Balance - Underwire"
 1706618,"New Balance - Crewneck,New Balance - Sports Bra"
 1706652,New Balance - Sports Bra
-1706683,"Adidas - SS V-Neck,Adidas - Pants"
+1706683,"Adidas - Ss V-Neck,Adidas - Pants"
 1706689,New Balance - Crewneck
 1706727,Adidas - Cup/Band Sizes
 1706734,Adidas - Pants
@@ -67098,7 +67098,7 @@
 1711374,New Balance - Crewneck
 1711396,New Balance - Boxer Brief
 1711474,New Balance - Cardigan
-1711512,"Adidas - SS V-Neck,Adidas - Pants,Adidas - Crewneck"
+1711512,"Adidas - Ss V-Neck,Adidas - Pants,Adidas - Crewneck"
 1711526,"New Balance - Sports Bra,New Balance - Jacket"
 1711530,Under Armour - Crewneck
 1711542,"Adidas - Jacket,New Balance - Hipster,New Balance - Low Rise Brief,Adidas - Jogger"
@@ -67175,7 +67175,7 @@
 1713433,New Balance - Crew
 1713517,"Adidas - Cup/Band Sizes,Adidas - Shorts"
 1713519,"New Balance - Boxer Brief,New Balance - Crewneck"
-1713544,"Adidas - Pants,Adidas - LS Crewneck,Adidas - Crewneck"
+1713544,"Adidas - Pants,Adidas - Ls Crewneck,Adidas - Crewneck"
 1713546,New Balance - Crewneck
 1713570,"Adidas - Hoodie,Adidas - Jacket"
 1713592,Nike - Jogger
@@ -67538,7 +67538,7 @@
 1722473,"New Balance - Crewneck,New Balance - V-Neck,New Balance - Wire-Free"
 1722487,"New Balance - Jogger,Under Armour - Crewneck"
 1722526,"Under Armour - Hoodie,New Balance - Hooded Jacket,Under Armour - Crewneck,Under Armour - Pants"
-1722605,"Adidas - LS Crewneck,Adidas - Jogger,Adidas - Tank,New Balance - Brief - Full Rise,New Balance - Hi-Cut,Adidas - Shorts,Adidas - Leggings/Tights,Adidas - Belt,Adidas - Pants,Adidas - Crewneck"
+1722605,"Adidas - Ls Crewneck,Adidas - Jogger,Adidas - Tank,New Balance - Brief - Full Rise,New Balance - Hi-Cut,Adidas - Shorts,Adidas - Leggings/Tights,Adidas - Belt,Adidas - Pants,Adidas - Crewneck"
 1722670,Adidas - Pants
 1722726,"Nike - Underwire,New Balance - Brief"
 1722727,New Balance - Crewneck
@@ -67599,7 +67599,7 @@
 1723920,Nike - Wire-Free
 1723928,"New Balance - Brief,New Balance - Pants,New Balance - Cardigan,New Balance - Crewneck"
 1723939,"New Balance - Ankle,New Balance - Cuff,New Balance - Sports Bra"
-1723956,"Adidas - Pants,Adidas - LS Crewneck"
+1723956,"Adidas - Pants,Adidas - Ls Crewneck"
 1723957,New Balance - Pants
 1723988,New Balance - Crewneck
 1723997,"New Balance - Pants,New Balance - Sports Bra,New Balance - Bikini,New Balance - Crewneck"
@@ -67777,7 +67777,7 @@
 1727677,"Adidas - Cup/Band Sizes,Adidas - Racerback"
 1727712,"New Balance - Low Rise Brief,Under Armour - V-Neck,Under Armour - Hoodie"
 1727727,"Nike - Sports Bra,New Balance - Hipster"
-1727744,"Adidas - Pants,Adidas - LS Crewneck"
+1727744,"Adidas - Pants,Adidas - Ls Crewneck"
 1727785,"Under Armour - Trouser Socks,Puma - Knee High"
 1727798,Nike - Wire-Free
 1727849,"Silkies - Pantyhose,New Balance - Boyshort"
@@ -67865,7 +67865,7 @@
 1729646,"Nike - Underwire,Nike - Brief,Nike - Sports Bra"
 1729652,"New Balance - V-Neck,New Balance - Brief"
 1729705,New Balance - Boxer
-1729746,"Adidas - Hoodie,Adidas - LS Crewneck"
+1729746,"Adidas - Hoodie,Adidas - Ls Crewneck"
 1729801,New Balance - Crewneck
 1729804,New Balance - Low Rise Brief
 1729843,"New Balance - Underwire,New Balance - Henley,New Balance - Hipster,New Balance - Sports Bra,New Balance - Crewneck,New Balance - Hi-Cut,New Balance - Brief,New Balance - Boxer"
@@ -68097,7 +68097,7 @@
 1735404,Silkies - Pantyhose
 1735410,"Adidas - Hoodie,Adidas - Pants,Adidas - Crewneck"
 1735425,New Balance - Crewneck
-1735458,"Adidas - LS Crewneck,Adidas - Shorts"
+1735458,"Adidas - Ls Crewneck,Adidas - Shorts"
 1735467,New Balance - Pants
 1735470,"New Balance - Boxer Brief,New Balance - Pants,New Balance - Crewneck,New Balance - Jacket,New Balance - Hooded Jacket"
 1735471,New Balance - Crewneck
@@ -68647,7 +68647,7 @@
 1748313,New Balance - Pants
 1748317,Nike - Brief
 1748325,Silkies - Pantyhose
-1748343,"Adidas - LS V-Neck,Adidas - Pants,Adidas - Hoodie"
+1748343,"Adidas - Ls V-Neck,Adidas - Pants,Adidas - Hoodie"
 1748361,Silkies - Pantyhose
 1748366,"New Balance - Brief - Full Rise,New Balance - Boxer Brief,New Balance - Ankle,New Balance - Footie,New Balance - Crewneck,New Balance - Boyshort"
 1748410,"New Balance - Boxer Brief,New Balance - Crew"
@@ -68681,7 +68681,7 @@
 1749129,"New Balance - Crew,New Balance - V-Neck,New Balance - Boxer Brief"
 1749139,New Balance - Jacket
 1749193,New Balance - Crewneck
-1749199,"Adidas - Racerback,New Balance - Hoodie,Adidas - Leggings/Tights,New Balance - Crewneck,Adidas - Shorts,Adidas - LS V-Neck"
+1749199,"Adidas - Racerback,New Balance - Hoodie,Adidas - Leggings/Tights,New Balance - Crewneck,Adidas - Shorts,Adidas - Ls V-Neck"
 1749221,"New Balance - Crewneck,New Balance - Brief"
 1749232,New Balance - Brief - Full Rise
 1749263,New Balance - Jacket
@@ -68699,7 +68699,7 @@
 1749563,New Balance - V-Neck
 1749592,New Balance - Ankle
 1749617,"Adidas - Visor,Adidas - Low Cut"
-1749622,"Adidas - LS Crewneck,Adidas - Cup/Band Sizes,Adidas - LS V-Neck,Adidas - Pants,Adidas - Leggings/Tights,Adidas - Jogger"
+1749622,"Adidas - Ls Crewneck,Adidas - Cup/Band Sizes,Adidas - Ls V-Neck,Adidas - Pants,Adidas - Leggings/Tights,Adidas - Jogger"
 1749639,New Balance - Crewneck
 1749675,Nike - Underwire
 1749708,New Balance - Boxer
@@ -68965,7 +68965,7 @@
 1755374,New Balance - Pants
 1755378,"Adidas - Racerback,New Balance - V-Neck,Adidas - Pants"
 1755395,"New Balance - Crewneck,New Balance - Boxer Brief"
-1755506,Adidas - LS Crewneck
+1755506,Adidas - Ls Crewneck
 1755527,"New Balance - Crewneck,New Balance - Crew"
 1755545,Adidas - Pants
 1755549,"New Balance - Pants,New Balance - Crew"
@@ -69308,7 +69308,7 @@
 1763544,New Balance - Shorts
 1763591,New Balance - Pants
 1763603,New Balance - Crewneck
-1763612,Adidas - SS V-Neck
+1763612,Adidas - Ss V-Neck
 1763643,New Balance - Thigh High
 1763645,"New Balance - Pants,New Balance - Jacket"
 1763654,New Balance - Crewneck
@@ -69471,11 +69471,11 @@
 1767491,"New Balance - Boyshort,New Balance - Jogger"
 1767495,New Balance - Over The Calf
 1767507,"New Balance - Crewneck,New Balance - Boxer Brief,Adidas - Crew,New Balance - V-Neck,Adidas - Visor"
-1767560,Adidas - SS Crewneck
+1767560,Adidas - Ss Crewneck
 1767575,"Under Armour - Sports Bra,Adidas - Pants"
 1767583,New Balance - Polo
 1767613,"New Balance - V-Neck,New Balance - Pants,New Balance - Henley"
-1767632,"Adidas - Pants,Adidas - LS Crewneck"
+1767632,"Adidas - Pants,Adidas - Ls Crewneck"
 1767661,"Adidas - Pants,Adidas - Hoodie"
 1767723,New Balance - V-Neck
 1767795,"Nike - Underwire,Silkies - Knee High"
@@ -69504,7 +69504,7 @@
 1768143,New Balance - Boxer
 1768144,New Balance - Crewneck
 1768149,"New Balance - Leggings,New Balance - Cardigan"
-1768152,"Adidas - LS Crewneck,Adidas - Crewneck,Adidas - Leggings/Tights"
+1768152,"Adidas - Ls Crewneck,Adidas - Crewneck,Adidas - Leggings/Tights"
 1768186,Silkies - Pantyhose
 1768189,New Balance - V-Neck
 1768194,"New Balance - Brief,Nike - Sports Bra"
