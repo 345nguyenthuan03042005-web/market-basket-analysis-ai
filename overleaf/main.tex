@@ -1,17 +1,14 @@
-\title{Báo cáo đồ án Market Basket Analysis}
-%----------------------------------------------------------------------------------------
-%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
-%----------------------------------------------------------------------------------------
-
 \documentclass[13pt]{article}
 \usepackage[left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
 \usepackage[T5]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[vietnamese,english]{babel}
+\usepackage[english,vietnamese]{babel}
 \usepackage{newtxtext,newtxmath}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage{float}
+\usepackage{subcaption}
+\usepackage{array}
 \usepackage{hyperref}
 \hypersetup{
     colorlinks=true,
@@ -19,40 +16,36 @@
     filecolor=magenta,
     urlcolor=cyan,
 }
-\graphicspath{{./images/}}
+\graphicspath{{images/}}
+\addto\captionsvietnamese{%
+  \renewcommand{\figurename}{Hình}%
+  \renewcommand{\tablename}{Bảng}%
+}
+\AtBeginDocument{%
+  \renewcommand{\figurename}{Hình}%
+  \renewcommand{\tablename}{Bảng}%
+  \captionsetup[figure]{name=Hình}%
+  \captionsetup[table]{name=Bảng}%
+}
 
 \begin{document}
+\selectlanguage{vietnamese}
 
 \begin{titlepage}
-
 \newcommand{\HRule}{\rule{\linewidth}{0.5mm}}
-
 \center
 
-%----------------------------------------------------------------------------------------
-%	HEADING
-%----------------------------------------------------------------------------------------
-
 \textsc{\LARGE BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG}\\[0.5cm]
+\textsc{\LARGE Trường Đại học Tài nguyên và Môi trường TP.HCM}\\[1.5cm]
 
-\textsc{\LARGE Trường Đại Học Tài Nguyên và Môi Trường TP.HCM}\\[1.5cm]
+\includegraphics[scale=0.10]{logo.png}\\[1.5cm]
 
-\includegraphics[scale=0.1]{logo.png}\\[1.5cm]
-
-\textsc{\Large Ngành Công Nghệ Thông Tin}\\[0.5cm]
-\textsc{\large Môn học: Nhập Môn Trí Tuệ Nhân Tạo}\\[1.0cm]
-
-%----------------------------------------------------------------------------------------
-%	TITLE
-%----------------------------------------------------------------------------------------
+\textsc{\Large Ngành Công nghệ Thông tin}\\[0.5cm]
+\textsc{\large Môn học: Trí tuệ Nhân tạo}\\[1.0cm]
 
 \HRule \\[0.4cm]
-{\huge \bfseries Xây Dựng Hệ Thống Gợi Ý Sản Phẩm Bằng Market Basket Analysis}\\[0.4cm]
+{\huge \bfseries Xây dựng hệ thống gợi ý sản phẩm bằng Market Basket Analysis}\\[0.4cm]
 \HRule \\[1.5cm]
-
-%----------------------------------------------------------------------------------------
-%	TÁC GIẢ
-%----------------------------------------------------------------------------------------
 
 \begin{minipage}{0.55\textwidth}
 \begin{flushleft} \large
@@ -75,212 +68,312 @@ Nguyễn Phan Chí Thành
 \end{minipage}\\[2cm]
 
 \vfill
-
 \end{titlepage}
 
 \section{Tóm tắt}
 
-Báo cáo này trình bày quá trình xây dựng một hệ thống gợi ý sản phẩm dựa trên kỹ thuật \textbf{Market Basket Analysis}. Mục tiêu của đề tài là khai thác dữ liệu giao dịch để phát hiện những sản phẩm thường được mua cùng nhau, từ đó hỗ trợ bán kèm, tăng giá trị đơn hàng và cải thiện trải nghiệm mua sắm của khách hàng trên giao diện web.
+Báo cáo này trình bày quá trình xây dựng một hệ thống gợi ý sản phẩm dựa trên kỹ thuật \textbf{Market Basket Analysis}. Mục tiêu của đề tài là khai thác dữ liệu giao dịch để phát hiện những sản phẩm thường xuất hiện cùng nhau, từ đó hỗ trợ bán kèm, tăng giá trị đơn hàng và cải thiện trải nghiệm mua sắm của khách hàng.
 
-Hệ thống được xây dựng trên hai bộ dữ liệu giao dịch dạng CSV. Trong đó, \texttt{transactions.csv} phục vụ tốt cho việc minh họa các nhóm sản phẩm tiêu dùng phổ biến; còn \texttt{transactions\_online\_retailer.csv} phù hợp cho kịch bản bán lẻ trực tuyến với sản phẩm dạng thương hiệu và chủng loại. Dữ liệu sau khi tiền xử lý được chuyển sang dạng giao dịch và ma trận nhị phân để phục vụ huấn luyện mô hình.
+Đề tài triển khai bốn thuật toán gồm \textbf{Apriori}, \textbf{FP-Growth}, \textbf{K-Means} và \textbf{Decision Tree}. Trong đó, Apriori và FP-Growth là hai mô hình chính dùng để sinh luật kết hợp và xây dựng chức năng gợi ý sản phẩm. K-Means và Decision Tree đóng vai trò bổ trợ, giúp phân nhóm giao dịch và dự đoán khả năng xuất hiện của một sản phẩm mục tiêu.
 
-Đồ án triển khai bốn thuật toán gồm \textbf{Apriori}, \textbf{FP-Growth}, \textbf{K-Means} và \textbf{Decision Tree}. Trong đó, Apriori và FP-Growth là hai mô hình chính dùng để sinh luật kết hợp và tạo gợi ý sản phẩm; K-Means và Decision Tree đóng vai trò mở rộng phân tích, giúp hệ thống có thêm khả năng phân cụm giao dịch và chấm điểm bổ sung cho một số đề xuất. Ngoài phần mô hình, đề tài còn xây dựng giao diện web hỗ trợ tìm kiếm, phân trang, ảnh sản phẩm, song ngữ Việt -- Anh và chuyển đổi dataset để thuận tiện cho quá trình demo.
+Ngoài phần mô hình, nhóm còn xây dựng giao diện web minh họa để hiển thị sản phẩm, ảnh minh họa và gợi ý mua kèm. Nhờ đó, hệ thống vừa có ý nghĩa học thuật, vừa có tính trực quan và khả năng trình diễn tốt.
 
 \section{Phát biểu bài toán}
 
-Trong lĩnh vực bán lẻ, doanh nghiệp không chỉ quan tâm khách hàng đã mua sản phẩm nào mà còn muốn biết sản phẩm nào có xu hướng xuất hiện cùng nhau trong cùng một giao dịch. Từ nhu cầu đó, bài toán được đặt ra là xây dựng một hệ thống có khả năng phân tích giỏ hàng và đưa ra gợi ý sản phẩm mua kèm dựa trên dữ liệu mua sắm lịch sử.
+Trong bối cảnh bán lẻ, doanh nghiệp không chỉ quan tâm khách hàng đã mua sản phẩm nào mà còn muốn biết những sản phẩm nào có xu hướng được mua cùng nhau trong một giao dịch. Từ nhu cầu đó, bài toán được đặt ra là xây dựng một hệ thống có khả năng phân tích giỏ hàng và đưa ra gợi ý sản phẩm mua kèm dựa trên dữ liệu mua sắm lịch sử.
 
-Cụ thể, đầu vào của bài toán là tập các giao dịch, trong đó mỗi giao dịch gồm một hoặc nhiều sản phẩm mà khách hàng đã chọn mua. Từ các giao dịch này, hệ thống cần phát hiện các mối quan hệ giữa sản phẩm theo dạng ``nếu khách hàng đã chọn A thì nên gợi ý thêm B''. Đây là bài toán điển hình của \textbf{khai phá luật kết hợp}, rất phù hợp với các ứng dụng như gợi ý mua kèm trên website, đề xuất combo sản phẩm, hỗ trợ bán chéo hoặc tối ưu bố trí hàng hóa trong cửa hàng.
+Đầu vào tổng quát của hệ thống là tập các giao dịch mua sắm, trong đó mỗi giao dịch gồm một hoặc nhiều sản phẩm. Từ dữ liệu này, hệ thống cần phát hiện các quan hệ dạng ``nếu khách hàng mua A thì có khả năng cũng mua B'', đồng thời mở rộng sang phân cụm hành vi mua sắm và dự đoán khả năng xuất hiện của một sản phẩm mục tiêu. Trọng tâm của đề tài là khai phá luật kết hợp để phục vụ gợi ý sản phẩm mua kèm.
 
-Đối với đề tài này, bài toán không chỉ dừng ở mức sinh luật kết hợp, mà còn mở rộng sang hướng phân tích dữ liệu đa mô hình. Nhóm lựa chọn Apriori và FP-Growth làm lõi cho phần recommendation, đồng thời bổ sung K-Means để phân nhóm giao dịch và Decision Tree để chấm điểm xác suất mua bổ sung. Cách tiếp cận này giúp hệ thống vừa bám đúng trọng tâm của Market Basket Analysis, vừa có chiều sâu hơn khi trình bày dưới dạng đồ án.
+Do mỗi thuật toán xử lý dữ liệu theo cách khác nhau nên đầu vào và đầu ra của chúng cũng khác nhau. Apriori làm việc trực tiếp trên dữ liệu giao dịch đã được gom theo \texttt{TransactionID}. FP-Growth và K-Means dùng ma trận nhị phân 0/1 biểu diễn sự xuất hiện của sản phẩm trong từng giao dịch. Riêng Decision Tree ngoài ma trận đặc trưng đầu vào còn cần thêm biến mục tiêu để học dự đoán.
+
+K-Means giúp trả lời câu hỏi ``các giao dịch có thể được chia thành những nhóm hành vi nào?'', còn Decision Tree giúp trả lời câu hỏi ``với giỏ hàng hiện tại, khả năng xuất hiện của một sản phẩm mục tiêu là bao nhiêu?''. Nhờ đó, hệ thống không chỉ dừng ở mức sinh luật kết hợp mà còn có thêm góc nhìn phân tích và dự đoán.
 
 \begin{table}[H]
 \begin{center}
-\begin{tabular}{|c|c|c|c|}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|>{\centering\arraybackslash}m{2.2cm}|>{\centering\arraybackslash}m{2.2cm}|m{5.2cm}|m{4.8cm}|}
 \hline
 \textbf{Thuật toán} & \textbf{Vai trò} & \textbf{Đầu vào} & \textbf{Đầu ra} \\
 \hline
-Apriori & Mô hình chính & Ma trận giao dịch & Luật kết hợp \\
+Apriori & Mô hình chính & Danh sách giao dịch đã gom theo \texttt{TransactionID} & Tập mục phổ biến và luật kết hợp \\
 \hline
-FP-Growth & Mô hình chính & Ma trận giao dịch & Luật kết hợp \\
+FP-Growth & Mô hình chính & Basket matrix nhị phân 0/1 & Tập mục phổ biến và luật kết hợp \\
 \hline
-K-Means & Mô hình phụ & Basket matrix & Cụm giao dịch \\
+K-Means & Mô hình phụ & Basket matrix nhị phân 0/1 & Nhãn cụm cho từng giao dịch và thống kê phân bố cụm \\
 \hline
-Decision Tree & Mô hình phụ & Basket matrix & Xác suất mua bổ sung \\
+Decision Tree & Mô hình phụ & Basket matrix nhị phân 0/1 và biến mục tiêu $y$ & Mô hình phân loại và dự đoán sản phẩm mục tiêu \\
 \hline
 \end{tabular}
 \end{center}
-\caption{Vai trò của các mô hình trong hệ thống}
+\caption{Vai trò, đầu vào và đầu ra của các thuật toán trong hệ thống}
 \end{table}
 
-\section{Xây dựng mô hình}
+\section{Cơ sở lý thuyết}
 
-\subsection{Mô tả tập dữ liệu}
+Phân tích giỏ hàng (Market Basket Analysis) là một kỹ thuật khai phá dữ liệu không giám sát nhằm phát hiện những sản phẩm có xu hướng xuất hiện cùng nhau trong một giao dịch. Trong tài liệu marketing, phương pháp này còn được gọi là khám phá kết hợp (\textit{association discovery}) vì mục tiêu chính là tìm ra các mối liên hệ đồng xuất hiện giữa các sản phẩm hoặc nhóm sản phẩm. Trong bối cảnh bán lẻ và thương mại điện tử, kỹ thuật này đặc biệt hữu ích cho bài toán bán chéo, gợi ý sản phẩm, tối ưu bố trí hàng hóa và cá nhân hóa nội dung tiếp thị. Về bản chất, hệ thống quan sát lịch sử mua hàng để rút ra các mẫu đồng mua, từ đó xác định sản phẩm nên được gợi ý tiếp theo.
 
-Hệ thống sử dụng hai bộ dữ liệu giao dịch để phục vụ huấn luyện và trình diễn. Bộ dữ liệu thứ nhất là \texttt{transactions.csv}, bao gồm các sản phẩm tiêu dùng quen thuộc như bánh mì, nước ngọt, sốt, đồ ăn vặt, vật dụng gia đình và sản phẩm chăm sóc cá nhân. Bộ dữ liệu này phù hợp để minh họa bài toán Market Basket Analysis theo bối cảnh siêu thị hoặc cửa hàng tiện lợi.
+Luật kết hợp thường được biểu diễn dưới dạng $A \Rightarrow B$, trong đó $A$ là tập tiền đề và $B$ là tập hệ quả. Độ mạnh của luật được đánh giá qua ba chỉ số cốt lõi:
+\[
+\text{Support}(A \Rightarrow B) = P(A \cup B)
+\]
+\[
+\text{Confidence}(A \Rightarrow B) = P(B|A) = \frac{P(A \cup B)}{P(A)}
+\]
+\[
+\text{Lift}(A \Rightarrow B) = \frac{P(B|A)}{P(B)}
+\]
+\noindent Trong đó, \textit{support} cho biết tần suất xuất hiện của cả hai tập mục trong toàn bộ dữ liệu; \textit{confidence} phản ánh xác suất mua $B$ khi đã mua $A$; còn \textit{lift} đo mức độ liên hệ thực sự giữa hai vế luật. Nếu lift lớn hơn 1, mối quan hệ đồng mua có ý nghĩa tích cực hơn so với trường hợp ngẫu nhiên.
 
-Bộ dữ liệu thứ hai là \texttt{transactions\_online\_retailer.csv}, được xây dựng lại từ nguồn dữ liệu bán lẻ trực tuyến, trong đó mỗi sản phẩm được biểu diễn theo định dạng \textit{Brand - Product}. Cách tổ chức này giúp giữ được ngữ nghĩa của thương hiệu và loại sản phẩm, chẳng hạn như \textit{Adidas - Crewneck}, \textit{Nike - Underwire}, hay \textit{New Balance - Pants}. So với bộ dữ liệu đầu tiên, bộ dữ liệu này có quy mô lớn hơn và đa dạng hơn về sản phẩm.
+Từ góc nhìn ứng dụng, MBA có thể dùng cả trong cửa hàng vật lý lẫn thương mại điện tử. Trong cửa hàng, kết quả phân tích hỗ trợ bố trí các nhóm sản phẩm bổ trợ, tối ưu trưng bày và hỗ trợ ra quyết định về danh mục hàng hóa. Trong môi trường trực tuyến, luật kết hợp là nền tảng cho các khối gợi ý như ``khách hàng mua sản phẩm này thường mua thêm'', qua đó tăng giá trị đơn hàng và cải thiện trải nghiệm mua sắm. Các tài liệu marketing cũng nhấn mạnh rằng phân tích giỏ hàng có thể hỗ trợ email marketing, khuyến mãi cá nhân hóa và nhận diện những sản phẩm nên được đề xuất ngay tại thời điểm khách hàng đang mua sắm.
 
-Mỗi dòng dữ liệu giao dịch đều đại diện cho một giỏ hàng, gồm danh sách các sản phẩm được phân tách bởi dấu phẩy. Từ đó, hệ thống có thể dễ dàng chuyển đổi dữ liệu thành dạng transaction list để phục vụ cho các bước tiền xử lý và huấn luyện mô hình.
+MBA cũng cần được phân biệt với lọc cộng tác (\textit{collaborative filtering}). Luật kết hợp tìm quan hệ đồng mua trực tiếp trong các giao dịch, còn lọc cộng tác dựa trên sự tương đồng giữa người dùng hoặc giữa các sản phẩm để tạo gợi ý. Trong phạm vi đề tài này, trọng tâm là luật kết hợp vì cách tiếp cận này phù hợp hơn với việc giải thích rõ ``mua A thì thường mua thêm B'' trên dữ liệu giao dịch.
 
-\subsection{Tiền xử lý dữ liệu}
+\section{Tiền xử lý dữ liệu}
 
-Trước khi đưa dữ liệu vào mô hình, nhóm thực hiện một số bước tiền xử lý quan trọng. Đầu tiên là chuẩn hóa tên sản phẩm để tránh trùng lặp do lỗi viết hoa, lỗi mã hóa hoặc khác biệt về cách biểu diễn. Với dữ liệu bán lẻ trực tuyến, tên sản phẩm được ghép theo cặp \textit{Brand - Product} để đảm bảo phân biệt rõ giữa các thương hiệu.
+Hệ thống sử dụng hai nguồn dữ liệu chính. Dữ liệu \texttt{online\_retailer\_data.xlsx} được dùng cho Apriori vì giữ được cấu trúc giao dịch chi tiết theo \texttt{TransactionID}. Dữ liệu \texttt{transactions\_online\_retailer.csv} được dùng cho FP-Growth, K-Means và Decision Tree vì thuận tiện cho việc chuyển sang danh sách giao dịch và ma trận nhị phân 0/1.
 
-Tiếp theo, dữ liệu giao dịch được chuyển sang dạng danh sách các transaction. Từ danh sách này, hệ thống sử dụng \textbf{TransactionEncoder} để biến đổi thành ma trận nhị phân, trong đó mỗi hàng là một giao dịch và mỗi cột tương ứng với một sản phẩm. Giá trị 1 thể hiện sản phẩm xuất hiện trong giao dịch, còn giá trị 0 thể hiện không xuất hiện. Đây là dạng dữ liệu đầu vào chuẩn để triển khai Apriori, FP-Growth, K-Means và Decision Tree.
+Với Apriori, các cột \texttt{Brand} và \texttt{Product} được ghép lại để tạo thành một nhãn mặt hàng duy nhất, sau đó dữ liệu được gom nhóm theo \texttt{TransactionID}. Với các mô hình còn lại, dữ liệu giao dịch được tách thành danh sách sản phẩm rồi mã hóa bằng \textbf{TransactionEncoder} để thu được basket matrix.
 
-Ngoài ra, hệ thống còn hỗ trợ thay đổi bộ dữ liệu đang chạy thông qua file cấu hình \texttt{config.py}. Nhờ đó, người dùng có thể chuyển đổi nhanh giữa hai bộ dữ liệu để trình diễn các kịch bản khác nhau mà không cần chỉnh sửa mã nguồn ở nhiều vị trí.
+Bước tiền xử lý có vai trò rất quan trọng vì chất lượng biểu diễn dữ liệu ảnh hưởng trực tiếp đến chất lượng của luật kết hợp, phân cụm và dự đoán. Nếu giao dịch không được gom đúng theo \texttt{TransactionID}, mô hình có thể hiểu sai các sản phẩm thuộc cùng một đơn hàng thành các giao dịch rời rạc. Tương tự, nếu dữ liệu không được chuyển về dạng ma trận 0/1 nhất quán, các mô hình sẽ khó khai thác cấu trúc đồng xuất hiện của sản phẩm. Đây cũng là bước tương ứng với quá trình ``aggregate - rename - set role'' thường gặp trong các quy trình phân tích giỏ hàng trên công cụ phân tích dữ liệu.
+
+Đối với Decision Tree, sau khi tạo basket matrix, một sản phẩm mục tiêu được chọn làm nhãn dự đoán, còn các sản phẩm còn lại đóng vai trò biến đầu vào. Đây là điểm khác biệt quan trọng giữa Decision Tree và ba phương pháp còn lại: Decision Tree cần dữ liệu có gán nhãn, trong khi Apriori, FP-Growth và K-Means thuộc nhóm học không giám sát.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.9\textwidth]{mba_workflow.png}
-\caption{Quy trình hoạt động tổng quát của hệ thống Market Basket Analysis}
+\includegraphics[width=0.90\textwidth]{mba_workflow.png}
+\caption{Quy trình tổng quát của hệ thống}
 \label{fig:workflow}
 \end{figure}
 
-Hình \ref{fig:workflow} mô tả luồng xử lý tổng quát của hệ thống: dữ liệu giao dịch được tiền xử lý, mã hóa thành ma trận giao dịch, sau đó đi qua các mô hình Apriori, FP-Growth, K-Means và Decision Tree để tạo ra danh sách gợi ý sản phẩm trên giao diện web.
+\section{Phân tích dữ liệu khám phá}
 
-\subsection{Phân tích EDA}
-
-Phân tích dữ liệu khám phá được thực hiện nhằm hiểu rõ đặc điểm phân bố của dữ liệu trước khi huấn luyện mô hình. Kết quả thống kê cho thấy dữ liệu có sự chênh lệch rõ rệt giữa các sản phẩm: một số sản phẩm xuất hiện rất thường xuyên, trong khi một số khác chỉ xuất hiện ít lần trong toàn bộ tập giao dịch. Điều này ảnh hưởng trực tiếp đến số lượng luật kết hợp mà mô hình có thể sinh ra.
-
-Với bộ dữ liệu minh họa, hệ thống học được nhiều nhóm sản phẩm nổi bật như đồ ăn nhanh, đồ ăn vặt, sản phẩm gia dụng và các mặt hàng phục vụ nhu cầu hằng ngày. Các nhóm này là cơ sở quan trọng để hình thành các luật kết hợp mạnh và cũng là những mặt hàng dễ được đề xuất nhất trong hệ thống.
+Phân tích dữ liệu khám phá cho thấy dữ liệu có sự chênh lệch rõ giữa các sản phẩm. Một số sản phẩm xuất hiện thường xuyên và đóng vai trò trung tâm trong nhiều giao dịch, trong khi nhiều sản phẩm khác xuất hiện ít hơn. Điều này ảnh hưởng trực tiếp đến số lượng và độ mạnh của các luật kết hợp.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.92\textwidth]{nhom_san_pham.png}
-\caption{Một số nhóm sản phẩm nổi bật được hệ thống học từ dữ liệu giao dịch}
-\label{fig:productgroups}
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{top_10_products.jpg}
+\caption{Biểu đồ top 10 sản phẩm xuất hiện nhiều nhất}
+\label{fig:top10products}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{distribution_of_basket_sizes.jpg}
+\caption{Biểu đồ phân bố kích thước giỏ hàng}
+\label{fig:basketsize}
+\end{subfigure}
+\caption{Các biểu đồ khám phá dữ liệu}
 \end{figure}
 
-Từ Hình \ref{fig:productgroups}, có thể thấy dữ liệu trải rộng trên nhiều nhóm sản phẩm thay vì chỉ tập trung vào một vài mặt hàng đơn lẻ. Đây là dấu hiệu cho thấy dữ liệu có đủ độ đa dạng để khai thác luật kết hợp. Tuy nhiên, với những sản phẩm hiếm, số lần xuất hiện thấp khiến hệ thống đôi khi không tìm thấy luật đủ mạnh. Để xử lý trường hợp này, nhóm bổ sung cơ chế \textit{fallback recommendation} dựa trên mức độ đồng xuất hiện trong transaction, giúp hệ thống vẫn đưa ra gợi ý mềm khi không có luật phù hợp.
+\section{Mô hình Apriori}
 
-\subsection{Xây dựng mô hình}
+Apriori là mô hình chính đầu tiên được triển khai. Thuật toán này tìm tập mục phổ biến và sinh luật kết hợp dựa trên các chỉ số \textit{support}, \textit{confidence} và \textit{lift}. Ý tưởng cốt lõi của Apriori là tính chất phản đơn điệu: nếu một tập mục không phổ biến thì mọi siêu tập của nó cũng không thể phổ biến. Nhờ đó, thuật toán có thể loại bỏ sớm nhiều ứng viên không cần thiết trong quá trình tìm kiếm.
 
-\textbf{Apriori} là mô hình chính đầu tiên được triển khai. Thuật toán này xác định các tập mục phổ biến từ dữ liệu giao dịch và sinh ra luật kết hợp dựa trên các chỉ số \textit{support}, \textit{confidence} và \textit{lift}. Ưu điểm lớn của Apriori là dễ giải thích, phù hợp cho bối cảnh học thuật và báo cáo đồ án vì người đọc có thể hiểu được vì sao hệ thống gợi ý một sản phẩm dựa trên một luật cụ thể.
+Trong báo cáo này, Apriori được dùng để xác định các cặp sản phẩm, bộ ba sản phẩm và các luật kết hợp nổi bật. Các hình bên dưới lần lượt thể hiện tập mục phổ biến, độ mạnh của luật theo lift, mối quan hệ giữa support và confidence, cũng như cấu trúc mạng liên kết giữa tiền đề và hệ quả.
+
+Trong ngữ cảnh gợi ý sản phẩm, Apriori phù hợp vì kết quả dễ đọc và dễ diễn giải. Khi một luật có support đủ cao, confidence tốt và lift lớn hơn 1, doanh nghiệp có thể xem đó là tín hiệu hợp lý để gợi ý mua kèm.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.78\textwidth]{dataset.png}
-\caption{Biểu diễn luật kết hợp sinh bởi Apriori theo support, confidence và lift dựa trên dataset}
-\label{fig:apriori}
-\end{figure}
-
-\textbf{FP-Growth} là mô hình chính thứ hai, được sử dụng để bổ sung cho Apriori. So với Apriori, FP-Growth có ưu thế về hiệu năng khi dữ liệu lớn vì giảm được số lượng tập ứng viên phải sinh ra trong quá trình tìm tập mục phổ biến. Trong hệ thống hiện tại, hai mô hình này được chạy song song để tạo ra danh sách gợi ý phong phú và đáng tin cậy hơn.
-
-\begin{figure}[H]
+\begin{subfigure}[t]{0.48\textwidth}
 \centering
-\includegraphics[width=0.78\textwidth]{dataset_1.png}
-\caption{Biểu diễn luật kết hợp sinh bởi Apriori theo support, confidence và lift}
-\includegraphics[width=0.65\textwidth]{kq_dataset.png}
-\caption{Kết quả sau khi biểu diễn luật kết hợp sinh bởi Apriori theo support, confidence và lift}
-\label{fig:fpgrowth}
-\end{figure}
-
-\textbf{K-Means} được sử dụng như một mô hình phụ với mục tiêu phân cụm các giao dịch thành những nhóm hành vi mua sắm tương tự nhau. Kết quả phân cụm không trực tiếp tạo ra luật kết hợp, nhưng giúp hiểu thêm về cấu trúc dữ liệu, ví dụ nhóm giao dịch nào có xu hướng mua thực phẩm nhanh, nhóm nào thiên về đồ uống hoặc sản phẩm chăm sóc gia đình.
-
-\begin{figure}[H]
+\includegraphics[width=\textwidth]{top_10_product_pairs.jpg}
+\caption{Biểu đồ top các cặp sản phẩm theo support}
+\label{fig:apriori_pairs}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
 \centering
-\includegraphics[width=0.78\textwidth]{K-Means_1.jpg}
-\caption{Biểu đồ silhouette hỗ trợ lựa chọn số cụm phù hợp cho K-Means}
-\label{fig:kmeans1}
+\includegraphics[width=\textwidth]{top_10_product_triples.jpg}
+\caption{Biểu đồ top các bộ ba sản phẩm theo support}
+\label{fig:apriori_triples}
+\end{subfigure}
+\caption{Các biểu đồ tập mục phổ biến từ Apriori}
 \end{figure}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.82\textwidth]{K-Means_2.jpg}
-\caption{Kết quả trực quan hóa các cụm giao dịch sau khi giảm chiều bằng PCA}
-\label{fig:kmeans2}
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{top_10_rules_by_lift.jpg}
+\caption{Biểu đồ top các luật theo lift}
+\label{fig:apriori_lift}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{heatmap_of_lift_for_top_rules.jpg}
+\caption{Biểu đồ nhiệt lift của các luật nổi bật}
+\label{fig:apriori_heatmap}
+\end{subfigure}
+\caption{Các biểu đồ so sánh độ mạnh của luật kết hợp}
 \end{figure}
-
-\textbf{Decision Tree} cũng được triển khai như mô hình phụ. Nhóm lựa chọn một số sản phẩm có mức hỗ trợ đủ lớn và huấn luyện cây quyết định để ước lượng khả năng mua bổ sung khi một tập sản phẩm đầu vào được chọn. Mô hình này không thay thế luật kết hợp, mà đóng vai trò chấm điểm bổ sung cho các đề xuất đã có.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.95\textwidth]{Decision_Tree.jpg}
-\caption{Confusion matrix và đặc trưng quan trọng của mô hình Decision Tree}
-\label{fig:decisiontree}
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{top_association_rules_support_vs_confidence.jpg}
+\caption{Biểu đồ phân bố luật theo support, confidence và lift}
+\label{fig:apriori_bubble}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{association_rules_network.jpg}
+\caption{Biểu đồ mạng lưới quan hệ giữa các luật kết hợp}
+\label{fig:apriori_network}
+\end{subfigure}
+\caption{Các biểu đồ trực quan của mô hình Apriori}
 \end{figure}
 
-Trên nền tảng các mô hình trên, nhóm phát triển một ứng dụng web bằng Flask để trình diễn hệ thống. Ứng dụng cho phép người dùng chọn sản phẩm, xem gợi ý theo thời gian thực, tìm kiếm, lọc, phân trang, đổi ngôn ngữ và hiển thị ảnh sản phẩm từ thư mục \texttt{static/uploads/products}. Điều này giúp hệ thống có tính trực quan và sát với bài toán ứng dụng hơn.
+\section{Mô hình FP-Growth}
 
-\subsection{Đánh giá mô hình}
+FP-Growth là mô hình chính thứ hai dùng để khai phá luật kết hợp. So với Apriori, FP-Growth có lợi thế về hiệu năng khi dữ liệu lớn hơn vì không cần sinh quá nhiều tập ứng viên trung gian. Thuật toán này nén dữ liệu vào cấu trúc \textit{FP-tree}, trong đó các đường đi chung giữa nhiều giao dịch được gộp lại. Nhờ vậy, quá trình khai phá tập mục phổ biến diễn ra nhanh hơn.
 
-Việc đánh giá hệ thống được thực hiện theo hai góc nhìn: góc nhìn mô hình và góc nhìn ứng dụng. Về mô hình, Apriori và FP-Growth được so sánh thông qua số luật sinh ra, độ tin cậy của các luật và khả năng bao phủ các nhóm sản phẩm khác nhau. Kết quả thực nghiệm cho thấy khi điều chỉnh phù hợp ngưỡng \texttt{support} và \texttt{confidence}, hai mô hình đều sinh ra được các luật đủ rõ để sử dụng cho mục đích recommendation.
+Trong phần thực nghiệm, FP-Growth được dùng để đối chiếu với Apriori. Nếu Apriori mạnh ở khả năng diễn giải, thì FP-Growth phù hợp hơn khi cần tăng hiệu quả xử lý. Hai hình bên dưới minh họa phân bố các luật theo support, confidence, lift và tập luật có confidence cao nhất.
 
-Về mặt ứng dụng, hệ thống được đánh giá thông qua khả năng phản hồi trên giao diện. Khi người dùng chọn các sản phẩm phổ biến, hệ thống có thể trả về đề xuất ngay từ luật kết hợp. Khi người dùng chọn những sản phẩm quá hiếm, hệ thống có thể không có luật tương ứng; lúc này cơ chế fallback đóng vai trò bảo đảm trải nghiệm sử dụng không bị gián đoạn. Đây là một điểm phù hợp với bối cảnh thực tế, nơi dữ liệu giao dịch thường không đồng đều giữa các sản phẩm.
-
-K-Means và Decision Tree tuy không phải mô hình chính sinh gợi ý, nhưng góp phần mở rộng giá trị của hệ thống. K-Means giúp cung cấp góc nhìn phân nhóm giao dịch, còn Decision Tree hỗ trợ chấm điểm cho một số đề xuất nổi bật. Nhờ đó, đồ án không chỉ giải quyết đúng bài toán phân tích giỏ hàng mà còn cho thấy khả năng tích hợp nhiều kỹ thuật học máy trong cùng một hệ thống.
+Về bản chất, FP-Growth vẫn hướng đến cùng loại đầu ra với Apriori, tức là các tập mục phổ biến và luật kết hợp. Khác biệt chính nằm ở cách tìm ra chúng, nên phương pháp này đáng quan tâm hơn khi quy mô dữ liệu tăng lên.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{So_Sanh_4_ThuatToan.jpg}
-\caption{So sánh nhanh kết quả của bốn thuật toán trong quá trình thực nghiệm}
-\label{fig:compare4}
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fp_growth.jpg}
+\caption{Biểu đồ phân bố luật FP-Growth theo support, confidence và lift}
+\label{fig:fpgrowth_scatter}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{top_10_fpgrowth_rules_by_confidence.jpg}
+\caption{Biểu đồ top 10 luật FP-Growth theo confidence}
+\label{fig:fpgrowth_bar}
+\end{subfigure}
+\caption{Các biểu đồ trực quan của mô hình FP-Growth}
 \end{figure}
 
+\section{Mô hình K-Means}
+
+K-Means được dùng như mô hình phụ để phân cụm giao dịch theo đặc điểm mua sắm. Thuật toán này không trực tiếp sinh luật kết hợp, nhưng cho phép nhận diện các nhóm giỏ hàng tương tự nhau trong dữ liệu. Về nguyên lý, K-Means chia dữ liệu thành $k$ cụm sao cho khoảng cách từ mỗi điểm dữ liệu đến tâm cụm là nhỏ nhất.
+
+Trong đề tài này, K-Means đóng vai trò bổ trợ. Kết quả phân cụm giúp nhận diện những kiểu giỏ hàng khác nhau trong dữ liệu, từ đó hỗ trợ hiểu hành vi khách hàng và xây dựng chiến lược gợi ý sản phẩm phù hợp hơn.
+
 \begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{k_means.jpg}
+\caption{Biểu đồ silhouette score để chọn số cụm}
+\label{fig:kmeans}
+\end{figure}
+
+\section{Mô hình Decision Tree}
+
+Decision Tree được dùng như mô hình phụ cho bài toán dự đoán có giám sát. Mô hình này dự đoán khả năng xuất hiện của một sản phẩm mục tiêu dựa trên các sản phẩm còn lại trong giỏ hàng. Khác với Apriori và FP-Growth, cây quyết định học từ dữ liệu đã gán nhãn để tìm ra các điều kiện phân tách tốt nhất. Điểm mạnh của mô hình là dễ giải thích: mỗi nhánh trong cây thể hiện một chuỗi điều kiện mua hàng, còn các lá là dự đoán cuối cùng.
+
+Nếu Apriori và FP-Growth trả lời ``những sản phẩm nào thường được mua cùng nhau?'', thì Decision Tree trả lời ``với tổ hợp sản phẩm hiện có, khả năng khách hàng sẽ mua thêm sản phẩm mục tiêu là gì?''. Nhờ đó, mô hình này bổ sung góc nhìn dự đoán cho hệ thống.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{decision_tree.jpg}
+\caption{Biểu đồ đánh giá Decision Tree qua confusion matrix và độ quan trọng của biến}
+\label{fig:decision_tree_eval}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\textwidth]{decision_tree_1.jpg}
+\caption{Biểu đồ cây quyết định được trực quan hóa}
+\label{fig:decision_tree_plot}
+\end{subfigure}
+\caption{Các biểu đồ trực quan của mô hình Decision Tree}
+\end{figure}
+
+\section{Giao diện hệ thống}
+
+Trên nền tảng các mô hình trên, nhóm phát triển một ứng dụng web để minh họa quá trình gợi ý sản phẩm. Giao diện hỗ trợ hiển thị sản phẩm, ảnh minh họa và gợi ý mua kèm.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\textwidth}
 \centering
 \includegraphics[width=\textwidth]{giao_dien.png}
-\caption{Trang chủ của hệ thống gợi ý sản phẩm Market Basket AI}
+\caption{Giao diện trang chủ của hệ thống}
 \label{fig:homepage}
-\end{figure}
-
-\begin{figure}[H]
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.48\textwidth}
 \centering
 \includegraphics[width=\textwidth]{san_pham_minh_hoa.png}
-\caption{Khu vực hiển thị sản phẩm minh họa được lấy từ danh mục ảnh của hệ thống}
-\label{fig:productgallery}
+\caption{Giao diện hiển thị sản phẩm minh họa}
+\label{fig:gallery}
+\end{subfigure}
+\caption{Các giao diện minh họa của hệ thống}
 \end{figure}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.85\textwidth]{goi_y_san_pham.png}
-\caption{Giao diện chọn sản phẩm, tìm kiếm, phân trang và chuẩn bị sinh gợi ý}
-\label{fig:recommendui}
+\includegraphics[width=0.88\textwidth]{goi_y_san_pham.png}
+\caption{Giao diện chọn sản phẩm và nhận gợi ý mua kèm}
+\label{fig:recommend}
 \end{figure}
+
+\section{Đánh giá tổng quan}
+
+Nhìn chung, Apriori và FP-Growth là hai mô hình then chốt cho bài toán gợi ý sản phẩm. K-Means bổ sung góc nhìn phân cụm, còn Decision Tree bổ sung góc nhìn dự đoán. Nhờ kết hợp nhiều mô hình, hệ thống không chỉ dừng lại ở mức tìm luật đồng mua mà còn mở rộng sang phân tích hành vi và dự đoán.
+
+Xét trên toàn bộ hệ thống, mỗi thuật toán đóng góp một giá trị khác nhau. Apriori và FP-Growth cung cấp nền tảng cho chức năng gợi ý sản phẩm; K-Means giúp diễn giải cấu trúc hành vi mua sắm ở mức nhóm; còn Decision Tree hỗ trợ dự đoán ở mức từng sản phẩm mục tiêu. Sự kết hợp này làm cho đề tài đầy đủ hơn cả về mặt phân tích dữ liệu lẫn ứng dụng thực tế.
+
+Từ góc nhìn triển khai, Apriori phù hợp khi cần diễn giải rõ ràng các luật kết hợp, còn FP-Growth phù hợp hơn khi cần mở rộng quy mô dữ liệu. K-Means không trực tiếp tạo ra gợi ý mua kèm nhưng hỗ trợ nhận diện nhóm giao dịch để phục vụ phân tích hành vi. Decision Tree bổ sung khả năng dự đoán, giúp hệ thống tiến gần hơn đến các bài toán hỗ trợ ra quyết định trong thực tế.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\textwidth]{dataset_1.png}
+\caption{Hình minh họa tổng quan trong quá trình thực nghiệm}
+\label{fig:summary}
+\end{figure}
+
+\section{Nhận xét kết quả}
+
+Kết quả thực nghiệm cho thấy hai thuật toán Apriori và FP-Growth đều có khả năng phát hiện các mối quan hệ đồng mua có ý nghĩa trong dữ liệu giao dịch. Các luật có confidence tốt và lift lớn hơn 1 cho thấy hệ thống có thể khai thác được những gợi ý mua kèm có giá trị thực tiễn. Đây là nền tảng quan trọng để xây dựng các chức năng gợi ý sản phẩm trong môi trường bán lẻ và thương mại điện tử.
+
+Ở góc nhìn bổ trợ, K-Means giúp làm rõ cấu trúc hành vi mua sắm thông qua việc phân nhóm giao dịch, còn Decision Tree cho thấy khả năng dự đoán một sản phẩm mục tiêu dựa trên các sản phẩm đã có trong giỏ hàng. Mặc dù hai mô hình này không trực tiếp thay thế luật kết hợp, chúng góp phần làm cho hệ thống hoàn thiện hơn về mặt phân tích và hỗ trợ ra quyết định. Xét theo định hướng marketing, các kết quả này có thể hỗ trợ doanh nghiệp trong bố trí sản phẩm, thiết kế khuyến mãi, gợi ý mua kèm và ra quyết định truyền thông đúng thời điểm hơn.
 
 \section{Kết luận}
 
-Đề tài đã xây dựng thành công một hệ thống gợi ý sản phẩm dựa trên dữ liệu giao dịch theo hướng Market Basket Analysis. Trọng tâm của hệ thống là hai thuật toán Apriori và FP-Growth nhằm phát hiện các luật kết hợp giữa sản phẩm, từ đó đề xuất những mặt hàng có khả năng được mua kèm. Bên cạnh đó, K-Means và Decision Tree được tích hợp như các mô hình phụ để mở rộng năng lực phân tích và chấm điểm đề xuất.
+Đề tài đã xây dựng thành công một hệ thống gợi ý sản phẩm dựa trên dữ liệu giao dịch theo hướng Market Basket Analysis. Trọng tâm của hệ thống là hai thuật toán Apriori và FP-Growth để sinh luật kết hợp và gợi ý sản phẩm mua kèm. Bên cạnh đó, K-Means và Decision Tree được tích hợp như các mô hình phụ để mở rộng khả năng phân tích.
 
-Một điểm nổi bật của đồ án là hệ thống không chỉ dừng ở mức thử nghiệm mô hình mà còn được triển khai thành ứng dụng web có giao diện trực quan, hỗ trợ hình ảnh sản phẩm, bộ lọc, phân trang, song ngữ Việt -- Anh và thay đổi dataset trình diễn. Nhờ vậy, đề tài vừa có giá trị học thuật, vừa có tính ứng dụng và trình diễn cao.
-
-Trong tương lai, hệ thống có thể được phát triển thêm theo các hướng như: mở rộng dữ liệu thực tế từ doanh nghiệp, chuẩn hóa ảnh sản phẩm tốt hơn, tích hợp cơ sở dữ liệu trực tiếp cho danh mục hàng hóa, xây dựng gợi ý cá nhân hóa theo người dùng và đánh giá mô hình bằng các chỉ số nâng cao hơn. Đây là nền tảng phù hợp để tiếp tục phát triển thành một hệ thống hỗ trợ bán hàng thông minh trong môi trường số.
+Điểm nổi bật của đồ án là hệ thống không chỉ dừng ở mức thử nghiệm mô hình mà còn được trình bày bằng nhiều hình trực quan và giao diện web minh họa. Điều này giúp đề tài vừa có giá trị học thuật, vừa có tính ứng dụng và tính trình diễn cao.
 
 \section{Tham khảo}
 
 \begin{thebibliography}{99}
 
-\bibitem{marketing_analytics_book}
-\textit{Essentials of Marketing Analytics},
-tài liệu nền tảng được trang yêu cầu môn học sử dụng để định hướng case study
-\textit{Market Basket Analytics} cho đồ án.
-
-\bibitem{mba_chapter9}
-Tài liệu \textit{Market\_Basket\_Analysis},
-nội dung tham khảo về khái niệm Market Basket Analysis, luật kết hợp,
-ứng dụng phân tích giỏ hàng và định hướng triển khai bài toán gợi ý sản phẩm.
-
-\bibitem{analytics_marketing}
-Tài liệu \textit{analyticsMarketing},
-tài liệu tham khảo bổ sung về tư duy phân tích marketing, hành vi mua sắm khách hàng
-và cách chuyển kết quả phân tích thành giá trị ứng dụng trong bán lẻ.
-
 \bibitem{mlxtend}
-Sebastian Raschka,
-\textit{MLxtend: Machine Learning Extensions},
-tài liệu tham khảo cho các thuật toán Apriori, FP-Growth và sinh luật kết hợp trong Python,
-\url{https://rasbt.github.io/mlxtend/}.
+Sebastian Raschka.\\
+\textit{MLxtend: Machine Learning Extensions}.\\
+Tài liệu trực tuyến về các thuật toán Apriori, FP-Growth và sinh luật kết hợp trong Python.\\
+\url{https://rasbt.github.io/mlxtend/}
 
 \bibitem{sklearn}
-Scikit-learn Developers,
-\textit{Scikit-learn User Guide},
-tài liệu tham khảo cho K-Means, Decision Tree và các công cụ đánh giá mô hình,
-\url{https://scikit-learn.org/}.
+Scikit-learn Developers.\\
+\textit{Scikit-learn User Guide}.\\
+Tài liệu trực tuyến về K-Means, Decision Tree và các công cụ đánh giá mô hình.\\
+\url{https://scikit-learn.org/}
+
+\bibitem{mba}
+\textit{Market Basket Analysis}.\\
+Tài liệu nền tảng tham khảo cho bài toán khai phá luật kết hợp và gợi ý sản phẩm trong bán lẻ.
+
+\bibitem{marketing_analytics}
+Joseph Hair, Dana E. Harrison, Haya Ajjan.\\
+\textit{Essentials of Marketing Analytics}.\\
+McGraw-Hill Education, 2023.\\
+Tài liệu tham khảo về ứng dụng marketing của phân tích giỏ hàng, luật kết hợp và các kỹ thuật gợi ý trong bán lẻ và thương mại điện tử.
 
 \end{thebibliography}
 
 \end{document}
-
-
